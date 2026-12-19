@@ -1,0 +1,11 @@
+name = "kalamculture-api"
+main = "worker/index.js"
+compatibility_date = "2026-12-19"
+
+[[r2_buckets]]
+binding = "EBOOKS"
+bucket_name = "kalamculture-ebooks"
+
+[vars]
+SITE_HOST = "kalamculture.in"
+# Set secrets with `npx wrangler secret put ...`; never paste secret values here.

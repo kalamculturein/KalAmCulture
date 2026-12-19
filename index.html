@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="KalamCulture — practical digital books for career, money and personal growth.">
+  <meta name="theme-color" content="#151923">
+  <title>KalamCulture — Read. Learn. Grow.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="https://checkout.razorpay.com/v1/checkout.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="KalamCulture home"><span class="brand-mark">K</span><span>Kalam<span class="brand-light">Culture</span></span></a>
+    <a class="header-link" href="#books">Explore books <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">THE DIGITAL BOOKSTORE</p>
+        <h1>Ideas that move<br><em>you forward.</em></h1>
+        <p class="hero-text">Practical, thoughtfully written e-books for your next step in career, money and personal growth.</p>
+        <a class="primary-link" href="#books">Explore the collection <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art" aria-label="A calm editorial reading space">
+        <div class="sun"></div><div class="book-stack"><div class="book book-back"></div><div class="book book-front"><span>KALAM<br>CULTURE</span><small>READ · LEARN · GROW</small></div></div>
+        <span class="art-note">A LITTLE KNOWLEDGE.<br>A BIGGER TOMORROW.</span>
+      </div>
+    </section>
+
+    <section class="collection" id="books">
+      <div class="section-heading"><div><p class="eyebrow">CURATED FOR YOUR GROWTH</p><h2>Start with a good read.</h2></div><span class="edition">VOL. 01 / 2026</span></div>
+      <article class="product-card">
+        <div class="cover-wrap">
+          <div class="ebook-cover">
+            <span class="cover-brand">KALAMCULTURE</span>
+            <div class="cover-title">FIRST JOB<br><i>WITHOUT</i><br>EXPERIENCE</div>
+            <div class="cover-rule"></div>
+            <span class="cover-subtitle">A practical guide to getting started</span>
+            <span class="cover-number">01</span>
+          </div>
+        </div>
+        <div class="product-info">
+          <p class="product-tag">CAREER · BEGINNER GUIDE</p>
+          <h3>First Job Without Experience</h3>
+          <p class="product-description">A practical guide to finding entry-level opportunities, building a simple resume, preparing for interviews and taking your first step into work.</p>
+          <ul class="features"><li>Simple, actionable guidance</li><li>Resume and interview preparation</li><li>Digital PDF · Instant access after payment</li></ul>
+          <div class="buy-row"><div><span class="price">₹99</span><span class="one-time"> one-time</span></div><button class="buy-button" id="buy-button">Buy e-book <span>↗</span></button></div>
+          <p class="secure-note"><span class="lock">▣</span> Secure checkout powered by Razorpay</p>
+          <p class="status" id="status" role="status" aria-live="polite"></p>
+        </div>
+      </article>
+    </section>
+
+    <section class="promise">
+      <p class="eyebrow">MADE TO BE USEFUL</p><h2>Less noise. More knowledge.</h2>
+      <p>Clear ideas and practical resources, made to help you take the next step with confidence.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="/"><span class="brand-mark">K</span><span>Kalam<span class="brand-light">Culture</span></span></a>
+    <div class="footer-links"><a href="mailto:kalamculturein@gmail.com">Contact</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/refund.html">Refund policy</a></div>
+    <p>© <span id="year"></span> KalamCulture. All rights reserved.</p>
+  </footer>
+</body>
+</html>
