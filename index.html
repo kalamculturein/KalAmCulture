@@ -1,200 +1,551 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>First Job Without Experience | The Complete Indian Fresher's Guide</title>
-<meta name="description" content="A 100+ page guide with resume templates, interview answers, English sentences and a 30-day plan to help Indian freshers get their first job.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-<!--
-  =====================  EDIT THESE 4 THINGS  =====================
-  1. PAYMENT LINK : search for  YOUR-PAYMENT-LINK  (Razorpay / Instamojo / Cashfree etc.)
-  2. PRICE        : search for  499  and change it
-  3. EMAIL        : search for  support@yourdomain.com
-  4. In your payment tool, set the "after payment" redirect to  thank-you.html
-  =================================================================
--->
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>First Job Without Experience – The Indian Career Handbook</title>
+<meta name="description" content="The complete Indian fresher's guide to getting hired. 102 pages, resume templates, 50 interview answers, 100 English sentences, scam checklist. Instant download ₹499." />
+<meta property="og:title" content="First Job Without Experience – The Indian Career Handbook" />
+<meta property="og:description" content="The complete Indian fresher's guide to getting hired. Instant download ₹499." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://yourdomain.com/og-image.jpg" />
+<link rel="canonical" href="https://yourdomain.com/" />
+<style>
+  :root{
+    --brand:#0f4c81; --brand-dark:#0a355c; --accent:#ff7a00;
+    --green:#16a34a; --bg:#f7f9fc; --text:#1f2937; --muted:#6b7280;
+    --border:#e5e7eb; --radius:14px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+    color:var(--text);background:var(--bg);line-height:1.6;overflow-x:hidden}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px}
+  section{padding:56px 0;position:relative}
+  h1{font-size:2.2rem;line-height:1.2;margin-bottom:14px}
+  h2{font-size:1.6rem;margin-bottom:20px;color:var(--brand-dark)}
+  h3{font-size:1.15rem;margin-bottom:10px;color:var(--brand-dark)}
+  p{margin-bottom:14px}
+  .muted{color:var(--muted)}
+  .center{text-align:center}
+
+  /* ---------- SCROLL PROGRESS BAR ---------- */
+  #progress{position:fixed;top:0;left:0;height:4px;width:0%;
+    background:linear-gradient(90deg,#ff7a00,#ffb800,#16a34a);
+    z-index:999;transition:width .1s linear;box-shadow:0 0 10px rgba(255,122,0,.6)}
+
+  /* ---------- BUTTONS + PULSE ---------- */
+  .btn{display:inline-block;background:var(--accent);color:#fff;font-weight:700;
+    padding:16px 32px;border-radius:10px;text-decoration:none;font-size:1.05rem;
+    box-shadow:0 6px 18px rgba(255,122,0,.35);transition:.25s;position:relative;overflow:hidden}
+  .btn:hover{background:#e06a00;transform:translateY(-2px) scale(1.03);
+    box-shadow:0 10px 28px rgba(255,122,0,.55)}
+  .btn::after{content:"";position:absolute;top:0;left:-100%;width:50%;height:100%;
+    background:linear-gradient(120deg,transparent,rgba(255,255,255,.5),transparent);
+    transform:skewX(-20deg);animation:shine 3s infinite}
+  @keyframes shine{0%{left:-100%}50%{left:150%}100%{left:150%}}
+  .btn-green{background:var(--green);box-shadow:0 6px 18px rgba(22,163,74,.35)}
+  .btn-green:hover{background:#128a3e;box-shadow:0 10px 28px rgba(22,163,74,.55)}
+  .pulse{animation:pulse 2s infinite}
+  @keyframes pulse{
+    0%{box-shadow:0 6px 18px rgba(255,122,0,.35),0 0 0 0 rgba(255,122,0,.5)}
+    70%{box-shadow:0 6px 18px rgba(255,122,0,.35),0 0 0 18px rgba(255,122,0,0)}
+    100%{box-shadow:0 6px 18px rgba(255,122,0,.35),0 0 0 0 rgba(255,122,0,0)}
+  }
+
+  .badge{display:inline-block;background:#e8f1fb;color:var(--brand);
+    padding:6px 14px;border-radius:999px;font-size:.85rem;font-weight:600;margin-bottom:14px}
+
+  /* ---------- HERO ---------- */
+  .hero{position:relative;color:#fff;padding:80px 0 90px;overflow:hidden;
+    background:linear-gradient(-45deg,#0a355c,#0f4c81,#1e6fb8,#0a355c);
+    background-size:400% 400%;animation:gradientMove 12s ease infinite}
+  @keyframes gradientMove{
+    0%{background-position:0% 50%}
+    50%{background-position:100% 50%}
+    100%{background-position:0% 50%}
+  }
+  .hero::before,.hero::after{content:"";position:absolute;border-radius:50%;
+    filter:blur(70px);opacity:.4;pointer-events:none;z-index:0}
+  .hero::before{width:340px;height:340px;background:#ff7a00;top:-80px;left:-80px;
+    animation:floatBlob 8s ease-in-out infinite}
+  .hero::after{width:380px;height:380px;background:#16a34a;bottom:-120px;right:-80px;
+    animation:floatBlob 10s ease-in-out infinite reverse}
+  @keyframes floatBlob{
+    0%,100%{transform:translate(0,0) scale(1)}
+    50%{transform:translate(30px,-30px) scale(1.1)}
+  }
+  .hero .wrap{position:relative;z-index:2}
+  .hero h1{color:#fff;animation:fadeUp .8s ease both}
+  .hero .badge{background:rgba(255,255,255,.15);color:#fff;
+    animation:fadeUp .6s ease both}
+  .hero p{color:#dbeafe;animation:fadeUp .9s ease both}
+  .hero .btn{animation:fadeUp 1s ease both, pulse 2.2s infinite 1s}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0;justify-content:center}
+  .hero-meta span{background:rgba(255,255,255,.12);padding:6px 12px;
+    border-radius:8px;font-size:.85rem;animation:fadeUp .8s ease both}
+  .hero-meta span:nth-child(1){animation-delay:.1s}
+  .hero-meta span:nth-child(2){animation-delay:.2s}
+  .hero-meta span:nth-child(3){animation-delay:.3s}
+  .hero-meta span:nth-child(4){animation-delay:.4s}
+
+  /* floating decorative pills */
+  .float-pill{position:absolute;background:rgba(255,255,255,.12);
+    border:1px solid rgba(255,255,255,.2);padding:8px 14px;border-radius:999px;
+    font-size:.8rem;color:#fff;backdrop-filter:blur(6px);z-index:1;
+    animation:floatY 6s ease-in-out infinite}
+  .fp1{top:15%;left:6%;animation-delay:0s}
+  .fp2{top:25%;right:8%;animation-delay:1s}
+  .fp3{bottom:18%;left:10%;animation-delay:2s}
+  .fp4{bottom:28%;right:6%;animation-delay:1.5s}
+  @keyframes floatY{
+    0%,100%{transform:translateY(0) rotate(-2deg)}
+    50%{transform:translateY(-14px) rotate(2deg)}
+  }
+  @media(max-width:720px){.float-pill{display:none}}
+
+  /* ---------- MARQUEE ---------- */
+  .marquee{background:#0a355c;color:#fff;padding:14px 0;overflow:hidden;
+    white-space:nowrap;position:relative}
+  .marquee-track{display:inline-block;animation:marquee 22s linear infinite;font-weight:600}
+  .marquee-track span{margin:0 28px;color:#dbeafe}
+  .marquee-track span b{color:#ffb800}
+  @keyframes marquee{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+
+  /* ---------- FADE-UP ON SCROLL ---------- */
+  .reveal{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+  .reveal.d1{transition-delay:.1s}
+  .reveal.d2{transition-delay:.2s}
+  .reveal.d3{transition-delay:.3s}
+  .reveal.d4{transition-delay:.4s}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+
+  /* ---------- STATS COUNTER ---------- */
+  .stats{background:#fff;padding:40px 0;border-bottom:1px solid var(--border)}
+  .stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+    gap:20px;text-align:center}
+  .stat-num{font-size:2.2rem;font-weight:800;color:var(--brand);display:block;
+    background:linear-gradient(90deg,#0f4c81,#16a34a);-webkit-background-clip:text;
+    background-clip:text;-webkit-text-fill-color:transparent}
+  .stat-label{font-size:.85rem;color:var(--muted);font-weight:600}
+
+  /* ---------- PROBLEM ---------- */
+  .problem{background:#fff}
+  .problem ul{list-style:none;padding:0}
+  .problem li{padding:8px 0 8px 28px;position:relative;transition:.25s}
+  .problem li::before{content:"✕";position:absolute;left:0;color:#dc2626;font-weight:700}
+  .problem li:hover{transform:translateX(6px);color:#b91c1c}
+
+  /* ---------- CHAPTERS ---------- */
+  .chapters{background:#fff}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+  .card{background:#fff;border:1px solid var(--border);border-radius:var(--radius);
+    padding:18px;transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s, border-color .3s;
+    will-change:transform;position:relative;overflow:hidden}
+  .card::before{content:"";position:absolute;inset:0;border-radius:var(--radius);
+    background:linear-gradient(120deg,rgba(255,122,0,.08),transparent 60%);
+    opacity:0;transition:opacity .3s}
+  .card:hover{transform:translateY(-6px) scale(1.02);
+    box-shadow:0 14px 32px rgba(15,76,129,.14);border-color:var(--brand)}
+  .card:hover::before{opacity:1}
+  .card .num{font-size:.8rem;font-weight:700;color:var(--accent);letter-spacing:1px}
+
+  /* ---------- INCLUDED ---------- */
+  .included{background:#f0f7ff}
+  .included .grid{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+  .included .card{background:#fff;animation:floatY 5s ease-in-out infinite}
+  .included .card:nth-child(2n){animation-delay:.5s}
+  .included .card:nth-child(3n){animation-delay:1s}
+  .included .card:hover{animation-play-state:paused;transform:translateY(-6px) scale(1.02)}
+  .check{color:var(--green);font-weight:700;margin-right:6px;display:inline-block}
+
+  /* ---------- FOR WHOM ---------- */
+  .forwhom{background:#fff}
+  .forwhom .grid{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+  .forwhom .card{text-align:center;font-weight:600;font-size:1.05rem}
+
+  /* ---------- SAMPLE ---------- */
+  .sample{background:#fffef7;border-top:1px solid #fde68a;border-bottom:1px solid #fde68a}
+  .sample-box{background:#fff;border:2px dashed #f59e0b;border-radius:var(--radius);
+    padding:28px;text-align:center;position:relative;overflow:hidden}
+  .sample-box::after{content:"";position:absolute;inset:0;
+    background:linear-gradient(120deg,transparent,rgba(245,158,11,.15),transparent);
+    transform:translateX(-100%);animation:shimmer 3.5s infinite}
+  @keyframes shimmer{0%{transform:translateX(-100%)}60%{transform:translateX(100%)}100%{transform:translateX(100%)}}
+
+  /* ---------- TESTIMONIALS ---------- */
+  .testimonials{background:#fff}
+  .quote{background:#f9fafb;border-left:4px solid var(--accent);padding:18px;
+    border-radius:8px;margin-bottom:14px;font-style:italic;transition:.25s}
+  .quote:hover{transform:translateX(6px);background:#fff7ed;box-shadow:0 8px 20px rgba(255,122,0,.12)}
+  .quote cite{display:block;margin-top:8px;font-style:normal;font-weight:600;color:var(--brand-dark)}
+
+  /* ---------- AUTHOR ---------- */
+  .author{background:#f7f9fc}
+  .author-flex{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+  .avatar{width:80px;height:80px;border-radius:50%;background:var(--brand);color:#fff;
+    display:flex;align-items:center;justify-content:center;font-size:2rem;font-weight:700;
+    flex-shrink:0;animation:bob 3s ease-in-out infinite;box-shadow:0 8px 20px rgba(15,76,129,.3)}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+
+  /* ---------- PRICING ---------- */
+  .pricing{color:#fff;text-align:center;position:relative;overflow:hidden;
+    background:linear-gradient(135deg,#0a355c,#0f4c81,#1e6fb8,#0a355c);
+    background-size:300% 300%;animation:gradientMove 14s ease infinite}
+  .pricing h2{color:#fff}
+  .price-box{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.25);
+    border-radius:var(--radius);padding:32px;max-width:440px;margin:0 auto;
+    position:relative;backdrop-filter:blur(8px);animation:glow 3s ease-in-out infinite}
+  @keyframes glow{
+    0%,100%{box-shadow:0 0 0 0 rgba(255,180,0,.3)}
+    50%{box-shadow:0 0 40px 6px rgba(255,180,0,.25)}
+  }
+  .price{font-size:3rem;font-weight:800;color:#fff;
+    background:linear-gradient(90deg,#ffb800,#fff,#ffb800);
+    background-size:200% auto;-webkit-background-clip:text;background-clip:text;
+    -webkit-text-fill-color:transparent;animation:priceShine 3s linear infinite}
+  @keyframes priceShine{0%{background-position:0% center}100%{background-position:200% center}}
+  .price small{font-size:1rem;font-weight:400;color:#cbd5e1;
+    text-decoration:line-through;margin-left:8px;-webkit-text-fill-color:#cbd5e1}
+  .trust-badges{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;
+    margin-top:20px;font-size:.85rem;color:#dbeafe}
+  .trust-badges span{display:flex;align-items:center;gap:6px}
+
+  /* ---------- FAQ ---------- */
+  .faq{background:#fff}
+  .faq details{border:1px solid var(--border);border-radius:10px;padding:14px 18px;
+    margin-bottom:10px;background:#fff;transition:.25s}
+  .faq details:hover{border-color:var(--brand);box-shadow:0 4px 14px rgba(15,76,129,.08)}
+  .faq summary{font-weight:600;cursor:pointer;color:var(--brand-dark)}
+  .faq details[open]{border-color:var(--brand);background:#f8fbff}
+
+  /* ---------- FOOTER ---------- */
+  footer{background:#0a355c;color:#cbd5e1;padding:32px 0;font-size:.85rem;text-align:center}
+  footer a{color:#93c5fd;text-decoration:none;margin:0 8px}
+  footer a:hover{text-decoration:underline}
+
+  /* ---------- STICKY CTA + WHATSAPP CHIP ---------- */
+  .sticky-cta{position:fixed;bottom:0;left:0;right:0;background:#fff;
+    border-top:1px solid var(--border);padding:10px 16px;display:none;
+    justify-content:space-between;align-items:center;z-index:100;
+    box-shadow:0 -4px 16px rgba(0,0,0,.08)}
+  .sticky-cta .price-mini{font-weight:800;color:var(--brand-dark);font-size:1.2rem}
+  .wa-chip{position:fixed;bottom:22px;right:22px;width:56px;height:56px;
+    background:#16a34a;color:#fff;border-radius:50%;display:flex;align-items:center;
+    justify-content:center;font-size:1.6rem;text-decoration:none;z-index:200;
+    box-shadow:0 8px 24px rgba(22,163,74,.5);animation:waBob 2.5s ease-in-out infinite}
+  .wa-chip:hover{background:#128a3e}
+  @keyframes waBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+
+  @media(max-width:640px){
+    h1{font-size:1.7rem}
+    h2{font-size:1.35rem}
+    section{padding:40px 0}
+    .hero{padding:56px 0 70px}
+    .sticky-cta{display:flex}
+    body{padding-bottom:70px}
+    .author-flex{flex-direction:column;text-align:center}
+    .wa-chip{bottom:80px}
+  }
+
+  /* Respect reduced motion */
+  @media (prefers-reduced-motion: reduce){
+    *,*::before,*::after{animation:none !important;transition:none !important}
+  }
+</style>
 </head>
-<body class="has-bar">
+<body>
 
-<!-- ================= HERO ================= -->
+<!-- SCROLL PROGRESS BAR -->
+<div id="progress"></div>
+
+<!-- HERO -->
 <header class="hero">
-  <div class="top"><div class="wrap">
-    <a class="logo" href="#">Career<span>.</span>Handbook</a>
-    <a class="small" href="#offer">Get the Guide</a>
-  </div></div>
-
-  <div class="wrap">
-    <div>
-      <span class="kicker reveal">The Indian Career Handbook</span>
-      <h1 class="reveal d1" style="margin-top:22px">First Job<br><em>Without</em> Experience</h1>
-      <p class="sub reveal d2">The complete Indian fresher's guide to getting hired. Build your resume, find genuine jobs, crack interviews and get your first salary, even if you have zero experience.</p>
-      <div class="cta-row reveal d3">
-        <a class="btn btn-gold" href="YOUR-PAYMENT-LINK">Get Instant Access</a>
-        <a class="btn btn-line" href="#inside">See What's Inside</a>
-      </div>
-      <p class="note reveal d3"><b>102 pages</b> · PDF + editable Word resume templates · Read on phone, tablet or computer</p>
+  <span class="float-pill fp1">📄 102 Pages</span>
+  <span class="float-pill fp2">⚡ Instant Download</span>
+  <span class="float-pill fp3">🗣️ Hindi-Friendly</span>
+  <span class="float-pill fp4">🎯 30-Day Plan</span>
+  <div class="wrap center">
+    <span class="badge">🇮🇳 Made for Indian Freshers</span>
+    <h1>First Job Without Experience</h1>
+    <p style="font-size:1.15rem;max-width:640px;margin:0 auto 20px">
+      The complete Indian fresher's guide to getting hired — without experience,
+      without connections, without confusion.
+    </p>
+    <div class="hero-meta">
+      <span>📄 102 Pages</span>
+      <span>📱 PDF + Word Templates</span>
+      <span>⚡ Instant Download</span>
+      <span>🗣️ Hindi-Friendly</span>
     </div>
-
-    <div class="book-stage reveal d2" aria-hidden="true">
-      <div class="book">
-        <div class="b-top">THE INDIAN CAREER HANDBOOK</div>
-        <div class="b-title">FIRST JOB<br>WITHOUT<br>EXPERIENCE</div>
-        <div class="b-line"></div>
-        <div class="b-sub">The Complete Indian Fresher's Guide to Getting Hired</div>
-        <div class="b-foot"><span>10th · 12th · GRADUATES</span><span>2027</span></div>
-      </div>
-    </div>
+    <a href="#pricing" class="btn pulse">Get the Guide – ₹499</a>
+    <p style="margin-top:14px;font-size:.85rem;color:#93c5fd">
+      One-time payment · Lifetime access · No subscription
+    </p>
   </div>
 </header>
 
-<!-- ================= TRUST STRIP ================= -->
-<div class="strip"><div class="wrap"><ul>
-  <li>3 Resume Templates</li><li>50 Interview Answers</li><li>100 English Sentences</li><li>30-Day Action Plan</li><li>Job Scam Checklist</li>
-</ul></div></div>
+<!-- MARQUEE -->
+<div class="marquee">
+  <div class="marquee-track">
+    <span>✅ <b>3 Resume Templates</b></span>
+    <span>✅ <b>50 Interview Answers</b></span>
+    <span>✅ <b>100 English Sentences</b></span>
+    <span>✅ <b>30-Day Action Plan</b></span>
+    <span>✅ <b>Scam Checklist</b></span>
+    <span>✅ <b>20 WhatsApp Scripts</b></span>
+    <span>✅ <b>3 Resume Templates</b></span>
+    <span>✅ <b>50 Interview Answers</b></span>
+    <span>✅ <b>100 English Sentences</b></span>
+    <span>✅ <b>30-Day Action Plan</b></span>
+    <span>✅ <b>Scam Checklist</b></span>
+    <span>✅ <b>20 WhatsApp Scripts</b></span>
+  </div>
+</div>
 
-<!-- ================= PROBLEM ================= -->
-<section>
-  <div class="wrap two">
-    <div>
-      <span class="kicker" style="color:#a68545">The Problem</span>
-      <h2 style="margin-top:16px">Everyone asks for experience.<br>Nobody tells you how to start.</h2>
-      <div class="gold-rule"></div>
-      <p class="lead">Most freshers do not fail because they are not capable. They fail because nobody showed them how hiring really works. This guide does exactly that, in simple English with Hindi help.</p>
-    </div>
-    <ul class="pain">
-      <li>You do not know what to write in a resume with no experience.</li>
-      <li>You get nervous when someone says "Tell me about yourself".</li>
-      <li>You are unsure which job websites are genuine and which are scams.</li>
-      <li>You do not understand CTC, in-hand salary, PF or probation.</li>
-      <li>You apply, wait, and never know what to do next.</li>
+<!-- STATS COUNTER -->
+<section class="stats">
+  <div class="wrap stats-grid">
+    <div class="reveal"><span class="stat-num" data-count="102">0</span><span class="stat-label">Pages</span></div>
+    <div class="reveal d1"><span class="stat-num" data-count="10">0</span><span class="stat-label">Chapters</span></div>
+    <div class="reveal d2"><span class="stat-num" data-count="50">0</span><span class="stat-label">Q&A</span></div>
+    <div class="reveal d3"><span class="stat-num" data-count="100">0</span><span class="stat-label">Sentences</span></div>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section class="problem">
+  <div class="wrap">
+    <h2 class="reveal">Everyone asks for experience. Nobody tells you how to start.</h2>
+    <ul>
+      <li class="reveal">Resume samajh nahi aata — kya likhein, kya na likhein?</li>
+      <li class="reveal d1">Interview mein English bolne se darr lagta hai</li>
+      <li class="reveal d2">Job scams se kaise bachein — pata nahi</li>
+      <li class="reveal d3">Salary, CTC, PF, ESI — sab confusion hai</li>
+      <li class="reveal d4">Har jagah "2 saal experience chahiye" likha hota hai</li>
     </ul>
   </div>
 </section>
 
-<!-- ================= INSIDE ================= -->
-<section id="inside" style="background:#fff">
+<!-- CHAPTERS -->
+<section class="chapters">
   <div class="wrap">
-    <div class="center">
-      <span class="kicker" style="color:#a68545">Inside The Guide</span>
-      <h2 style="margin-top:16px">Ten chapters. One clear path.</h2>
-      <div class="gold-rule"></div>
-      <p class="lead">Every chapter teaches something you can do the same day.</p>
-    </div>
-    <div class="chapters">
-      <div class="ch"><div class="n">01</div><div><h3>Understanding the Job Market</h3><p>What employers expect from freshers, and the jobs open to 10th, 12th and graduates.</p></div></div>
-      <div class="ch"><div class="n">02</div><div><h3>Finding the Right Job</h3><p>Naukri, Indeed, Apna, WorkIndia, LinkedIn and the government NCS portal, step by step.</p></div></div>
-      <div class="ch"><div class="n">03</div><div><h3>20 Jobs Without Experience</h3><p>Skills needed, daily work, indicative pay and growth for each role.</p></div></div>
-      <div class="ch"><div class="n">04</div><div><h3>Build a Resume</h3><p>Three complete, editable templates and what to write when experience is empty.</p></div></div>
-      <div class="ch"><div class="n">05</div><div><h3>Applying Professionally</h3><p>Ready WhatsApp, email and LinkedIn messages with Hindi meanings.</p></div></div>
-      <div class="ch"><div class="n">06</div><div><h3>Interview Preparation</h3><p>50 common questions with strong, honest sample answers and a full mock interview.</p></div></div>
-      <div class="ch"><div class="n">07</div><div><h3>Basic English for Jobs</h3><p>100 practical sentences with Hindi meaning, pronunciation and real situations.</p></div></div>
-      <div class="ch"><div class="n">08</div><div><h3>Salary &amp; Employment</h3><p>CTC vs in-hand, PF, ESI, probation, offer letters and polite negotiation.</p></div></div>
-      <div class="ch"><div class="n">09</div><div><h3>Avoid Job Scams</h3><p>Red flags, how to verify a company and where to report fraud in India.</p></div></div>
-      <div class="ch"><div class="n">10</div><div><h3>Your 30-Day Action Plan</h3><p>A day-by-day roadmap with a printable application tracker.</p></div></div>
+    <h2 class="reveal">Inside the Guide — 10 Chapters</h2>
+    <div class="grid">
+      <div class="card reveal"><div class="num">CHAPTER 01</div><h3>Understanding the Job Market</h3><p class="muted">Freshers ke liye kaunse sectors hiring karte hain.</p></div>
+      <div class="card reveal d1"><div class="num">CHAPTER 02</div><h3>Finding the Right Job</h3><p class="muted">Naukri, Indeed, Apna, LinkedIn — kaise use karein.</p></div>
+      <div class="card reveal d2"><div class="num">CHAPTER 03</div><h3>20 Jobs Without Experience</h3><p class="muted">Real roles jo freshers ko hire karte hain.</p></div>
+      <div class="card reveal d3"><div class="num">CHAPTER 04</div><h3>Build a Resume</h3><p class="muted">3 editable Word templates included.</p></div>
+      <div class="card reveal"><div class="num">CHAPTER 05</div><h3>Applying Professionally</h3><p class="muted">WhatsApp, email, LinkedIn message scripts.</p></div>
+      <div class="card reveal d1"><div class="num">CHAPTER 06</div><h3>Interview Preparation</h3><p class="muted">50 Q&A + mock interview framework.</p></div>
+      <div class="card reveal d2"><div class="num">CHAPTER 07</div><h3>Basic English for Jobs</h3><p class="muted">100 sentences with Hindi meaning.</p></div>
+      <div class="card reveal d3"><div class="num">CHAPTER 08</div><h3>Salary & Employment</h3><p class="muted">CTC, PF, ESI, negotiation basics.</p></div>
+      <div class="card reveal"><div class="num">CHAPTER 09</div><h3>Avoid Job Scams</h3><p class="muted">Red flags + verification checklist.</p></div>
+      <div class="card reveal d1"><div class="num">CHAPTER 10</div><h3>Your 30-Day Action Plan</h3><p class="muted">Day-by-day roadmap to your first job.</p></div>
     </div>
   </div>
 </section>
 
-<!-- ================= BONUS ================= -->
-<section class="dark">
+<!-- INCLUDED -->
+<section class="included">
   <div class="wrap">
-    <div class="center">
-      <span class="kicker">Included</span>
-      <h2 style="margin-top:16px">Worksheets you can print and use</h2>
-      <div class="gold-rule"></div>
-    </div>
-    <div class="grid3">
-      <div class="card">
-        <svg class="ic" viewBox="0 0 40 40"><path d="M9 4h16l8 8v24H9zM25 4v8h8M15 20h12M15 26h12M15 32h7"/></svg>
-        <h3>20 WhatsApp Messages</h3><p>Copy-ready messages for HR: applying, following up, rescheduling and thanking.</p>
-      </div>
-      <div class="card">
-        <svg class="ic" viewBox="0 0 40 40"><rect x="5" y="7" width="30" height="27" rx="2"/><path d="M5 15h30M13 3v8M27 3v8M13 24l5 5 9-9"/></svg>
-        <h3>Trackers &amp; Checklists</h3><p>Application tracker, interview checklist, salary comparison and 30-day calendar.</p>
-      </div>
-      <div class="card">
-        <svg class="ic" viewBox="0 0 40 40"><path d="M20 3l14 6v10c0 9-6 15-14 18C12 34 6 28 6 19V9zM20 13v11M20 29v1"/></svg>
-        <h3>Scam Identification</h3><p>A simple checklist to test any job offer before you share money or documents.</p>
-      </div>
+    <h2 class="reveal">What You Get</h2>
+    <div class="grid">
+      <div class="card reveal"><span class="check">✓</span>3 Resume Templates (editable Word)</div>
+      <div class="card reveal d1"><span class="check">✓</span>50 Interview Questions & Answers</div>
+      <div class="card reveal d2"><span class="check">✓</span>100 English Sentences (Hindi support)</div>
+      <div class="card reveal d3"><span class="check">✓</span>20 WhatsApp Messages for HR</div>
+      <div class="card reveal"><span class="check">✓</span>30-Day Action Plan Tracker</div>
+      <div class="card reveal d1"><span class="check">✓</span>Job Scam Identification Checklist</div>
     </div>
   </div>
 </section>
 
-<!-- ================= AUDIENCE ================= -->
-<section>
+<!-- FOR WHOM -->
+<section class="forwhom">
   <div class="wrap">
-    <div class="center">
-      <span class="kicker" style="color:#a68545">Made For</span>
-      <h2 style="margin-top:16px">Written for the first-time job seeker</h2>
-      <div class="gold-rule"></div>
-    </div>
-    <div class="aud">
-      <div><h3>10th &amp; 12th Pass</h3><p>Retail, warehouse, telecalling, data entry, cashier and more.</p></div>
-      <div><h3>Fresh Graduates</h3><p>B.Com, B.A. and B.Sc. looking for back-office, accounts and support roles.</p></div>
-      <div><h3>Small-Town Candidates</h3><p>Guidance that works without big-city contacts or expensive coaching.</p></div>
-      <div><h3>Nervous Beginners</h3><p>Simple English, Hindi help and practice scripts to build confidence.</p></div>
+    <h2 class="reveal">Made For</h2>
+    <div class="grid">
+      <div class="card reveal">🎓 10th & 12th Pass</div>
+      <div class="card reveal d1">🎓 Fresh Graduates</div>
+      <div class="card reveal d2">🏙️ Small-Town Candidates</div>
+      <div class="card reveal d3">😰 Nervous Beginners</div>
     </div>
   </div>
 </section>
 
-<!-- ================= OFFER ================= -->
-<section class="offer" id="offer">
+<!-- SAMPLE -->
+<section class="sample">
   <div class="wrap center">
-    <span class="kicker">Your Copy</span>
-    <h2 style="margin-top:16px">Start your job search today</h2>
-    <div class="offer-card">
-      <div class="kicker" style="font-size:.7rem">Complete Edition · Instant Download</div>
-      <div class="price"><small>₹</small>499</div>
-      <p style="color:#9fb0cc;font-size:.88rem">One-time payment</p>
-      <ul class="ticks">
-        <li>102-page A4 guide in PDF, with clickable contents</li>
-        <li>3 editable resume templates (Word file)</li>
-        <li>50 interview questions with sample answers</li>
-        <li>100 spoken English sentences with Hindi meaning</li>
-        <li>20 HR message templates and printable worksheets</li>
-        <li>30-day plan and job scam checklist</li>
-      </ul>
-      <a class="btn btn-gold" href="YOUR-PAYMENT-LINK">Buy Now</a>
-      <p class="secure">Secure payment · Download link shown right after payment</p>
+    <h2 class="reveal">Not sure? Read a Free Sample Chapter</h2>
+    <div class="sample-box reveal d1">
+      <p>Preview Chapter 4 — "Build a Resume That Gets Shortlisted" before you buy.</p>
+      <a href="#sample-link" class="btn btn-green" style="margin-top:8px">📥 Download Free Sample</a>
+      <p class="muted" style="margin-top:12px;font-size:.85rem">No email required · Instant PDF</p>
     </div>
   </div>
 </section>
 
-<!-- ================= FAQ ================= -->
-<section style="background:#fff">
+<!-- TESTIMONIALS -->
+<section class="testimonials">
   <div class="wrap">
-    <div class="center">
-      <span class="kicker" style="color:#a68545">Questions</span>
-      <h2 style="margin-top:16px">Before you decide</h2>
-      <div class="gold-rule"></div>
+    <h2 class="reveal">What Readers Say</h2>
+    <div class="quote reveal">
+      "Resume template use karke 3 interview calls aaye. Pehle kabhi reply nahi aata tha."
+      <cite>— Rahul, B.Com Graduate, Indore</cite>
     </div>
-    <div class="faq">
-      <details><summary>Will this guarantee me a job?</summary><p>No. No book can honestly promise that. This guide gives you a clear method, ready templates and daily practice. Your results depend on your qualifications, location, effort and the openings available.</p></details>
-      <details><summary>Is it in English or Hindi?</summary><p>The guide is in simple Indian English, with Hindi meanings where they help, such as message templates and the 100 spoken sentences.</p></details>
-      <details><summary>What do I receive after payment?</summary><p>A PDF guide of 102 pages and an editable Word file with three resume templates. You can read them on a phone, tablet or computer, and print the worksheets.</p></details>
-      <details><summary>Do I need experience or a degree?</summary><p>No. The guide covers jobs for 10th pass, 12th pass and graduates, and starts from zero.</p></details>
-      <details><summary>Are the salary figures guaranteed?</summary><p>No. Salary ranges are indicative estimates only. Pay changes with city, employer, skills and working hours, and they are not job offers.</p></details>
-      <details><summary>I have a problem with my download. Who helps?</summary><p>Write to <a href="mailto:support@yourdomain.com">support@yourdomain.com</a> with your payment details and we will help you.</p></details>
+    <div class="quote reveal d1">
+      "Interview answers aur English sentences ne confidence de diya. 2nd interview mein select ho gaya."
+      <cite>— Priya, 12th Pass, Lucknow</cite>
+    </div>
+    <div class="quote reveal d2">
+      "30-day plan follow kiya, 4th week mein job offer mil gaya."
+      <cite>— Amit, Diploma Holder, Patna</cite>
+    </div>
+    <p class="muted center" style="font-size:.8rem">⚠️ Placeholder testimonials — replace with real reader feedback before launch.</p>
+  </div>
+</section>
+
+<!-- AUTHOR -->
+<section class="author">
+  <div class="wrap">
+    <h2 class="reveal">About the Author</h2>
+    <div class="author-flex reveal d1">
+      <div class="avatar">A</div>
+      <div>
+        <h3>[Your Name]</h3>
+        <p class="muted">[1–2 lines: background, experience with hiring/careers, why you wrote this guide.]</p>
+        <p class="muted">Contact: <a href="mailto:support@yourdomain.com">support@yourdomain.com</a></p>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ================= LEGAL ================= -->
-<div class="disclaimer"><div class="wrap">
-  <b>Disclaimer.</b> This product provides general information and guidance. It does not guarantee a job, interview or salary. Employment outcomes depend on individual qualifications, location and employer requirements. Salary figures are indicative estimates. Laws, scheme rules and website features can change, so confirm important details on official websites. This guide is independent and is not connected to any job portal or employer. Examples and sample resumes are fictional.
-</div></div>
+<!-- PRICING -->
+<section class="pricing" id="pricing">
+  <div class="wrap">
+    <h2 class="reveal">Get Instant Access</h2>
+    <div class="price-box reveal d1">
+      <p style="color:#dbeafe;margin-bottom:4px">Complete Edition</p>
+      <div class="price">₹499 <small>₹999</small></div>
+      <p style="color:#dbeafe;margin:10px 0 22px">One-time payment · Lifetime access</p>
+      <!-- ⚠️ REPLACE with your real payment link -->
+      <a href="https://rzp.io/l/YOUR-REAL-LINK" class="btn pulse">Buy Now – ₹499</a>
+      <div class="trust-badges">
+        <span>🔒 Secure Payment</span>
+        <span>⚡ Instant Download</span>
+        <span>💳 UPI / Card / NetBanking</span>
+      </div>
+      <p style="margin-top:18px;font-size:.85rem;color:#93c5fd">
+        <a href="#refund" style="color:#93c5fd">7-Day Refund</a> ·
+        <a href="#privacy" style="color:#93c5fd">Privacy</a> ·
+        <a href="#terms" style="color:#93c5fd">Terms</a>
+      </p>
+    </div>
+  </div>
+</section>
 
+<!-- FAQ -->
+<section class="faq">
+  <div class="wrap">
+    <h2 class="reveal">Frequently Asked Questions</h2>
+    <details class="reveal"><summary>Will this guarantee me a job?</summary><p>No. This guide improves your preparation, resume, and interview confidence. Hiring depends on many factors — but you'll be far better prepared than most freshers.</p></details>
+    <details class="reveal d1"><summary>Is it in English or Hindi?</summary><p>Simple English with Hindi support (especially Chapter 7 — 100 English sentences with Hindi meaning).</p></details>
+    <details class="reveal d2"><summary>What do I receive after payment?</summary><p>Instant download link via email — PDF guide + editable Word resume templates + worksheets.</p></details>
+    <details class="reveal d3"><summary>Do I need experience or a degree?</summary><p>No. It's designed for 10th/12th pass, fresh graduates, diploma holders, and anyone starting their first job.</p></details>
+    <details class="reveal"><summary>Are salary figures guaranteed?</summary><p>No. Salary ranges are realistic market estimates, not promises.</p></details>
+    <details class="reveal d1"><summary>What if I have a download problem?</summary><p>Email us at <a href="mailto:support@yourdomain.com">support@yourdomain.com</a> — we reply within 24 hours.</p></details>
+    <details class="reveal d2"><summary>What is your refund policy?</summary><p>7-day refund if you're not satisfied. Email us with your order ID.</p></details>
+  </div>
+</section>
+
+<!-- FOOTER -->
 <footer>
-  © 2026 Your Name / Brand &nbsp;·&nbsp;
-  <a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="mailto:support@yourdomain.com">Contact</a>
+  <div class="wrap">
+    <p><strong>First Job Without Experience</strong> — The Indian Career Handbook</p>
+    <p style="margin:10px 0">
+      <a href="#refund">Refund Policy</a> ·
+      <a href="#privacy">Privacy Policy</a> ·
+      <a href="#terms">Terms</a> ·
+      <a href="mailto:support@yourdomain.com">Contact</a>
+    </p>
+    <p class="muted" style="font-size:.8rem;color:#94a3b8">
+      General information only. No job guarantee. Salary figures are estimates.
+      Examples are fictional. © 2025 [Your Name]. All rights reserved.
+    </p>
+  </div>
 </footer>
 
-<!-- sticky buy bar (mobile only) -->
-<div class="buybar"><b>₹499</b><a class="btn btn-gold" href="YOUR-PAYMENT-LINK">Buy Now</a></div>
+<!-- STICKY MOBILE CTA -->
+<div class="sticky-cta">
+  <div>
+    <div class="price-mini">₹499</div>
+    <div style="font-size:.7rem;color:#6b7280">One-time · Instant</div>
+  </div>
+  <a href="https://rzp.io/l/YOUR-REAL-LINK" class="btn pulse" style="padding:12px 22px;font-size:.95rem">Buy Now</a>
+</div>
+
+<!-- WHATSAPP FLOATING CHIP -->
+<a href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20have%20a%20question%20about%20the%20guide"
+   class="wa-chip" aria-label="WhatsApp" target="_blank" rel="noopener">💬</a>
+
+<script>
+/* ---------- SCROLL PROGRESS ---------- */
+const progress = document.getElementById('progress');
+window.addEventListener('scroll', () => {
+  const scrolled = window.scrollY;
+  const total = document.body.scrollHeight - window.innerHeight;
+  progress.style.width = (scrolled / total) * 100 + '%';
+}, {passive:true});
+
+/* ---------- SCROLL REVEAL ---------- */
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('in');
+      io.unobserve(e.target);
+    }
+  });
+}, {threshold: 0.12, rootMargin: '0px 0px -40px 0px'});
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+/* ---------- NUMBER COUNTER ---------- */
+const counters = document.querySelectorAll('[data-count]');
+const cio = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (!e.isIntersecting) return;
+    const el = e.target;
+    const target = +el.dataset.count;
+    const dur = 1400;
+    const start = performance.now();
+    const ease = t => 1 - Math.pow(1 - t, 3);
+    const tick = now => {
+      const p = Math.min((now - start) / dur, 1);
+      el.textContent = Math.floor(ease(p) * target);
+      if (p < 1) requestAnimationFrame(tick);
+      else el.textContent = target;
+    };
+    requestAnimationFrame(tick);
+    cio.unobserve(el);
+  });
+}, {threshold: 0.5});
+counters.forEach(c => cio.observe(c));
+
+/* ---------- 3D TILT ON CHAPTER CARDS ---------- */
+document.querySelectorAll('.chapters .card').forEach(card => {
+  card.addEventListener('mousemove', e => {
+    const r = card.getBoundingClientRect();
+    const x = (e.clientX - r.left) / r.width - 0.5;
+    const y = (e.clientY - r.top) / r.height - 0.5;
+    card.style.transform =
+      `perspective(800px) rotateY(${x * 8}deg) rotateX(${-y * 8}deg) translateY(-6px) scale(1.02)`;
+  });
+  card.addEventListener('mouseleave', () => {
+    card.style.transform = '';
+  });
+});
+</script>
 
 </body>
 </html>
