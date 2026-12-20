@@ -1,356 +1,200 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>First Job Without Experience — KalamCulture</title>
-  <style>
-    :root {
-      --bg: #F5F0E8;
-      --surface: #FFFFFF;
-      --primary: #1A2E22;
-      --primary-hover: #243F2F;
-      --accent: #B08D57;
-      --text: #1F2421;
-      --muted: #5C635E;
-      --border: #E2DACB;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: 'Inter', sans-serif;
-      background-color: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-    }
-    .container { max-width: 960px; margin: 0 auto; padding: 0 20px; }
-
-    /* Header */
-    header {
-      padding: 20px 0;
-      border-bottom: 1px solid var(--border);
-      background: var(--bg);
-      position: sticky;
-      top: 0;
-      z-index: 10;
-    }
-    .nav {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      text-decoration: none;
-      color: var(--primary);
-      font-weight: 700;
-      font-size: 1.15rem;
-      letter-spacing: -0.02em;
-    }
-    .brand-mark {
-      background: var(--primary);
-      color: var(--accent);
-      width: 34px;
-      height: 34px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-family: 'Playfair Display', serif;
-      font-weight: 700;
-      font-size: 1.2rem;
-    }
-    .nav-cta {
-      color: var(--primary);
-      text-decoration: none;
-      font-size: 0.9rem;
-      font-weight: 600;
-      border-bottom: 1px solid var(--accent);
-      padding-bottom: 2px;
-    }
-
-    /* Mobile-Friendly Hero (Fixed Stack) */
-    .hero {
-      padding: 40px 0 36px;
-      display: flex;
-      flex-direction: column-reverse;
-      gap: 32px;
-      align-items: center;
-      text-align: center;
-    }
-    .hero div #1 (Text) {
-      width: 100%;
-    }
-    .eyebrow {
-      font-size: 0.75rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 10px;
-    }
-    h1 {
-      font-family: 'Playfair Display', serif;
-      font-size: 2.2rem;
-      line-height: 1.1;
-      color: var(--primary);
-      margin-bottom: 12px;
-    }
-    h1 em {
-      font-style: italic;
-      color: var(--accent);
-    }
-    .hero p {
-      color: var(--muted));
-      font-size: 0.95rem;
-      margin-bottom: 20px;
-      max-width: 420px;
-      margin-left: auto;
-      margin-right: auto;
-    }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      background: var(--primary);
-      color: #FFFFFF;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 0.95rem;
-      padding: 14px 24px;
-      border-radius: 4px;
-      transition: background 0.2s ease;
-      cursor: pointer;
-      border: none;
-    }
-    .btn:hover { background: var(--primary-hover; }
-    .sub-note {
-      margin-top: 10px;
-      font-size: 0.8rem;
-      color: var(--muted);
-    }
-
-    /* Book Cover Mockup */
-    .hero div #2 (Cover) {
-      width: 100%;
-      display: flex;
-      justify-content: center;
-    }
-    .book-cover {
-      width: 250px;
-      min-height: 350px;
-      background: var(--primary);
-      color: #FFFFFF;
-      padding: 28px 22px;
-      border-radius: 4px 10px 10px 4px;
-      border-left: 6px solid #101D15;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-    .book-cover .b-brand {
-      font-size: 0.75rem;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--accent);
-      font-weight: 600;
-    }
-    .book-cover .b-title {
-      font-family: 'Playfair Display', serif;
-      font-size: 1.8rem;
-      line-height: 1.15;
-      text-transform: uppercase;
-      margin: 20px 0;
-    }
-    .book-cover .b-foot {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      border-top: 1px solid rgba(176,141,87, 0.35);
-      padding-top: 12px;
-      font-size: 0.75rem;
-      color: #D7D2C8;
-    }
-    .book-cover .b-vol {
-      font-family: 'Playfair Display', serif;
-      font-size: 1.6rem;
-      color: var(--accent);
-      line-height: 1;
-    }
-
-    /* Benefits / Offer Section */
-    section {
-      padding: 40px 0;
-      border-top: 1px solid var(--border);
-    }
-    .grid-3 {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 16px;
-    }
-    .card {
-      background: var(--surface);
-      padding: 24px;
-      border: 1px solid var(--border);
-      border-radius: 6px;
-    }
-    .offer-box {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      padding: 32px 24px;
-      text-align: center;
-      border-radius: 8px;
-    }
-    .price-row {
-      display: flex;
-      justify-content: center;
-      align-items: baseline;
-      gap: 8px;
-      margin: 12px 0 16px;
-    }
-    .price {
-      font-family: 'Playfair Display', serif;
-      font-size: 2.5rem;
-      font-weight: 700;
-      color: var(--primary);
-    }
-    .check-list {
-      text-align: left;
-      list-style: none;
-      margin: 20px 0;
-      max-width: 360px;
-      margin-left: auto;
-      margin-right: auto;
-    }
-    .check-list li {
-      padding: 6px 0;
-      border-bottom: 1px dashed var(--border);
-      font-size: 0.95rem;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    /* Footer */
-    footer {
-      padding: 30px 0;
-      text-align: center;
-      border-top: 1px solid var(--border);
-      font-size: 0.85rem;
-      color: var(--muted);
-    }
-
-    /* Desktop Media Query */
-    @media (min-width: 768px) {
-      .hero {
-        padding: 56px 0 48px;
-        flex-direction: row;
-        gap: 40px;
-        align-items: center;
-        text-align: left;
-      }
-      .hero div #1 (Text) { width: 55%; }
-      .hero div #2 (Cover) { width: 45%; }
-      .eyebrow { font-size: 0.78rem; text-align: left; }
-      h1 { font-size: 3.2rem; text-align: left; }
-      .hero p { font-size: 1.05rem; margin-left: 0; margin-right: 0; }
-      .btn { justify-content: center; width: auto; }
-      .grid-3 { grid-template-columns: repeat(3, 1fr); gap: 20px; }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>First Job Without Experience | The Complete Indian Fresher's Guide</title>
+<meta name="description" content="A 100+ page guide with resume templates, interview answers, English sentences and a 30-day plan to help Indian freshers get their first job.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<!--
+  =====================  EDIT THESE 4 THINGS  =====================
+  1. PAYMENT LINK : search for  YOUR-PAYMENT-LINK  (Razorpay / Instamojo / Cashfree etc.)
+  2. PRICE        : search for  499  and change it
+  3. EMAIL        : search for  support@yourdomain.com
+  4. In your payment tool, set the "after payment" redirect to  thank-you.html
+  =================================================================
+-->
 </head>
-<body>
+<body class="has-bar">
 
-  <header>
-    <div class="container nav">
-      <a href="/" class="brand">
-        <span class="brand-mark">K</span>
-        <span>KalamCulture</span>
-      </a>
-      <a href="#buy" class="nav-cta">Get E-book — ₹99</a>
+<!-- ================= HERO ================= -->
+<header class="hero">
+  <div class="top"><div class="wrap">
+    <a class="logo" href="#">Career<span>.</span>Handbook</a>
+    <a class="small" href="#offer">Get the Guide</a>
+  </div></div>
+
+  <div class="wrap">
+    <div>
+      <span class="kicker reveal">The Indian Career Handbook</span>
+      <h1 class="reveal d1" style="margin-top:22px">First Job<br><em>Without</em> Experience</h1>
+      <p class="sub reveal d2">The complete Indian fresher's guide to getting hired. Build your resume, find genuine jobs, crack interviews and get your first salary, even if you have zero experience.</p>
+      <div class="cta-row reveal d3">
+        <a class="btn btn-gold" href="YOUR-PAYMENT-LINK">Get Instant Access</a>
+        <a class="btn btn-line" href="#inside">See What's Inside</a>
+      </div>
+      <p class="note reveal d3"><b>102 pages</b> · PDF + editable Word resume templates · Read on phone, tablet or computer</p>
     </div>
-  </header>
 
-  <main>
-    <!-- Hero (Responsive Stack) -->
-    <section class="hero container">
-      <div id="hero-text">
-        <div class="eyebrow">The Digital Bookstore · Vol. 01 / 2026</div>
-        <h1>Ideas that move <em>you forward.</em></h1>
-        <p>Practical, no-fluff e-books built for your next step in career, money, and personal growth.</p>
-        <a href="#buy" class="btn">Buy Now for ₹99 ↗</a>
-        <div class="sub-note">Digital PDF · Instant access after payment · Secure checkout by Razorpay</div>
+    <div class="book-stage reveal d2" aria-hidden="true">
+      <div class="book">
+        <div class="b-top">THE INDIAN CAREER HANDBOOK</div>
+        <div class="b-title">FIRST JOB<br>WITHOUT<br>EXPERIENCE</div>
+        <div class="b-line"></div>
+        <div class="b-sub">The Complete Indian Fresher's Guide to Getting Hired</div>
+        <div class="b-foot"><span>10th · 12th · GRADUATES</span><span>2027</span></div>
       </div>
-      <div id="hero-cover">
-        <div class="book-cover">
-          <div class="b-brand">KalamCulture</div>
-          <div class="b-category">Career Guide</div>
-          <div class="b-title">First Job Without Experience</div>
-          <div class="b-foot">
-            <span class="b-sub">A practical guide<br />to getting started</span>
-            <span class="b-vol">01</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- What's Inside -->
-    <section id="features">
-      <div class="container">
-        <div class="eyebrow">Inside the Guide</div>
-        <h2 class="section-title">Everything you need for your first offer.</h2>
-        <div class="grid-3">
-          <div class="card">
-            <h3>Entry-Level Search</h3>
-            <p>Find genuine fresher opportunities without getting lost.</p>
-          </div>
-          <div class="card">
-            <h3>Simple Resume Builder</h3>
-            <p>Build a clean, one-page resume with zero experience.</p>
-          </div>
-          <div class="card">
-            <h3>Interview Preparation</h3>
-            <p>Answer HR questions confidently.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Pricing / Checkout -->
-    <section id="buy">
-      <div class="container">
-        <div class="offer-box">
-          <div class="eyebrow">Career · Beginner Guide</div>
-          <h2 class="section-title">First Job Without Experience</h2>
-          <div class="price-row">
-            <span class="price">₹99</span>
-            <span class="price-note">one-time payment</span>
-          </div>
-          <ul class="check-list">
-            <li>Simple, actionable fresher roadmap</li>
-            <li>Resume structure &amp; interview checklist</li>
-            <li>Clean Digital PDF readable on phone &amp; laptop</li>
-            <li>Instant download access after payment</li>
-          </ul>
-          <br />
-          <!-- Replace with live Razorpay link -->
-          <a href="PASTE_RAZORPAY_LINK_HERE" class="btn" style="width: 100%;">Buy E-book Now — ₹99 ↗</a>
-          <div class="sub-note">🔒 Secure checkout powered by Razorpay</div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="container">
-      <p>&copy; 2026 KalamCulture. All rights reserved.</p>
     </div>
-  </footer>
+  </div>
+</header>
+
+<!-- ================= TRUST STRIP ================= -->
+<div class="strip"><div class="wrap"><ul>
+  <li>3 Resume Templates</li><li>50 Interview Answers</li><li>100 English Sentences</li><li>30-Day Action Plan</li><li>Job Scam Checklist</li>
+</ul></div></div>
+
+<!-- ================= PROBLEM ================= -->
+<section>
+  <div class="wrap two">
+    <div>
+      <span class="kicker" style="color:#a68545">The Problem</span>
+      <h2 style="margin-top:16px">Everyone asks for experience.<br>Nobody tells you how to start.</h2>
+      <div class="gold-rule"></div>
+      <p class="lead">Most freshers do not fail because they are not capable. They fail because nobody showed them how hiring really works. This guide does exactly that, in simple English with Hindi help.</p>
+    </div>
+    <ul class="pain">
+      <li>You do not know what to write in a resume with no experience.</li>
+      <li>You get nervous when someone says "Tell me about yourself".</li>
+      <li>You are unsure which job websites are genuine and which are scams.</li>
+      <li>You do not understand CTC, in-hand salary, PF or probation.</li>
+      <li>You apply, wait, and never know what to do next.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= INSIDE ================= -->
+<section id="inside" style="background:#fff">
+  <div class="wrap">
+    <div class="center">
+      <span class="kicker" style="color:#a68545">Inside The Guide</span>
+      <h2 style="margin-top:16px">Ten chapters. One clear path.</h2>
+      <div class="gold-rule"></div>
+      <p class="lead">Every chapter teaches something you can do the same day.</p>
+    </div>
+    <div class="chapters">
+      <div class="ch"><div class="n">01</div><div><h3>Understanding the Job Market</h3><p>What employers expect from freshers, and the jobs open to 10th, 12th and graduates.</p></div></div>
+      <div class="ch"><div class="n">02</div><div><h3>Finding the Right Job</h3><p>Naukri, Indeed, Apna, WorkIndia, LinkedIn and the government NCS portal, step by step.</p></div></div>
+      <div class="ch"><div class="n">03</div><div><h3>20 Jobs Without Experience</h3><p>Skills needed, daily work, indicative pay and growth for each role.</p></div></div>
+      <div class="ch"><div class="n">04</div><div><h3>Build a Resume</h3><p>Three complete, editable templates and what to write when experience is empty.</p></div></div>
+      <div class="ch"><div class="n">05</div><div><h3>Applying Professionally</h3><p>Ready WhatsApp, email and LinkedIn messages with Hindi meanings.</p></div></div>
+      <div class="ch"><div class="n">06</div><div><h3>Interview Preparation</h3><p>50 common questions with strong, honest sample answers and a full mock interview.</p></div></div>
+      <div class="ch"><div class="n">07</div><div><h3>Basic English for Jobs</h3><p>100 practical sentences with Hindi meaning, pronunciation and real situations.</p></div></div>
+      <div class="ch"><div class="n">08</div><div><h3>Salary &amp; Employment</h3><p>CTC vs in-hand, PF, ESI, probation, offer letters and polite negotiation.</p></div></div>
+      <div class="ch"><div class="n">09</div><div><h3>Avoid Job Scams</h3><p>Red flags, how to verify a company and where to report fraud in India.</p></div></div>
+      <div class="ch"><div class="n">10</div><div><h3>Your 30-Day Action Plan</h3><p>A day-by-day roadmap with a printable application tracker.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BONUS ================= -->
+<section class="dark">
+  <div class="wrap">
+    <div class="center">
+      <span class="kicker">Included</span>
+      <h2 style="margin-top:16px">Worksheets you can print and use</h2>
+      <div class="gold-rule"></div>
+    </div>
+    <div class="grid3">
+      <div class="card">
+        <svg class="ic" viewBox="0 0 40 40"><path d="M9 4h16l8 8v24H9zM25 4v8h8M15 20h12M15 26h12M15 32h7"/></svg>
+        <h3>20 WhatsApp Messages</h3><p>Copy-ready messages for HR: applying, following up, rescheduling and thanking.</p>
+      </div>
+      <div class="card">
+        <svg class="ic" viewBox="0 0 40 40"><rect x="5" y="7" width="30" height="27" rx="2"/><path d="M5 15h30M13 3v8M27 3v8M13 24l5 5 9-9"/></svg>
+        <h3>Trackers &amp; Checklists</h3><p>Application tracker, interview checklist, salary comparison and 30-day calendar.</p>
+      </div>
+      <div class="card">
+        <svg class="ic" viewBox="0 0 40 40"><path d="M20 3l14 6v10c0 9-6 15-14 18C12 34 6 28 6 19V9zM20 13v11M20 29v1"/></svg>
+        <h3>Scam Identification</h3><p>A simple checklist to test any job offer before you share money or documents.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= AUDIENCE ================= -->
+<section>
+  <div class="wrap">
+    <div class="center">
+      <span class="kicker" style="color:#a68545">Made For</span>
+      <h2 style="margin-top:16px">Written for the first-time job seeker</h2>
+      <div class="gold-rule"></div>
+    </div>
+    <div class="aud">
+      <div><h3>10th &amp; 12th Pass</h3><p>Retail, warehouse, telecalling, data entry, cashier and more.</p></div>
+      <div><h3>Fresh Graduates</h3><p>B.Com, B.A. and B.Sc. looking for back-office, accounts and support roles.</p></div>
+      <div><h3>Small-Town Candidates</h3><p>Guidance that works without big-city contacts or expensive coaching.</p></div>
+      <div><h3>Nervous Beginners</h3><p>Simple English, Hindi help and practice scripts to build confidence.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= OFFER ================= -->
+<section class="offer" id="offer">
+  <div class="wrap center">
+    <span class="kicker">Your Copy</span>
+    <h2 style="margin-top:16px">Start your job search today</h2>
+    <div class="offer-card">
+      <div class="kicker" style="font-size:.7rem">Complete Edition · Instant Download</div>
+      <div class="price"><small>₹</small>499</div>
+      <p style="color:#9fb0cc;font-size:.88rem">One-time payment</p>
+      <ul class="ticks">
+        <li>102-page A4 guide in PDF, with clickable contents</li>
+        <li>3 editable resume templates (Word file)</li>
+        <li>50 interview questions with sample answers</li>
+        <li>100 spoken English sentences with Hindi meaning</li>
+        <li>20 HR message templates and printable worksheets</li>
+        <li>30-day plan and job scam checklist</li>
+      </ul>
+      <a class="btn btn-gold" href="YOUR-PAYMENT-LINK">Buy Now</a>
+      <p class="secure">Secure payment · Download link shown right after payment</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section style="background:#fff">
+  <div class="wrap">
+    <div class="center">
+      <span class="kicker" style="color:#a68545">Questions</span>
+      <h2 style="margin-top:16px">Before you decide</h2>
+      <div class="gold-rule"></div>
+    </div>
+    <div class="faq">
+      <details><summary>Will this guarantee me a job?</summary><p>No. No book can honestly promise that. This guide gives you a clear method, ready templates and daily practice. Your results depend on your qualifications, location, effort and the openings available.</p></details>
+      <details><summary>Is it in English or Hindi?</summary><p>The guide is in simple Indian English, with Hindi meanings where they help, such as message templates and the 100 spoken sentences.</p></details>
+      <details><summary>What do I receive after payment?</summary><p>A PDF guide of 102 pages and an editable Word file with three resume templates. You can read them on a phone, tablet or computer, and print the worksheets.</p></details>
+      <details><summary>Do I need experience or a degree?</summary><p>No. The guide covers jobs for 10th pass, 12th pass and graduates, and starts from zero.</p></details>
+      <details><summary>Are the salary figures guaranteed?</summary><p>No. Salary ranges are indicative estimates only. Pay changes with city, employer, skills and working hours, and they are not job offers.</p></details>
+      <details><summary>I have a problem with my download. Who helps?</summary><p>Write to <a href="mailto:support@yourdomain.com">support@yourdomain.com</a> with your payment details and we will help you.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= LEGAL ================= -->
+<div class="disclaimer"><div class="wrap">
+  <b>Disclaimer.</b> This product provides general information and guidance. It does not guarantee a job, interview or salary. Employment outcomes depend on individual qualifications, location and employer requirements. Salary figures are indicative estimates. Laws, scheme rules and website features can change, so confirm important details on official websites. This guide is independent and is not connected to any job portal or employer. Examples and sample resumes are fictional.
+</div></div>
+
+<footer>
+  © 2026 Your Name / Brand &nbsp;·&nbsp;
+  <a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="mailto:support@yourdomain.com">Contact</a>
+</footer>
+
+<!-- sticky buy bar (mobile only) -->
+<div class="buybar"><b>₹499</b><a class="btn btn-gold" href="YOUR-PAYMENT-LINK">Buy Now</a></div>
 
 </body>
 </html>
-
-
