@@ -7,592 +7,700 @@
 <meta name="description" content="The Complete Indian Fresher's Guide to Getting Hired. 102 pages, 10 chapters, 3 resume templates, 50 interview answers, 100 English sentences, 20 HR WhatsApp scripts, scam checklist. Instant download ₹199." />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,400;1,500;1,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#080808;
-    --bg-2:#0e0e0e;
-    --surface:#141414;
-    --surface-2:#1a1a1a;
-    --text:#f2efe9;
-    --text-2:#b8b3a8;
-    --muted:#78736a;
-    --gold:#c9a961;
-    --gold-light:#e6c88a;
-    --gold-dark:#8a6f3d;
-    --border:rgba(255,255,255,.08);
-    --border-gold:rgba(201,169,97,.32);
-    --paper:#f5f0e4;
-    --paper-2:#e6dec9;
-    --ink:#1f1912;
-    --ink-2:#544636;
+    /* Paper palette */
+    --paper:#f7f4ed;
+    --paper-2:#efeae0;
+    --paper-3:#e6e0d2;
+    --ink:#1a1a1a;
+    --ink-2:#3d3a34;
+    --ink-3:#6b6660;
+    --muted:#8a847a;
+    --gold:#a6822c;
+    --gold-light:#c9a961;
+    --gold-dark:#7a5d1c;
+    --rule:rgba(26,26,26,.1);
+    --rule-2:rgba(26,26,26,.18);
+
+    /* Dark contrast */
+    --dark:#151310;
+    --dark-2:#1e1b17;
+    --dark-text:#f5f1e8;
+    --dark-text-2:#b8b3a8;
+    --dark-rule:rgba(245,241,232,.12);
+    --dark-gold:#e6c88a;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased}
   body{
     font-family:'Inter',system-ui,sans-serif;
-    color:var(--text);background:var(--bg);line-height:1.65;
-    overflow-x:hidden;
+    color:var(--ink);background:var(--paper);line-height:1.65;
+    overflow-x:hidden;font-size:16px;
+    /* subtle paper texture */
     background-image:
-      radial-gradient(circle at 15% 0%, rgba(201,169,97,.08), transparent 35%),
-      radial-gradient(circle at 85% 100%, rgba(201,169,97,.05), transparent 45%);
+      radial-gradient(circle at 20% 10%, rgba(166,130,44,.05), transparent 40%),
+      radial-gradient(circle at 80% 90%, rgba(26,26,26,.04), transparent 40%);
     background-attachment:fixed;
   }
-  h1,h2,h3,h4{font-family:'Playfair Display',serif;font-weight:600;
-    letter-spacing:-.02em;color:var(--text)}
-  h1{font-size:clamp(2.4rem,5vw,4rem);line-height:1.03;font-weight:700}
-  h2{font-size:clamp(1.85rem,3.3vw,2.7rem);line-height:1.12;margin-bottom:16px}
-  h3{font-size:1.1rem;line-height:1.35;margin-bottom:8px;font-weight:600}
-  p{color:var(--text-2)}
+  h1,h2,h3,h4{font-family:'Playfair Display',serif;font-weight:700;
+    letter-spacing:-.025em;color:var(--ink);line-height:1.05}
+  h1{font-size:clamp(3rem,6.5vw,5.5rem);font-weight:800}
+  h2{font-size:clamp(2.2rem,4.2vw,3.6rem);line-height:1.05;margin-bottom:22px}
+  h3{font-size:1.3rem;line-height:1.25;margin-bottom:10px}
+  p{color:var(--ink-2);font-size:1rem;line-height:1.7}
 
-  .wrap{max-width:1220px;margin:0 auto;padding:0 32px}
-  section{padding:100px 0;position:relative}
-  @media(max-width:768px){section{padding:68px 0}.wrap{padding:0 20px}}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 40px}
+  section{padding:120px 0;position:relative}
+  @media(max-width:768px){
+    section{padding:76px 0}
+    .wrap{padding:0 22px}
+    body{font-size:15px}
+  }
+
+  /* Eyebrow */
+  .eyebrow{font-family:'JetBrains Mono',monospace;font-size:.68rem;
+    font-weight:500;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--gold);display:inline-flex;align-items:center;gap:12px;
+    margin-bottom:24px}
+  .eyebrow::before{content:"";width:28px;height:1px;background:var(--gold)}
+
+  /* Section number */
+  .sec-num{font-family:'Playfair Display',serif;font-style:italic;
+    font-size:1rem;color:var(--gold);font-weight:400;
+    letter-spacing:.02em;display:block;margin-bottom:8px}
 
   /* ── TOPBAR ───────────────────────────── */
   .topbar{position:fixed;top:0;left:0;right:0;z-index:100;
-    background:rgba(8,8,8,.88);backdrop-filter:blur(16px);
-    border-bottom:1px solid var(--border)}
+    background:rgba(247,244,237,.94);backdrop-filter:blur(20px);
+    border-bottom:1px solid var(--rule)}
   .topbar .wrap{display:flex;justify-content:space-between;
-    align-items:center;padding-top:14px;padding-bottom:14px}
-  .brand{display:flex;align-items:center;gap:11px;text-decoration:none}
-  .brand-mark{width:34px;height:34px;border-radius:50%;
-    background:linear-gradient(135deg,var(--gold-light),var(--gold),var(--gold-dark));
-    color:#080808;display:flex;align-items:center;justify-content:center;
+    align-items:center;padding-top:16px;padding-bottom:16px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .brand-mark{width:36px;height:36px;border-radius:50%;
+    background:var(--ink);color:var(--paper);
+    display:flex;align-items:center;justify-content:center;
     font-family:'Playfair Display',serif;font-weight:800;font-size:1.05rem;
-    box-shadow:0 0 22px rgba(201,169,97,.5)}
+    letter-spacing:-.02em}
   .brand-name{font-family:'Playfair Display',serif;font-weight:600;
-    font-size:1.02rem;letter-spacing:.01em;color:var(--text)}
+    font-size:1.06rem;letter-spacing:-.01em;color:var(--ink)}
   .brand-name small{display:block;font-family:'JetBrains Mono',monospace;
-    font-size:.55rem;letter-spacing:.16em;text-transform:uppercase;
-    color:var(--gold);font-weight:500;margin-top:1px}
-  .topbar-cta{font-family:'Inter',sans-serif;font-size:.72rem;
-    font-weight:600;letter-spacing:.14em;text-transform:uppercase;
-    color:var(--gold-light);text-decoration:none;
-    padding:10px 18px;border:1px solid var(--border-gold);
-    border-radius:2px;transition:.3s;white-space:nowrap}
-  .topbar-cta:hover{background:var(--gold);color:#080808;
-    border-color:var(--gold);
-    box-shadow:0 6px 20px rgba(201,169,97,.3)}
+    font-size:.55rem;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--gold);font-weight:500;margin-top:2px}
+  .topbar-nav{display:flex;gap:32px;align-items:center}
+  .topbar-nav a{font-family:'Inter',sans-serif;font-size:.82rem;
+    color:var(--ink-2);text-decoration:none;font-weight:500;
+    transition:color .25s}
+  .topbar-nav a:hover{color:var(--gold-dark)}
+  .topbar-cta{background:var(--ink);color:var(--paper);
+    font-family:'Inter',sans-serif;font-size:.76rem;
+    font-weight:600;letter-spacing:.12em;text-transform:uppercase;
+    text-decoration:none;padding:11px 20px;border-radius:2px;
+    transition:.3s}
+  .topbar-cta:hover{background:var(--gold-dark);color:var(--paper)}
   #progress{position:absolute;bottom:-1px;left:0;height:2px;width:0%;
-    background:var(--gold);transition:width .08s linear;
-    box-shadow:0 0 10px rgba(201,169,97,.8)}
+    background:var(--gold);transition:width .08s linear}
+  @media(max-width:860px){.topbar-nav{display:none}}
 
   /* ── HERO ─────────────────────────────── */
-  .hero{padding:152px 0 100px;position:relative}
-  .hero-grid{display:grid;grid-template-columns:1.02fr .98fr;
-    gap:40px;align-items:center}
-  .edition-tag{font-family:'JetBrains Mono',monospace;font-size:.66rem;
-    letter-spacing:.2em;color:var(--gold);text-transform:uppercase;
-    display:block;margin-bottom:16px;font-weight:500}
+  .hero{padding:170px 0 100px;position:relative}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;
+    gap:70px;align-items:center}
+  .hero-eyebrow{font-family:'JetBrains Mono',monospace;
+    font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--gold);display:flex;align-items:center;gap:12px;
+    margin-bottom:32px;font-weight:500}
+  .hero-eyebrow::before{content:"";width:32px;height:1px;background:var(--gold)}
+  .hero h1{margin-bottom:28px}
   .hero h1 em{display:block;font-style:italic;font-weight:400;
-    font-size:.72em;color:var(--gold-light);margin-top:6px}
-  .hero-lead{font-size:1.06rem;color:var(--text-2);max-width:520px;
-    margin:22px 0 30px;line-height:1.68}
-
-  .price-badge{display:inline-flex;align-items:center;gap:14px;
-    background:rgba(201,169,97,.08);border:1px solid var(--border-gold);
-    padding:12px 22px;border-radius:2px;margin-bottom:28px;
-    animation:badgePulse 2.6s ease-in-out infinite;position:relative}
-  @keyframes badgePulse{
-    0%,100%{box-shadow:0 0 0 0 rgba(201,169,97,.3),
-      0 0 20px rgba(201,169,97,.15) inset}
-    50%{box-shadow:0 0 0 8px rgba(201,169,97,0),
-      0 0 28px rgba(201,169,97,.25) inset}}
-  .pb-now{font-family:'Playfair Display',serif;font-size:1.9rem;
-    font-weight:700;color:var(--gold-light);line-height:1;
-    letter-spacing:-.02em}
-  .pb-strike{font-family:'Inter',sans-serif;font-size:.85rem;
-    color:var(--muted);text-decoration:line-through;font-weight:400}
-  .pb-save{font-family:'JetBrains Mono',monospace;font-size:.6rem;
-    letter-spacing:.14em;text-transform:uppercase;font-weight:600;
-    color:var(--gold);padding-left:14px;
-    border-left:1px solid rgba(201,169,97,.35);line-height:1.3}
-
-  .hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:40px}
-  .hero-stats{display:grid;grid-template-columns:repeat(4,auto);
-    gap:32px;padding-top:30px;border-top:1px solid var(--border);
-    max-width:520px}
-  .hero-stat-num{font-family:'Playfair Display',serif;
-    font-size:1.75rem;font-weight:700;color:var(--text);line-height:1}
-  .hero-stat-label{font-family:'JetBrains Mono',monospace;
-    font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;
-    color:var(--muted);margin-top:6px;display:block}
-  @media(max-width:520px){.hero-stats{grid-template-columns:repeat(2,1fr);gap:22px}}
+    color:var(--gold-dark);font-size:.72em;margin-top:8px}
+  .hero-lead{font-size:1.18rem;color:var(--ink-2);max-width:540px;
+    line-height:1.65;margin-bottom:40px;font-weight:400}
+  .hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:48px}
+  .hero-stats{display:flex;gap:44px;padding-top:36px;
+    border-top:1px solid var(--rule);flex-wrap:wrap}
+  .hs-num{font-family:'Playfair Display',serif;
+    font-size:2.4rem;font-weight:700;color:var(--ink);
+    line-height:1;letter-spacing:-.03em}
+  .hs-label{font-family:'JetBrains Mono',monospace;
+    font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--muted);margin-top:8px;display:block;font-weight:500}
 
   .btn{display:inline-flex;align-items:center;justify-content:center;
-    gap:10px;background:var(--gold);color:#080808;
-    font-weight:700;padding:17px 36px;border-radius:2px;
-    text-decoration:none;font-size:.84rem;letter-spacing:.12em;
-    transition:.35s cubic-bezier(.2,.8,.2,1);
+    gap:10px;background:var(--ink);color:var(--paper);
+    font-weight:600;padding:18px 34px;border-radius:2px;
+    text-decoration:none;font-size:.82rem;letter-spacing:.14em;
+    transition:.3s cubic-bezier(.2,.8,.2,1);
     text-transform:uppercase;font-family:'Inter',sans-serif;
-    border:none;cursor:pointer;position:relative;
-    animation:btnGlow 2.8s ease-in-out infinite}
-  @keyframes btnGlow{
-    0%,100%{box-shadow:0 6px 20px rgba(201,169,97,.3)}
-    50%{box-shadow:0 10px 32px rgba(201,169,97,.55),
-      0 0 0 8px rgba(201,169,97,.08)}}
-  .btn:hover{background:var(--gold-light);transform:translateY(-2px)}
+    border:none;cursor:pointer}
+  .btn:hover{background:var(--gold-dark);
+    transform:translateY(-2px);
+    box-shadow:0 12px 32px rgba(26,26,26,.2)}
   .btn::after{content:"→";font-size:1em;transition:transform .3s}
   .btn:hover::after{transform:translateX(4px)}
-  .btn-ghost{background:transparent;color:var(--gold-light);
-    border:1px solid var(--border-gold);animation:none}
-  .btn-ghost:hover{background:rgba(201,169,97,.08);box-shadow:none}
-  .btn-ghost::after{display:none}
+  .btn-gold{background:var(--gold-light);color:var(--ink)}
+  .btn-gold:hover{background:var(--gold);color:var(--paper)}
+  .btn-outline{background:transparent;color:var(--ink);
+    border:1px solid var(--rule-2)}
+  .btn-outline:hover{background:var(--ink);color:var(--paper);
+    border-color:var(--ink)}
+  .btn-outline::after{display:none}
 
-  /* BOOK SHOWCASE */
-  .book-stage{position:relative;display:flex;align-items:center;
-    justify-content:center;gap:12px;perspective:1600px;
-    padding:20px 0;min-height:460px}
+  /* ── BOOK STAGE ───────────────────────── */
+  .book-stage{position:relative;display:flex;flex-direction:column;
+    align-items:center;justify-content:center;
+    perspective:1500px;padding:20px 0;min-height:540px}
+
+  /* Warm halo */
   .book-stage::before{content:"";position:absolute;
-    width:440px;height:440px;
-    background:radial-gradient(circle,rgba(201,169,97,.18),transparent 60%);
-    border-radius:50%;pointer-events:none;
-    animation:ambientPulse 6s ease-in-out infinite;z-index:0}
-  @keyframes ambientPulse{0%,100%{transform:scale(1);opacity:.55}
-    50%{transform:scale(1.1);opacity:.95}}
+    width:520px;height:520px;
+    background:radial-gradient(circle,rgba(166,130,44,.16),transparent 60%);
+    border-radius:50%;pointer-events:none;z-index:0;
+    animation:haloPulse 7s ease-in-out infinite}
+  @keyframes haloPulse{
+    0%,100%{transform:scale(1);opacity:.7}
+    50%{transform:scale(1.12);opacity:1}}
 
+  /* BOOK */
   .book{position:relative;z-index:3;
-    width:260px;height:380px;
+    width:280px;height:400px;
     transform-style:preserve-3d;
-    transform:rotateY(-16deg) rotateX(4deg);
-    animation:bookFloat 7s ease-in-out infinite;
+    transform:rotateY(-15deg) rotateX(5deg);
+    animation:bookFloat 8s ease-in-out infinite;
     transition:transform .7s cubic-bezier(.2,.8,.2,1);cursor:pointer}
   @keyframes bookFloat{
-    0%,100%{transform:rotateY(-16deg) rotateX(4deg) translateY(0)}
-    50%{transform:rotateY(-12deg) rotateX(2deg) translateY(-12px)}}
+    0%,100%{transform:rotateY(-15deg) rotateX(5deg) translateY(0)}
+    50%{transform:rotateY(-11deg) rotateX(2deg) translateY(-14px)}}
   .book:hover{animation-play-state:paused;
-    transform:rotateY(-4deg) rotateX(1deg) translateY(-16px) scale(1.05)}
+    transform:rotateY(-3deg) rotateX(1deg) translateY(-18px) scale(1.05)}
+  /* spine */
   .book::before{content:"";position:absolute;
-    left:-14px;top:6px;bottom:6px;width:14px;
-    background:linear-gradient(90deg,#000 0%,#1c1a17 45%,#050505 100%);
+    left:-16px;top:6px;bottom:6px;width:16px;
+    background:linear-gradient(90deg,#000 0%,#1e1b17 45%,#050505 100%);
     border-radius:3px 0 0 3px;
-    box-shadow:inset 2px 0 0 rgba(201,169,97,.18),
-      -8px 0 20px rgba(0,0,0,.75)}
+    box-shadow:inset 2px 0 0 rgba(201,169,97,.22),
+      -8px 0 22px rgba(0,0,0,.5)}
+  /* pages edge */
   .book::after{content:"";position:absolute;
-    right:-6px;top:10px;bottom:10px;width:6px;
+    right:-7px;top:12px;bottom:12px;width:7px;
     background:repeating-linear-gradient(0deg,
-      var(--paper) 0, var(--paper) 1px,
-      var(--paper-2) 1px, var(--paper-2) 2px);
+      #f5f0e4 0, #f5f0e4 1px,
+      #e6dec9 1px, #e6dec9 2px);
     border-radius:0 2px 2px 0;
-    box-shadow:4px 4px 12px rgba(0,0,0,.5)}
-  .book-shadow{position:absolute;bottom:-18px;left:50%;
-    transform:translateX(-50%);width:240px;height:22px;
-    background:radial-gradient(ellipse,rgba(0,0,0,.75),transparent 70%);
-    border-radius:50%;filter:blur(8px);z-index:2;
-    animation:shadowPulse 7s ease-in-out infinite}
-  @keyframes shadowPulse{0%,100%{transform:translateX(-50%) scale(1);opacity:.75}
-    50%{transform:translateX(-50%) scale(.85);opacity:.55}}
+    box-shadow:4px 4px 14px rgba(0,0,0,.35)}
+  .book-shadow{position:absolute;bottom:-22px;left:50%;
+    transform:translateX(-50%);width:260px;height:26px;
+    background:radial-gradient(ellipse,rgba(26,26,26,.5),transparent 70%);
+    border-radius:50%;filter:blur(10px);z-index:2;
+    animation:shadowPulse 8s ease-in-out infinite}
+  @keyframes shadowPulse{0%,100%{transform:translateX(-50%) scale(1);opacity:.7}
+    50%{transform:translateX(-50%) scale(.85);opacity:.45}}
 
   .book-cover{position:absolute;inset:0;
     background:
-      radial-gradient(circle at 30% 15%, rgba(201,169,97,.14), transparent 52%),
-      linear-gradient(145deg, #161c26 0%, #0b111c 52%, #131a24 100%);
-    border:1px solid rgba(201,169,97,.42);
+      radial-gradient(circle at 30% 15%, rgba(201,169,97,.16), transparent 52%),
+      linear-gradient(145deg, #1e232c 0%, #0e1219 52%, #161a22 100%);
+    border:1px solid rgba(201,169,97,.45);
     border-radius:3px 8px 8px 3px;
     box-shadow:
-      0 1px 0 rgba(255,255,255,.05) inset,
-      20px 30px 60px rgba(0,0,0,.4);
+      0 1px 0 rgba(255,255,255,.06) inset,
+      24px 34px 60px rgba(0,0,0,.35);
     display:flex;flex-direction:column;justify-content:space-between;
-    padding:28px 22px 20px;text-align:center;overflow:hidden}
-  .book-cover::before{content:"";position:absolute;inset:12px;
-    border:1px solid rgba(201,169,97,.28);border-radius:3px;pointer-events:none}
+    padding:32px 26px 24px;text-align:center;overflow:hidden}
+  .book-cover::before{content:"";position:absolute;inset:14px;
+    border:1px solid rgba(201,169,97,.3);border-radius:3px;pointer-events:none}
   .book-cover::after{content:"";position:absolute;top:0;left:-100%;
-    width:48%;height:100%;
+    width:46%;height:100%;
     background:linear-gradient(120deg,transparent 40%,
-      rgba(255,255,255,.09) 50%,transparent 60%);
-    transform:skewX(-20deg);animation:coverShine 5.5s infinite;
+      rgba(255,255,255,.1) 50%,transparent 60%);
+    transform:skewX(-20deg);animation:coverShine 6s infinite;
     pointer-events:none}
   @keyframes coverShine{0%{left:-100%}55%{left:150%}100%{left:150%}}
-  .cover-ed{font-family:'JetBrains Mono',monospace;font-size:.52rem;
-    letter-spacing:.2em;color:var(--gold-light);text-transform:uppercase;
+  .cover-ed{font-family:'JetBrains Mono',monospace;font-size:.54rem;
+    letter-spacing:.22em;color:var(--gold-light);text-transform:uppercase;
     position:relative;z-index:1}
   .cover-title{font-family:'Playfair Display',serif;
-    font-size:1.85rem;font-weight:800;line-height:1.02;
-    color:#fff;letter-spacing:-.02em;margin-top:8px;
+    font-size:2rem;font-weight:800;line-height:1.02;
+    color:#fff;letter-spacing:-.02em;margin-top:10px;
     position:relative;z-index:1}
   .cover-title span{display:block;font-size:.42em;font-weight:500;
     letter-spacing:.1em;color:var(--gold-light);
-    margin:7px 0 4px;font-family:'Inter',sans-serif}
+    margin:8px 0 4px;font-family:'Inter',sans-serif}
   .cover-title em{display:block;font-style:italic;font-weight:400;
-    font-size:.54em;color:#d6cfc2;margin-top:4px}
-  .cover-sub{font-size:.56rem;color:#9ea8b8;line-height:1.45;
-    max-width:200px;margin:6px auto 0;font-family:'Inter',sans-serif;
+    font-size:.56em;color:#d6cfc2;margin-top:4px}
+  .cover-sub{font-size:.58rem;color:#9ea8b8;line-height:1.45;
+    max-width:210px;margin:8px auto 0;font-family:'Inter',sans-serif;
     position:relative;z-index:1}
-  .cover-art{width:100%;height:100px;position:relative;margin:2px 0;
+  .cover-art{width:100%;height:110px;position:relative;margin:4px 0;
     z-index:1}
-  .cover-tags{font-size:.5rem;letter-spacing:.1em;
+  .cover-tags{font-size:.54rem;letter-spacing:.1em;
     color:var(--gold-light);font-family:'JetBrains Mono',monospace;
     text-transform:uppercase;border-top:1px solid rgba(201,169,97,.25);
-    padding-top:7px;position:relative;z-index:1;line-height:1.5}
+    padding-top:8px;position:relative;z-index:1;line-height:1.55}
 
-  .seal{position:absolute;top:-14px;right:-18px;
-    width:96px;height:96px;z-index:6;pointer-events:none;
-    animation:sealBob 6s ease-in-out infinite}
+  /* ROTATING SEAL */
+  .seal{position:absolute;top:-22px;right:-26px;
+    width:112px;height:112px;z-index:6;pointer-events:none;
+    animation:sealBob 7s ease-in-out infinite}
   @keyframes sealBob{0%,100%{transform:translateY(0) rotate(0)}
-    50%{transform:translateY(-6px) rotate(4deg)}}
+    50%{transform:translateY(-8px) rotate(5deg)}}
   .seal-ring{position:absolute;inset:0;width:100%;height:100%;
-    animation:sealSpin 26s linear infinite}
+    animation:sealSpin 30s linear infinite}
   @keyframes sealSpin{from{transform:rotate(0)}to{transform:rotate(360deg)}}
-  .seal-center{position:absolute;inset:22px;
-    border:1px solid rgba(201,169,97,.45);border-radius:50%;
-    background:rgba(8,8,8,.72);backdrop-filter:blur(4px);
+  .seal-center{position:absolute;inset:26px;
+    border:1px solid rgba(201,169,97,.5);border-radius:50%;
+    background:rgba(26,26,26,.85);backdrop-filter:blur(6px);
     display:flex;flex-direction:column;align-items:center;
     justify-content:center;
-    box-shadow:0 0 24px rgba(201,169,97,.25) inset}
+    box-shadow:0 0 30px rgba(201,169,97,.28) inset,
+      0 8px 24px rgba(0,0,0,.3)}
   .seal-center b{font-family:'Playfair Display',serif;
-    font-size:1.15rem;font-weight:700;color:var(--gold-light);
+    font-size:1.35rem;font-weight:700;color:var(--gold-light);
     line-height:1;letter-spacing:-.02em}
   .seal-center span{font-family:'JetBrains Mono',monospace;
-    font-size:.48rem;letter-spacing:.14em;color:var(--gold);
-    margin-top:2px;text-transform:uppercase;font-weight:600}
+    font-size:.5rem;letter-spacing:.14em;color:var(--gold);
+    margin-top:3px;text-transform:uppercase;font-weight:600}
 
-  .page-fan{position:relative;width:210px;height:250px;
-    flex-shrink:0;z-index:2}
-  .fan-p{position:absolute;left:50%;bottom:22px;
-    width:82px;height:132px;margin-left:-41px;
+  /* FAN OF PAGES (left side) */
+  .page-fan{position:absolute;left:-30px;top:50%;
+    transform:translateY(-50%);
+    width:180px;height:220px;z-index:2}
+  .fan-p{position:absolute;left:60%;bottom:20px;
+    width:84px;height:134px;margin-left:-42px;
     transform-origin:center bottom;
     background:linear-gradient(180deg,#f8f3e8 0%,#ebe3d0 100%);
-    border:1px solid rgba(138,104,35,.32);
-    border-radius:2px;box-shadow:0 8px 22px rgba(0,0,0,.55);
-    padding:10px 8px 8px;
+    border:1px solid rgba(166,130,44,.4);
+    border-radius:2px;box-shadow:0 10px 24px rgba(26,26,26,.4);
+    padding:12px 10px 10px;
     display:flex;flex-direction:column;
-    transition:rotate .55s cubic-bezier(.2,.8,.2,1);
-    cursor:default}
+    transition:rotate .6s cubic-bezier(.2,.8,.2,1)}
   .fan-p::before{content:"";position:absolute;top:0;left:0;right:0;
     height:2px;background:linear-gradient(90deg,
-      transparent,var(--gold-dark),transparent);opacity:.7}
-  .fan-p:nth-child(1){rotate:-28deg;animation:floatP1 9s ease-in-out infinite;
+      transparent,var(--gold-dark),transparent);opacity:.8}
+  .fan-p:nth-child(1){rotate:-26deg;animation:floatP1 10s ease-in-out infinite;
     z-index:1}
-  .fan-p:nth-child(2){rotate:-9deg;animation:floatP2 11s ease-in-out infinite;
+  .fan-p:nth-child(2){rotate:-8deg;animation:floatP2 12s ease-in-out infinite;
     z-index:2}
-  .fan-p:nth-child(3){rotate:9deg;animation:floatP3 13s ease-in-out infinite;
+  .fan-p:nth-child(3){rotate:8deg;animation:floatP3 14s ease-in-out infinite;
     z-index:3}
-  .fan-p:nth-child(4){rotate:28deg;animation:floatP4 15s ease-in-out infinite;
+  .fan-p:nth-child(4){rotate:26deg;animation:floatP4 16s ease-in-out infinite;
     z-index:4}
-  @keyframes floatP1{0%,100%{translate:0 0}50%{translate:0 -7px}}
-  @keyframes floatP2{0%,100%{translate:0 0}50%{translate:0 -9px}}
-  @keyframes floatP3{0%,100%{translate:0 0}50%{translate:0 -8px}}
-  @keyframes floatP4{0%,100%{translate:0 0}50%{translate:0 -6px}}
-  .page-fan:hover .fan-p:nth-child(1){rotate:-38deg}
-  .page-fan:hover .fan-p:nth-child(2){rotate:-14deg}
-  .page-fan:hover .fan-p:nth-child(3){rotate:14deg}
-  .page-fan:hover .fan-p:nth-child(4){rotate:38deg}
-  .fp-num{font-family:'JetBrains Mono',monospace;font-size:.48rem;
-    letter-spacing:.14em;color:#8a6823;font-weight:700;
+  @keyframes floatP1{0%,100%{translate:0 0}50%{translate:0 -8px}}
+  @keyframes floatP2{0%,100%{translate:0 0}50%{translate:0 -10px}}
+  @keyframes floatP3{0%,100%{translate:0 0}50%{translate:0 -9px}}
+  @keyframes floatP4{0%,100%{translate:0 0}50%{translate:0 -7px}}
+  .book-stage:hover .fan-p:nth-child(1){rotate:-38deg}
+  .book-stage:hover .fan-p:nth-child(2){rotate:-14deg}
+  .book-stage:hover .fan-p:nth-child(3){rotate:14deg}
+  .book-stage:hover .fan-p:nth-child(4){rotate:38deg}
+  .fp-num{font-family:'JetBrains Mono',monospace;font-size:.52rem;
+    letter-spacing:.14em;color:var(--gold-dark);font-weight:700;
     text-transform:uppercase}
-  .fp-title{font-family:'Playfair Display',serif;font-size:.72rem;
-    line-height:1.15;color:#1f1912;font-weight:700;
+  .fp-title{font-family:'Playfair Display',serif;font-size:.74rem;
+    line-height:1.15;color:var(--ink);font-weight:700;
     margin-top:5px;flex:1}
   .fp-lines{margin-top:6px;display:flex;flex-direction:column;gap:3px}
-  .fp-lines span{height:1px;background:rgba(31,25,18,.18);
+  .fp-lines span{height:1px;background:rgba(26,26,26,.2);
     border-radius:1px;display:block}
   .fp-lines span:nth-child(1){width:100%}
   .fp-lines span:nth-child(2){width:85%}
   .fp-lines span:nth-child(3){width:72%}
 
-  .eyebrow{font-family:'JetBrains Mono',monospace;font-size:.68rem;
-    font-weight:500;letter-spacing:.18em;text-transform:uppercase;
-    color:var(--gold);display:inline-flex;align-items:center;gap:10px;
-    margin-bottom:20px}
-  .eyebrow::before{content:"";width:20px;height:1px;background:var(--gold)}
-
-  .sec-idx{position:absolute;top:28px;right:32px;
-    font-family:'JetBrains Mono',monospace;font-size:.7rem;
-    color:var(--gold);opacity:.55;letter-spacing:.12em}
-  @media(max-width:640px){.sec-idx{display:none}}
-
-  @media(max-width:920px){
-    .hero-grid{grid-template-columns:1fr;gap:44px}
-    .book-stage{order:-1;min-height:420px}
-    .hero{padding:120px 0 72px}
-  }
-  @media(max-width:760px){
+  @media(max-width:1020px){
+    .hero-grid{grid-template-columns:1fr;gap:56px}
+    .book-stage{order:-1;min-height:auto}
     .page-fan{display:none}
-    .book{width:250px;height:365px}
-    .seal{width:88px;height:88px;top:-10px;right:-14px}
-    .seal-center{inset:20px}
-    .seal-center b{font-size:1rem}
+    .hero{padding:140px 0 84px}
+  }
+  @media(max-width:640px){
+    .book{width:240px;height:346px}
+    .seal{width:92px;height:92px;top:-14px;right:-16px}
+    .seal-center{inset:22px}
+    .seal-center b{font-size:1.08rem}
   }
 
-  /* ── SECTIONS ─────────────────────────── */
-  .sec-head{text-align:center;max-width:680px;margin:0 auto 60px}
-  .sec-head p{font-size:1rem;line-height:1.68;margin-top:12px}
+  /* ── EDITORIAL INTRO ──────────────────── */
+  .editorial{background:var(--paper-2);border-top:1px solid var(--rule);
+    border-bottom:1px solid var(--rule);padding:88px 0}
+  .ed-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:80px;
+    align-items:center}
+  .ed-left h2{font-size:2.2rem;margin-bottom:0}
+  .ed-left .sec-num{margin-bottom:14px}
+  .ed-right{font-family:'Playfair Display',serif;font-size:1.5rem;
+    line-height:1.5;color:var(--ink-2);font-weight:400}
+  .ed-right em{color:var(--gold-dark);font-weight:500}
+  @media(max-width:860px){
+    .ed-grid{grid-template-columns:1fr;gap:36px}
+    .ed-right{font-size:1.2rem}
+  }
 
-  .marquee{background:var(--bg-2);border-top:1px solid var(--border);
-    border-bottom:1px solid var(--border);padding:16px 0;
+  /* ── MARQUEE ──────────────────────────── */
+  .marquee{background:var(--ink);padding:20px 0;
     overflow:hidden;white-space:nowrap;position:relative}
-  .marquee::before,.marquee::after{content:"";position:absolute;
-    top:0;bottom:0;width:100px;z-index:2;pointer-events:none}
-  .marquee::before{left:0;
-    background:linear-gradient(90deg,var(--bg-2),transparent)}
-  .marquee::after{right:0;
-    background:linear-gradient(-90deg,var(--bg-2),transparent)}
   .marquee-track{display:inline-block;
-    animation:marquee 32s linear infinite;
+    animation:marquee 36s linear infinite;
     font-family:'Playfair Display',serif;font-style:italic;
-    font-size:1rem}
-  .marquee-track span{margin:0 34px;color:var(--text-2)}
-  .marquee-track span::before{content:"✦";color:var(--gold);
-    margin-right:14px;font-style:normal;font-size:.78em}
+    font-size:1.05rem}
+  .marquee-track span{margin:0 44px;color:var(--paper)}
+  .marquee-track span::before{content:"✦";color:var(--gold-light);
+    margin-right:16px;font-style:normal;font-size:.75em}
   @keyframes marquee{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
 
-  .fasttrack{background:var(--bg-2);border-bottom:1px solid var(--border)}
-  .ft-tabs{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;
-    margin-bottom:26px}
-  .ft-tab{background:var(--surface);border:1px solid var(--border);
-    color:var(--text-2);padding:12px 20px;border-radius:2px;
+  /* ── FAST TRACK ───────────────────────── */
+  .fasttrack{background:var(--paper)}
+  .ft-tabs{display:flex;gap:12px;flex-wrap:wrap;
+    margin-bottom:40px;padding-bottom:24px;
+    border-bottom:1px solid var(--rule)}
+  .ft-tab{background:transparent;border:1px solid var(--rule-2);
+    color:var(--ink-2);padding:13px 22px;border-radius:100px;
     font-size:.82rem;font-weight:500;cursor:pointer;
     transition:.3s;font-family:'Inter',sans-serif}
-  .ft-tab:hover{border-color:var(--border-gold);color:var(--text)}
-  .ft-tab.active{background:var(--gold);color:#080808;
-    border-color:var(--gold);font-weight:700}
-  .ft-panel{max-width:760px;margin:0 auto;background:var(--surface);
-    border:1px solid var(--border-gold);padding:32px 36px;
-    display:grid;grid-template-columns:1fr 1fr;gap:26px;
-    position:relative}
-  .ft-panel::before{content:"";position:absolute;top:0;left:0;right:0;
-    height:2px;background:linear-gradient(90deg,
-      transparent,var(--gold),transparent)}
+  .ft-tab:hover{border-color:var(--ink);color:var(--ink)}
+  .ft-tab.active{background:var(--ink);color:var(--paper);
+    border-color:var(--ink);font-weight:600}
+  .ft-panel{display:grid;grid-template-columns:1fr 1fr;gap:60px;
+    max-width:900px}
   .ft-col-label{font-family:'JetBrains Mono',monospace;
-    font-size:.65rem;letter-spacing:.16em;text-transform:uppercase;
-    color:var(--gold);margin-bottom:8px;display:block}
+    font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;
+    color:var(--gold-dark);margin-bottom:14px;display:block;
+    font-weight:600}
   .ft-col-text{font-family:'Playfair Display',serif;
-    font-size:1.22rem;color:var(--text);line-height:1.4}
-  @media(max-width:640px){.ft-panel{grid-template-columns:1fr;padding:26px 22px}}
+    font-size:1.7rem;color:var(--ink);line-height:1.25;
+    font-weight:500;letter-spacing:-.02em}
+  @media(max-width:640px){
+    .ft-panel{grid-template-columns:1fr;gap:32px}
+    .ft-col-text{font-size:1.3rem}
+  }
 
-  .chapters{background:var(--bg)}
-  .ch-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-    gap:1px;background:var(--border);border:1px solid var(--border)}
-  .ch-card{background:var(--bg);padding:30px 26px;
-    transition:.35s cubic-bezier(.2,.8,.2,1);position:relative;
-    display:flex;flex-direction:column}
-  .ch-card:hover{background:var(--surface)}
-  .ch-top{display:flex;justify-content:space-between;align-items:center;
-    margin-bottom:16px}
-  .ch-num{font-family:'JetBrains Mono',monospace;font-size:.7rem;
-    color:var(--gold);letter-spacing:.14em;font-weight:600}
-  .ch-page{font-family:'Playfair Display',serif;font-style:italic;
-    font-size:.82rem;color:var(--muted)}
-  .ch-card h3{font-size:1.05rem;margin-bottom:8px;color:var(--text)}
-  .ch-hi{font-size:.78rem;color:var(--gold-light);margin-bottom:10px;
+  /* ── CHAPTERS (magazine TOC) ──────────── */
+  .chapters{background:var(--paper);border-top:1px solid var(--rule)}
+  .ch-list{max-width:1000px;margin:0 auto}
+  .ch-row{display:grid;grid-template-columns:80px 1fr 120px;
+    gap:36px;padding:32px 0;border-bottom:1px solid var(--rule);
+    align-items:baseline;transition:.35s;position:relative}
+  .ch-row:last-child{border-bottom:1px solid var(--rule)}
+  .ch-row:first-child{border-top:1px solid var(--rule)}
+  .ch-row:hover{background:var(--paper-2);
+    padding-left:12px;padding-right:12px;margin-left:-12px;margin-right:-12px}
+  .ch-num{font-family:'Playfair Display',serif;font-style:italic;
+    font-size:2.4rem;color:var(--gold-dark);line-height:1;
+    font-weight:400;letter-spacing:-.02em}
+  .ch-body h3{font-size:1.5rem;margin-bottom:8px;line-height:1.15;
+    font-weight:600;letter-spacing:-.02em}
+  .ch-hi{font-size:.86rem;color:var(--gold-dark);margin-bottom:10px;
     font-weight:500}
-  .ch-card p{font-size:.82rem;color:var(--muted);line-height:1.55;margin:0}
-  .ch-topics{margin-top:14px;padding-top:12px;
-    border-top:1px dashed rgba(201,169,97,.18);
-    font-family:'JetBrains Mono',monospace;font-size:.62rem;
-    color:var(--text-2);line-height:1.6}
+  .ch-body p{font-size:.96rem;color:var(--ink-2);line-height:1.6;
+    margin:0;max-width:600px}
+  .ch-meta{text-align:right;font-family:'JetBrains Mono',monospace;
+    font-size:.68rem;letter-spacing:.14em;color:var(--muted);
+    text-transform:uppercase;line-height:1.8}
+  .ch-meta b{color:var(--ink);display:block;font-weight:600;
+    font-size:.74rem;letter-spacing:.1em}
+  @media(max-width:640px){
+    .ch-row{grid-template-columns:50px 1fr;gap:20px}
+    .ch-num{font-size:1.8rem}
+    .ch-body h3{font-size:1.15rem}
+    .ch-meta{grid-column:2;text-align:left;margin-top:8px}
+  }
 
-  .toolkit{background:var(--bg-2);border-top:1px solid var(--border);
-    border-bottom:1px solid var(--border)}
-  .tk-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));
-    gap:1px;background:var(--border);border:1px solid var(--border)}
-  .tk-item{background:var(--bg-2);padding:30px 26px;
-    display:flex;gap:16px;align-items:flex-start;transition:.3s}
-  .tk-item:hover{background:var(--surface)}
-  .tk-ico{font-family:'JetBrains Mono',monospace;font-size:.75rem;
-    color:var(--gold);font-weight:700;flex-shrink:0;
-    border:1px solid var(--border-gold);padding:4px 7px;line-height:1}
-  .tk-item h3{font-family:'Inter',sans-serif;font-size:.95rem;
-    font-weight:600;color:var(--text);margin-bottom:5px}
-  .tk-item p{font-size:.82rem;color:var(--muted);margin:0;line-height:1.55}
-  .tk-item .tk-page{font-family:'JetBrains Mono',monospace;
-    font-size:.6rem;color:var(--gold-dark);margin-top:6px;display:block}
+  /* ── TOOLKIT (alternating editorial) ──── */
+  .toolkit{background:var(--paper-2);
+    border-top:1px solid var(--rule);
+    border-bottom:1px solid var(--rule)}
+  .tk-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:2px;background:var(--rule-2);
+    border:1px solid var(--rule-2)}
+  .tk-item{background:var(--paper-2);padding:38px 34px;
+    transition:.35s;position:relative;overflow:hidden}
+  .tk-item:hover{background:var(--paper)}
+  .tk-item::before{content:"";position:absolute;top:0;left:0;
+    width:2px;height:100%;background:var(--gold);
+    transform:scaleY(0);transform-origin:top;transition:transform .4s}
+  .tk-item:hover::before{transform:scaleY(1)}
+  .tk-num{font-family:'Playfair Display',serif;font-style:italic;
+    font-size:.95rem;color:var(--gold-dark);margin-bottom:14px;
+    display:block;font-weight:500}
+  .tk-item h3{font-size:1.18rem;margin-bottom:8px;
+    font-family:'Playfair Display',serif;font-weight:600;
+    letter-spacing:-.01em}
+  .tk-item p{font-size:.9rem;color:var(--ink-2);margin:0;
+    line-height:1.55}
+  .tk-page{font-family:'JetBrains Mono',monospace;
+    font-size:.66rem;color:var(--gold-dark);
+    margin-top:14px;display:block;letter-spacing:.1em;
+    text-transform:uppercase;font-weight:500}
 
-  .peek{background:var(--bg)}
+  /* ── PEEK INSIDE (pull-quote magazine) ── */
+  .peek{background:var(--paper)}
   .peek-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-    gap:1px;background:var(--border);border:1px solid var(--border)}
-  .peek-card{background:var(--bg);padding:32px 28px;transition:.35s}
-  .peek-card:hover{background:var(--surface)}
+    gap:56px;max-width:1100px;margin:0 auto}
+  .peek-card{position:relative;padding-left:30px}
+  .peek-card::before{content:"";position:absolute;left:0;top:8px;bottom:8px;
+    width:2px;background:var(--gold)}
   .pk-num{font-family:'JetBrains Mono',monospace;font-size:.64rem;
-    color:var(--gold);letter-spacing:.16em;text-transform:uppercase;
-    margin-bottom:14px;display:block}
-  .peek-card h3{font-family:'Playfair Display',serif;font-size:1.22rem;
-    color:var(--text);margin-bottom:12px}
+    color:var(--gold-dark);letter-spacing:.18em;text-transform:uppercase;
+    margin-bottom:14px;display:block;font-weight:600}
+  .peek-card h3{font-family:'Playfair Display',serif;font-size:1.42rem;
+    color:var(--ink);margin-bottom:16px;line-height:1.2;
+    font-weight:600;letter-spacing:-.02em}
   .peek-quote{font-family:'Playfair Display',serif;font-style:italic;
-    font-size:.9rem;color:var(--text-2);line-height:1.65;
-    border-left:2px solid var(--gold);padding-left:14px}
-  .peek-quote b{font-style:normal;color:var(--gold-light);font-weight:600}
+    font-size:1.05rem;color:var(--ink-2);line-height:1.65;
+    font-weight:400}
+  .peek-quote b{font-style:normal;color:var(--ink);font-weight:600}
 
-  /* ─── REVIEWS (NEW) ─────────────────────── */
-  .reviews{background:var(--bg-2);border-top:1px solid var(--border);
-    border-bottom:1px solid var(--border)}
-  .review-summary{max-width:720px;margin:0 auto 44px;
-    background:var(--surface);border:1px solid var(--border-gold);
-    padding:26px 32px;display:flex;justify-content:space-between;
-    align-items:center;gap:24px;position:relative;flex-wrap:wrap}
-  .review-summary::before{content:"";position:absolute;top:0;left:0;right:0;
-    height:2px;background:linear-gradient(90deg,
-      transparent,var(--gold),transparent)}
-  .rs-score{display:flex;align-items:baseline;gap:12px}
-  .rs-score-num{font-family:'Playfair Display',serif;font-size:3rem;
-    font-weight:700;color:var(--text);line-height:1;letter-spacing:-.04em}
-  .rs-score-out{font-family:'JetBrains Mono',monospace;font-size:.7rem;
-    color:var(--muted);letter-spacing:.14em;text-transform:uppercase}
-  .rs-stars{color:var(--gold-light);font-size:1.15rem;letter-spacing:2px;
+  /* ── REVIEWS (magazine quotes) ────────── */
+  .reviews{background:var(--paper-2);
+    border-top:1px solid var(--rule);
+    border-bottom:1px solid var(--rule)}
+  .rev-summary{display:flex;gap:64px;align-items:baseline;
+    margin-bottom:64px;padding-bottom:40px;
+    border-bottom:1px solid var(--rule-2);
+    max-width:1000px}
+  .rs-big{display:flex;align-items:baseline;gap:14px}
+  .rs-num{font-family:'Playfair Display',serif;font-size:5.5rem;
+    font-weight:700;color:var(--ink);line-height:.9;
+    letter-spacing:-.04em}
+  .rs-out{font-family:'Playfair Display',serif;font-style:italic;
+    font-size:1.05rem;color:var(--ink-3);font-weight:400}
+  .rs-stars{color:var(--gold-dark);font-size:1.4rem;letter-spacing:4px;
     margin-top:6px}
-  .rs-meta{font-family:'JetBrains Mono',monospace;font-size:.66rem;
-    color:var(--muted);letter-spacing:.1em;text-transform:uppercase;
-    margin-top:6px}
-  .rs-meta b{color:var(--gold-light);font-weight:600}
+  .rs-meta{font-family:'JetBrains Mono',monospace;font-size:.72rem;
+    letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);
+    line-height:2}
+  .rs-meta b{color:var(--ink);font-weight:600}
+  @media(max-width:640px){
+    .rev-summary{gap:32px;flex-direction:column;align-items:flex-start}
+    .rs-num{font-size:3.6rem}
+  }
 
-  .rev-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
-    gap:1px;background:var(--border);border:1px solid var(--border)}
-  .rev-card{background:var(--bg-2);padding:28px 26px;
-    transition:.35s cubic-bezier(.2,.8,.2,1);position:relative;
-    display:flex;flex-direction:column}
-  .rev-card:hover{background:var(--surface);
-    transform:translateY(-3px);
-    box-shadow:0 14px 36px rgba(0,0,0,.5)}
-  .rev-card::before{content:'"';position:absolute;top:12px;right:20px;
-    font-family:'Playfair Display',serif;font-size:3.4rem;
-    color:var(--gold);opacity:.18;line-height:1}
-  .rev-stars{color:var(--gold-light);font-size:.9rem;
-    letter-spacing:2px;margin-bottom:12px}
+  .rev-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:2px;background:var(--rule-2);
+    border:1px solid var(--rule-2)}
+  .rev-card{background:var(--paper-2);padding:36px 32px;
+    transition:.35s;position:relative;display:flex;
+    flex-direction:column;min-height:280px}
+  .rev-card:hover{background:var(--paper);
+    transform:translateY(-2px);
+    box-shadow:0 16px 40px rgba(26,26,26,.08)}
+  .rev-stars{color:var(--gold-dark);font-size:.92rem;
+    letter-spacing:3px;margin-bottom:18px}
   .rev-text{font-family:'Playfair Display',serif;font-style:italic;
-    font-size:.94rem;color:var(--text-2);line-height:1.7;
-    flex:1;margin-bottom:18px}
-  .rev-text b{font-style:normal;color:var(--gold-light);font-weight:600}
-  .rev-foot{display:flex;align-items:center;gap:12px;
-    padding-top:14px;border-top:1px solid var(--border)}
-  .rev-av{width:40px;height:40px;border-radius:50%;
-    background:linear-gradient(135deg,var(--gold-light),var(--gold-dark));
+    font-size:1rem;color:var(--ink-2);line-height:1.7;
+    flex:1;margin-bottom:22px;font-weight:400}
+  .rev-text b{font-style:normal;color:var(--ink);font-weight:600}
+  .rev-foot{display:flex;align-items:center;gap:14px;
+    padding-top:18px;border-top:1px solid var(--rule)}
+  .rev-av{width:44px;height:44px;border-radius:50%;
+    background:var(--ink);color:var(--paper);
     display:flex;align-items:center;justify-content:center;
-    color:#080808;font-weight:800;font-size:.86rem;
+    font-weight:700;font-size:.88rem;
     font-family:'Playfair Display',serif;flex-shrink:0;
-    box-shadow:0 0 16px rgba(201,169,97,.3)}
+    letter-spacing:-.01em}
   .rev-who{flex:1;min-width:0}
-  .rev-name{font-weight:600;color:var(--text);font-size:.88rem;
+  .rev-name{font-weight:600;color:var(--ink);font-size:.92rem;
     font-family:'Inter',sans-serif}
-  .rev-meta{font-family:'JetBrains Mono',monospace;font-size:.62rem;
-    color:var(--muted);letter-spacing:.06em;margin-top:2px}
-  .rev-verified{font-family:'JetBrains Mono',monospace;font-size:.58rem;
-    color:var(--gold);letter-spacing:.1em;text-transform:uppercase;
-    font-weight:600;display:flex;align-items:center;gap:4px;
+  .rev-meta{font-family:'JetBrains Mono',monospace;font-size:.66rem;
+    color:var(--muted);letter-spacing:.06em;margin-top:2px;
+    text-transform:uppercase}
+  .rev-verified{font-family:'JetBrains Mono',monospace;font-size:.6rem;
+    color:var(--gold-dark);letter-spacing:.12em;text-transform:uppercase;
+    font-weight:600;display:flex;align-items:center;gap:5px;
     white-space:nowrap}
-  .rev-verified::before{content:"✦";font-size:.8em}
+  .rev-verified::before{content:"✦";font-size:.85em}
 
-  .value{background:var(--bg);border-top:1px solid var(--border)}
-  .val-table{max-width:640px;margin:0 auto;
-    border:1px solid var(--border);background:var(--bg-2)}
-  .val-row{display:flex;justify-content:space-between;align-items:center;
-    padding:18px 26px;border-bottom:1px solid var(--border);transition:.25s}
-  .val-row:hover{background:var(--surface)}
-  .val-item{color:var(--text);font-weight:500;font-size:.94rem;
-    font-family:'Playfair Display',serif}
-  .val-item small{display:block;color:var(--muted);font-size:.74rem;
-    font-weight:400;margin-top:3px;font-family:'Inter',sans-serif}
+  /* ── VALUE (receipt style) ────────────── */
+  .value{background:var(--paper)}
+  .val-wrap{max-width:720px;margin:0 auto}
+  .val-table{border-top:2px solid var(--ink);
+    border-bottom:2px solid var(--ink)}
+  .val-row{display:flex;justify-content:space-between;align-items:baseline;
+    padding:20px 0;border-bottom:1px solid var(--rule);
+    gap:20px}
+  .val-row:last-child{border-bottom:none}
+  .val-item{font-family:'Playfair Display',serif;font-size:1.1rem;
+    color:var(--ink);font-weight:500;letter-spacing:-.01em}
+  .val-item small{display:block;font-family:'Inter',sans-serif;
+    color:var(--ink-3);font-size:.78rem;font-weight:400;
+    margin-top:3px;letter-spacing:.02em}
   .val-price{font-family:'Playfair Display',serif;font-weight:600;
-    color:var(--text-2);font-size:.98rem;white-space:nowrap}
+    color:var(--ink-2);font-size:1.05rem;white-space:nowrap}
   .val-total{display:flex;justify-content:space-between;
-    align-items:center;padding:20px 26px;
-    background:rgba(201,169,97,.04);
-    border-top:1px solid var(--border-gold)}
-  .val-total .label{font-family:'Playfair Display',serif;
-    font-size:1.02rem;font-weight:600;color:var(--gold-light)}
+    align-items:baseline;padding:24px 0;
+    border-top:2px solid var(--ink);
+    margin-top:2px;gap:20px}
+  .val-total .label{font-family:'JetBrains Mono',monospace;
+    font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--ink);font-weight:600}
   .val-total .total-price{font-family:'Playfair Display',serif;
-    font-size:1.3rem;color:var(--muted);
-    text-decoration:line-through;font-weight:500}
-  .val-today{text-align:center;margin-top:44px}
-  .val-today-l{font-family:'JetBrains Mono',monospace;font-size:.66rem;
-    letter-spacing:.2em;text-transform:uppercase;color:var(--gold);
-    font-weight:600;margin-bottom:10px;display:block}
-  .val-today-p{font-family:'Playfair Display',serif;
-    font-size:4.2rem;font-weight:700;color:var(--text);
-    line-height:1;letter-spacing:-.04em}
-  .val-today-save{display:inline-block;margin-top:14px;
-    padding:6px 16px;border:1px solid var(--border-gold);
-    color:var(--gold-light);border-radius:100px;
-    font-family:'JetBrains Mono',monospace;font-size:.66rem;
-    letter-spacing:.12em;text-transform:uppercase}
-  @media(max-width:640px){.val-today-p{font-size:3rem}}
+    font-size:1.4rem;color:var(--ink-3);
+    text-decoration:line-through;font-weight:400}
+  .val-final{margin-top:48px;text-align:center;
+    padding:36px 24px;background:var(--paper-2);
+    border:1px solid var(--gold);
+    position:relative}
+  .val-final::before,.val-final::after{
+    content:"";position:absolute;left:20px;right:20px;
+    height:1px;background:var(--gold)}
+  .val-final::before{top:8px}
+  .val-final::after{bottom:8px}
+  .vf-label{font-family:'JetBrains Mono',monospace;font-size:.66rem;
+    letter-spacing:.22em;text-transform:uppercase;
+    color:var(--gold-dark);font-weight:600;margin-bottom:14px;
+    display:block}
+  .vf-price{font-family:'Playfair Display',serif;
+    font-size:4.6rem;font-weight:800;color:var(--ink);
+    line-height:.9;letter-spacing:-.05em}
+  .vf-save{display:inline-block;margin-top:16px;
+    font-family:'JetBrains Mono',monospace;font-size:.72rem;
+    letter-spacing:.16em;text-transform:uppercase;
+    color:var(--gold-dark);font-weight:600}
+  @media(max-width:640px){.vf-price{font-size:3.4rem}}
 
-  .pricing{background:
-      radial-gradient(ellipse at 50% 0%, rgba(201,169,97,.12), transparent 60%),
-      var(--bg);border-top:1px solid var(--border);text-align:center}
-  .price-box{max-width:530px;margin:0 auto;
-    background:var(--surface);border:1px solid var(--border-gold);
-    padding:54px 40px;position:relative;
-    animation:boxGlow 4.5s ease-in-out infinite}
-  @keyframes boxGlow{
-    0%,100%{box-shadow:0 0 0 0 rgba(201,169,97,.08),
-      0 20px 60px rgba(0,0,0,.5)}
-    50%{box-shadow:0 0 56px 8px rgba(201,169,97,.12),
-      0 20px 60px rgba(0,0,0,.5)}}
-  .price-box::before{content:"";position:absolute;top:0;left:0;right:0;
-    height:2px;background:linear-gradient(90deg,
-      transparent,var(--gold),transparent)}
-  .price-label{font-family:'JetBrains Mono',monospace;font-size:.66rem;
-    letter-spacing:.2em;text-transform:uppercase;color:var(--gold);
-    font-weight:600;margin-bottom:18px;display:block}
+  /* ── PRICING (DARK contrast) ──────────── */
+  .pricing{background:var(--dark);color:var(--dark-text);
+    text-align:center;position:relative;overflow:hidden}
+  .pricing::before{content:"";position:absolute;top:-50%;left:50%;
+    transform:translateX(-50%);width:800px;height:800px;
+    background:radial-gradient(circle,rgba(201,169,97,.1),transparent 60%);
+    pointer-events:none}
+  .pricing .wrap{position:relative;z-index:1}
+  .pricing h2{color:var(--dark-text)}
+  .pricing .eyebrow{color:var(--dark-gold)}
+  .pricing .eyebrow::before{background:var(--dark-gold)}
+  .pricing .sec-num{color:var(--dark-gold)}
+  .price-box{max-width:540px;margin:0 auto;
+    background:var(--dark-2);
+    border:1px solid rgba(201,169,97,.3);
+    padding:64px 48px;position:relative;
+    box-shadow:0 30px 80px rgba(0,0,0,.5)}
+  .price-box::before,.price-box::after{
+    content:"";position:absolute;left:0;right:0;height:2px;
+    background:linear-gradient(90deg,transparent,var(--dark-gold),transparent)}
+  .price-box::before{top:0}
+  .price-box::after{bottom:0}
+  .price-label{font-family:'JetBrains Mono',monospace;
+    font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--dark-gold);font-weight:600;
+    margin-bottom:20px;display:block}
   .price-big{font-family:'Playfair Display',serif;
-    font-size:3.9rem;font-weight:700;color:var(--text);
-    line-height:1;letter-spacing:-.04em}
-  .price-strike{font-size:1rem;color:var(--muted);
-    text-decoration:line-through;margin-left:10px;font-weight:400;
-    font-family:'Inter',sans-serif}
-  .price-desc{color:var(--text-2);font-size:.9rem;
-    margin:20px 0 32px;line-height:1.6}
-  .price-trust{display:flex;justify-content:center;gap:24px;
-    flex-wrap:wrap;margin-top:28px;padding-top:24px;
-    border-top:1px solid var(--border);
-    font-family:'JetBrains Mono',monospace;font-size:.64rem;
-    color:var(--muted);letter-spacing:.1em;text-transform:uppercase}
-  .price-trust span::before{content:"✦ ";color:var(--gold)}
-  .price-support{margin-top:26px;color:var(--muted);font-size:.82rem}
-  .price-support a{color:var(--gold-light);text-decoration:none;
-    border-bottom:1px solid rgba(201,169,97,.4)}
+    font-size:4.6rem;font-weight:800;color:var(--dark-text);
+    line-height:.9;letter-spacing:-.05em}
+  .price-strike{font-size:1.05rem;color:var(--dark-text-2);
+    text-decoration:line-through;margin-left:14px;
+    font-weight:400;font-family:'Inter',sans-serif;
+    letter-spacing:0}
+  .price-desc{color:var(--dark-text-2);font-size:.96rem;
+    margin:24px 0 38px;line-height:1.6}
+  .price-btn{display:inline-flex;align-items:center;justify-content:center;
+    gap:10px;background:var(--dark-gold);color:var(--dark);
+    font-weight:700;padding:20px 44px;border-radius:2px;
+    text-decoration:none;font-size:.86rem;letter-spacing:.14em;
+    text-transform:uppercase;font-family:'Inter',sans-serif;
+    transition:.35s cubic-bezier(.2,.8,.2,1);
+    animation:priceBtnGlow 2.8s ease-in-out infinite}
+  @keyframes priceBtnGlow{
+    0%,100%{box-shadow:0 8px 24px rgba(230,200,138,.3)}
+    50%{box-shadow:0 12px 40px rgba(230,200,138,.55),
+      0 0 0 10px rgba(230,200,138,.06)}}
+  .price-btn:hover{background:var(--dark-text);color:var(--dark);
+    transform:translateY(-3px)}
+  .price-btn::after{content:"→";font-size:1em;
+    transition:transform .3s}
+  .price-btn:hover::after{transform:translateX(5px)}
+  .price-trust{display:flex;justify-content:center;gap:28px;
+    flex-wrap:wrap;margin-top:36px;padding-top:28px;
+    border-top:1px solid var(--dark-rule);
+    font-family:'JetBrains Mono',monospace;font-size:.66rem;
+    color:var(--dark-text-2);letter-spacing:.14em;
+    text-transform:uppercase;font-weight:500}
+  .price-trust span::before{content:"✦ ";
+    color:var(--dark-gold)}
+  .price-support{margin-top:30px;color:var(--dark-text-2);
+    font-size:.84rem}
+  .price-support a{color:var(--dark-gold);text-decoration:none;
+    border-bottom:1px solid rgba(230,200,138,.4);
+    padding-bottom:1px;transition:.3s}
+  .price-support a:hover{border-bottom-color:var(--dark-gold)}
+  @media(max-width:640px){.price-box{padding:44px 28px}
+    .price-big{font-size:3.4rem}}
 
-  .faq{background:var(--bg-2);border-top:1px solid var(--border)}
-  .faq-list{max-width:820px;margin:0 auto}
-  .faq details{border-bottom:1px solid var(--border);padding:22px 0}
-  .faq details:first-child{border-top:1px solid var(--border)}
+  /* ── FAQ ──────────────────────────────── */
+  .faq{background:var(--paper);border-top:1px solid var(--rule)}
+  .faq-list{max-width:860px;margin:0 auto}
+  .faq details{border-bottom:1px solid var(--rule);padding:28px 0}
+  .faq details:first-child{border-top:1px solid var(--rule)}
   .faq summary{font-family:'Playfair Display',serif;
-    font-size:1.1rem;font-weight:600;color:var(--text);
+    font-size:1.24rem;font-weight:600;color:var(--ink);
     cursor:pointer;list-style:none;
-    display:flex;justify-content:space-between;align-items:center;
-    gap:20px;transition:color .3s}
+    display:flex;justify-content:space-between;
+    align-items:baseline;gap:24px;transition:color .3s;
+    letter-spacing:-.01em;line-height:1.35}
   .faq summary::-webkit-details-marker{display:none}
-  .faq summary:hover{color:var(--gold-light)}
+  .faq summary:hover{color:var(--gold-dark)}
   .faq summary::after{content:"+";font-family:'Inter',sans-serif;
-    font-size:1.3rem;font-weight:300;color:var(--gold);
+    font-size:1.4rem;font-weight:300;color:var(--gold-dark);
     transition:transform .3s;flex-shrink:0}
   .faq details[open] summary::after{transform:rotate(45deg)}
-  .faq details p{margin-top:14px;font-size:.94rem;
-    line-height:1.75;color:var(--text-2)}
-  .faq details a{color:var(--gold-light);text-decoration:none;
-    border-bottom:1px solid rgba(201,169,97,.4)}
+  .faq details p{margin-top:18px;font-size:1rem;
+    line-height:1.75;color:var(--ink-2);max-width:680px}
+  .faq details a{color:var(--gold-dark);text-decoration:none;
+    border-bottom:1px solid var(--gold-dark);padding-bottom:1px}
 
-  footer{background:var(--bg);border-top:1px solid var(--border);
-    padding:52px 0 38px;font-size:.84rem;color:var(--muted);text-align:center}
-  footer strong{color:var(--text);font-family:'Playfair Display',serif;
-    font-size:1.05rem;display:block;margin-bottom:6px}
-  footer a{color:var(--gold-light);text-decoration:none}
-  footer .disclaimer{margin-top:22px;font-size:.72rem;
-    color:rgba(255,255,255,.3);line-height:1.7;max-width:680px;
+  /* ── FOOTER ───────────────────────────── */
+  footer{background:var(--dark);color:var(--dark-text-2);
+    padding:64px 0 44px;font-size:.88rem}
+  footer .wrap{text-align:center}
+  footer .ft-mark{width:52px;height:52px;border-radius:50%;
+    background:var(--dark-gold);color:var(--dark);
+    display:flex;align-items:center;justify-content:center;
+    font-family:'Playfair Display',serif;font-weight:800;
+    font-size:1.5rem;margin:0 auto 20px;
+    letter-spacing:-.02em}
+  footer strong{color:var(--dark-text);
+    font-family:'Playfair Display',serif;font-size:1.15rem;
+    display:block;margin-bottom:10px;letter-spacing:-.01em}
+  footer .ft-meta{font-family:'JetBrains Mono',monospace;
+    font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--dark-text-2)}
+  footer a{color:var(--dark-gold);text-decoration:none;
+    border-bottom:1px solid transparent;transition:.3s}
+  footer a:hover{border-bottom-color:var(--dark-gold)}
+  footer .ft-links{margin-top:24px;display:flex;justify-content:center;
+    gap:32px;flex-wrap:wrap;font-size:.86rem}
+  footer .disclaimer{margin-top:32px;padding-top:24px;
+    border-top:1px solid var(--dark-rule);
+    font-size:.74rem;color:rgba(245,241,232,.4);
+    line-height:1.7;max-width:700px;
     margin-left:auto;margin-right:auto}
 
+  /* ── STICKY MOBILE CTA ────────────────── */
   .sticky-cta{position:fixed;bottom:0;left:0;right:0;
-    background:rgba(8,8,8,.96);backdrop-filter:blur(12px);
-    padding:12px 20px;display:none;
+    background:var(--dark);padding:14px 22px;display:none;
     justify-content:space-between;align-items:center;
-    z-index:100;border-top:1px solid var(--border-gold)}
+    z-index:100;border-top:1px solid rgba(201,169,97,.3)}
   .sticky-price{font-family:'Playfair Display',serif;
-    font-weight:700;color:var(--text);font-size:1.35rem;line-height:1}
-  .sticky-sub{font-family:'JetBrains Mono',monospace;font-size:.58rem;
-    color:var(--muted);letter-spacing:.12em;text-transform:uppercase;
-    margin-top:3px}
-  .sticky-cta .btn{padding:11px 22px;font-size:.74rem}
-  .sticky-cta .btn::after{display:none}
-  @media(max-width:768px){.sticky-cta{display:flex}body{padding-bottom:68px}}
+    font-weight:700;color:var(--dark-text);font-size:1.5rem;line-height:1}
+  .sticky-sub{font-family:'JetBrains Mono',monospace;
+    font-size:.6rem;color:var(--dark-text-2);
+    letter-spacing:.14em;text-transform:uppercase;margin-top:4px}
+  .sticky-cta a{background:var(--dark-gold);color:var(--dark);
+    padding:12px 24px;font-size:.78rem;font-weight:700;
+    letter-spacing:.12em;text-transform:uppercase;
+    text-decoration:none;border-radius:2px}
+  @media(max-width:768px){
+    .sticky-cta{display:flex}
+    body{padding-bottom:74px}
+  }
 
-  .reveal{opacity:0;transform:translateY(22px);
-    transition:opacity .85s cubic-bezier(.2,.8,.2,1),
-               transform .85s cubic-bezier(.2,.8,.2,1)}
+  /* ── REVEAL ───────────────────────────── */
+  .reveal{opacity:0;transform:translateY(28px);
+    transition:opacity .9s cubic-bezier(.2,.8,.2,1),
+               transform .9s cubic-bezier(.2,.8,.2,1)}
   .reveal.in{opacity:1;transform:none}
-  .reveal.d1{transition-delay:.08s}
-  .reveal.d2{transition-delay:.16s}
-  .reveal.d3{transition-delay:.24s}
+  .reveal.d1{transition-delay:.1s}
+  .reveal.d2{transition-delay:.2s}
+  .reveal.d3{transition-delay:.3s}
 
   @media (prefers-reduced-motion: reduce){
     *,*::before,*::after{animation:none !important;
@@ -609,6 +717,11 @@
       <span class="brand-mark">K</span>
       <span class="brand-name">KalamCulture<small>The Indian Career Handbook</small></span>
     </a>
+    <nav class="topbar-nav">
+      <a href="#chapters">Chapters</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+    </nav>
     <a href="#pricing" class="topbar-cta">Buy — ₹199</a>
     <div id="progress"></div>
   </div>
@@ -619,40 +732,36 @@
   <div class="wrap">
     <div class="hero-grid">
       <div>
-        <span class="edition-tag reveal">The Indian Career Handbook · 2027 Edition</span>
+        <div class="hero-eyebrow reveal">The Indian Career Handbook · 2027 Edition</div>
         <h1 class="reveal d1">
           First Job
           <em>Without Experience</em>
         </h1>
         <p class="hero-lead reveal d2">
           How to build your resume, find genuine jobs, crack interviews and get your
-          first salary — even if you have zero experience. For 10th pass, 12th pass &amp; graduates.
+          first salary — even if you have zero experience. For 10th pass, 12th pass
+          and fresh graduates across India.
         </p>
-        <div class="price-badge reveal d3">
-          <span class="pb-now">₹199</span>
-          <span class="pb-strike">₹1,809</span>
-          <span class="pb-save">Save 89%<br>Today</span>
-        </div>
-        <div class="hero-cta reveal d3">
+        <div class="hero-actions reveal d2">
           <a href="#pricing" class="btn">Get the Book — ₹199</a>
-          <a href="#chapters" class="btn btn-ghost">See all chapters</a>
+          <a href="#chapters" class="btn btn-outline">Explore 10 Chapters</a>
         </div>
         <div class="hero-stats reveal d3">
           <div>
-            <div class="hero-stat-num">102</div>
-            <div class="hero-stat-label">Pages</div>
+            <div class="hs-num">102</div>
+            <span class="hs-label">Pages</span>
           </div>
           <div>
-            <div class="hero-stat-num">10</div>
-            <div class="hero-stat-label">Chapters</div>
+            <div class="hs-num">10</div>
+            <span class="hs-label">Chapters</span>
           </div>
           <div>
-            <div class="hero-stat-num">50</div>
-            <div class="hero-stat-label">Q &amp; A</div>
+            <div class="hs-num">50</div>
+            <span class="hs-label">Interview Q&amp;A</span>
           </div>
           <div>
-            <div class="hero-stat-num">30</div>
-            <div class="hero-stat-label">Day Plan</div>
+            <div class="hs-num">30</div>
+            <span class="hs-label">Day Plan</span>
           </div>
         </div>
       </div>
@@ -731,6 +840,24 @@
   </div>
 </section>
 
+<!-- ═══ EDITORIAL INTRO ═══ -->
+<section class="editorial">
+  <div class="wrap">
+    <div class="ed-grid">
+      <div class="ed-left reveal">
+        <span class="sec-num">— A note from the author</span>
+        <h2>You don't need a degree from IIT. You need a plan.</h2>
+      </div>
+      <div class="ed-right reveal d1">
+        <em>Every year, lakhs of Indian freshers give up on their first job</em>
+        not because they lack talent, but because nobody tells them how to start.
+        This book is that plan — <em>102 pages of step-by-step, no-jargon guidance</em>
+        that takes you from "no experience" to your first offer letter.
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ═══ MARQUEE ═══ -->
 <div class="marquee">
   <div class="marquee-track">
@@ -751,13 +878,13 @@
 
 <!-- ═══ FAST TRACK ═══ -->
 <section class="fasttrack">
-  <span class="sec-idx">00 / Fast Track</span>
   <div class="wrap">
-    <div class="sec-head reveal">
+    <div class="reveal">
+      <span class="sec-num">— Book Page 6</span>
       <span class="eyebrow">Choose Your Fast Track</span>
       <h2>Where are you right now?</h2>
-      <p>Book ke Page 6 se — apni situation chuno aur seedha wahi chapters padho jo abhi chahiye.</p>
     </div>
+    <div style="height:40px"></div>
     <div class="ft-tabs reveal d1" id="ftTabs">
       <button class="ft-tab active" data-idx="0">I need a job this month</button>
       <button class="ft-tab" data-idx="1">I have an interview this week</button>
@@ -778,77 +905,98 @@
   </div>
 </section>
 
-<!-- ═══ CHAPTERS ═══ -->
+<!-- ═══ CHAPTERS (magazine TOC) ═══ -->
 <section class="chapters" id="chapters">
-  <span class="sec-idx">01 / Chapters</span>
   <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="eyebrow">Table of Contents</span>
-      <h2>10 Chapters. 102 Pages. One Complete System.</h2>
-      <p>Exact structure from the book — page numbers ke saath.</p>
+    <div class="reveal">
+      <span class="sec-num">— 01 / Table of Contents</span>
+      <span class="eyebrow">Inside the Guide</span>
+      <h2>Ten chapters. A complete system.</h2>
     </div>
-    <div class="ch-grid">
-      <div class="ch-card reveal">
-        <div class="ch-top"><span class="ch-num">CHAPTER 01</span><span class="ch-page">Page 8</span></div>
-        <h3>Understanding the Job Market</h3>
-        <div class="ch-hi">नौकरी के बाज़ार को समझिए</div>
-        <p>What companies expect from freshers, hidden experience, education-wise jobs &amp; myths vs facts.</p>
-        <div class="ch-topics">5 Manager Questions · Hidden Experience · 5 Tracks · Myths</div>
+    <div style="height:56px"></div>
+    <div class="ch-list">
+      <div class="ch-row reveal">
+        <span class="ch-num">01</span>
+        <div class="ch-body">
+          <h3>Understanding the Job Market</h3>
+          <div class="ch-hi">नौकरी के बाज़ार को समझिए</div>
+          <p>What companies expect from freshers, why they hire people without experience, and how to spot hidden experience you already have.</p>
+        </div>
+        <div class="ch-meta"><b>Page 8</b>Chapter</div>
       </div>
-      <div class="ch-card reveal d1">
-        <div class="ch-top"><span class="ch-num">CHAPTER 02</span><span class="ch-page">Page 13</span></div>
-        <h3>Finding the Right Job</h3>
-        <div class="ch-hi">सही नौकरी कैसे खोजें</div>
-        <p>Naukri, Indeed, Apna, WorkIndia, LinkedIn, National Career Service (NCS) &amp; local walk-ins.</p>
-        <div class="ch-topics">Platform Setup · Search Keywords · Follow-up Rules</div>
+      <div class="ch-row reveal">
+        <span class="ch-num">02</span>
+        <div class="ch-body">
+          <h3>Finding the Right Job</h3>
+          <div class="ch-hi">सही नौकरी कैसे खोजें</div>
+          <p>Set up before you search, then use Naukri, Indeed, Apna, WorkIndia, LinkedIn, National Career Service and local walk-ins properly.</p>
+        </div>
+        <div class="ch-meta"><b>Page 13</b>Chapter</div>
       </div>
-      <div class="ch-card reveal d2">
-        <div class="ch-top"><span class="ch-num">CHAPTER 03</span><span class="ch-page">Page 20</span></div>
-        <h3>20 Jobs Without Experience</h3>
-        <p>Quick comparison table + job profile cards with indicative salary ranges for freshers.</p>
-        <div class="ch-topics">20 Roles · Salary Guide · Choose Your 2 Targets</div>
+      <div class="ch-row reveal">
+        <span class="ch-num">03</span>
+        <div class="ch-body">
+          <h3>20 Jobs You Can Apply For Without Experience</h3>
+          <p>Quick comparison table + 20 detailed job profile cards with indicative salary ranges, skills needed, and where to apply.</p>
+        </div>
+        <div class="ch-meta"><b>Page 20</b>Chapter</div>
       </div>
-      <div class="ch-card reveal d3">
-        <div class="ch-top"><span class="ch-num">CHAPTER 04</span><span class="ch-page">Page 29</span></div>
-        <h3>Build a Resume Without Experience</h3>
-        <p>Strong objective, how to present hidden experience, ATS tips, before/after improvement &amp; 3 editable Word templates.</p>
-        <div class="ch-topics">3 Templates · Cover Note · Blank Builder</div>
+      <div class="ch-row reveal">
+        <span class="ch-num">04</span>
+        <div class="ch-body">
+          <h3>Build a Resume Without Experience</h3>
+          <p>Write a strong objective, present hidden experience honestly, avoid common mistakes, and use the 3 editable Word templates.</p>
+        </div>
+        <div class="ch-meta"><b>Page 29</b>Chapter</div>
       </div>
-      <div class="ch-card reveal">
-        <div class="ch-top"><span class="ch-num">CHAPTER 05</span><span class="ch-page">Page 38</span></div>
-        <h3>Applying for Jobs Professionally</h3>
-        <p>5 rules + ready-to-send WhatsApp, Email, LinkedIn, Follow-up &amp; HR reply message scripts.</p>
-        <div class="ch-topics">WhatsApp · Email · LinkedIn · Follow-up</div>
+      <div class="ch-row reveal">
+        <span class="ch-num">05</span>
+        <div class="ch-body">
+          <h3>Applying for Jobs Professionally</h3>
+          <p>Five rules for every message + word-for-word scripts for WhatsApp, email, LinkedIn, follow-ups, HR replies and interview requests.</p>
+        </div>
+        <div class="ch-meta"><b>Page 38</b>Chapter</div>
       </div>
-      <div class="ch-card reveal d1">
-        <div class="ch-top"><span class="ch-num">CHAPTER 06</span><span class="ch-page">Page 43</span></div>
-        <h3>Interview Preparation</h3>
-        <p>What to wear, self-intro, managing nervousness, 50 common fresher Q&amp;A &amp; full mock interview with score sheet.</p>
-        <div class="ch-topics">50 Q&amp;A · Mock Interview · Phone/Video Tips</div>
+      <div class="ch-row reveal">
+        <span class="ch-num">06</span>
+        <div class="ch-body">
+          <h3>Interview Preparation</h3>
+          <p>What to wear, how to introduce yourself, managing nervousness, 50 common fresher questions, and a full mock interview with score sheet.</p>
+        </div>
+        <div class="ch-meta"><b>Page 43</b>Chapter</div>
       </div>
-      <div class="ch-card reveal d2">
-        <div class="ch-top"><span class="ch-num">CHAPTER 07</span><span class="ch-page">Page 55</span></div>
-        <h3>Basic English for Getting a Job</h3>
-        <p>100 everyday sentences with Hindi meaning — HR talk, salary terms, customer speaking &amp; role-play.</p>
-        <div class="ch-topics">100 Sentences · Hindi Meaning · Role-Play</div>
+      <div class="ch-row reveal">
+        <span class="ch-num">07</span>
+        <div class="ch-body">
+          <h3>Basic English for Getting a Job</h3>
+          <div class="ch-hi">100 वाक्य — हिंदी में</div>
+          <p>100 everyday English sentences with Hindi meaning — speaking to HR, introducing yourself, salary talk, customer conversations, workplace communication.</p>
+        </div>
+        <div class="ch-meta"><b>Page 55</b>Chapter</div>
       </div>
-      <div class="ch-card reveal d3">
-        <div class="ch-top"><span class="ch-num">CHAPTER 08</span><span class="ch-page">Page 71</span></div>
-        <h3>Understanding Salary &amp; Employment</h3>
-        <p>CTC vs in-hand, basic salary, PF, ESI, government benefit for first-time employees, probation &amp; negotiation.</p>
-        <div class="ch-topics">CTC vs In-Hand · PF/ESI · Offer Letters</div>
+      <div class="ch-row reveal">
+        <span class="ch-num">08</span>
+        <div class="ch-body">
+          <h3>Understanding Salary and Employment</h3>
+          <p>CTC vs in-hand, basic salary and deductions, PF, ESI, government benefit for first-time employees, probation, notice period, negotiation.</p>
+        </div>
+        <div class="ch-meta"><b>Page 71</b>Chapter</div>
       </div>
-      <div class="ch-card reveal">
-        <div class="ch-top"><span class="ch-num">CHAPTER 09</span><span class="ch-page">Page 78</span></div>
-        <h3>Avoid Job Scams</h3>
-        <p>Fake offers, registration fee scams, fake WFH, OTP requests, 12 red flags, verify company &amp; cybercrime reporting.</p>
-        <div class="ch-topics">12 Red Flags · Verify · Helpline 1930</div>
+      <div class="ch-row reveal">
+        <span class="ch-num">09</span>
+        <div class="ch-body">
+          <h3>Avoid Job Scams</h3>
+          <p>Fake offers, registration fee scams, fake work-from-home, fraudulent agencies, OTP requests, 12 red flags, how to verify a company.</p>
+        </div>
+        <div class="ch-meta"><b>Page 78</b>Chapter</div>
       </div>
-      <div class="ch-card reveal d1">
-        <div class="ch-top"><span class="ch-num">CHAPTER 10</span><span class="ch-page">Page 83</span></div>
-        <h3>Your First 30-Day Action Plan</h3>
-        <p>Week-by-week roadmap, daily rhythm, skill picker, weekly tracker &amp; printable job application tracker.</p>
-        <div class="ch-topics">Week 1–4 Plan · Trackers · Skill Picker</div>
+      <div class="ch-row reveal">
+        <span class="ch-num">10</span>
+        <div class="ch-body">
+          <h3>Your First 30-Day Job Action Plan</h3>
+          <p>Week-by-week roadmap, daily rhythm, skill development picker, weekly progress tracker, and printable job application tracker.</p>
+        </div>
+        <div class="ch-meta"><b>Page 83</b>Chapter</div>
       </div>
     </div>
   </div>
@@ -856,37 +1004,49 @@
 
 <!-- ═══ TOOLKIT ═══ -->
 <section class="toolkit">
-  <span class="sec-idx">02 / Toolkit</span>
   <div class="wrap">
-    <div class="sec-head reveal">
+    <div class="reveal">
+      <span class="sec-num">— 02 / Toolkit</span>
       <span class="eyebrow">Included With The Book</span>
-      <h2>More Than a Book — A Complete Toolkit</h2>
-      <p>Har cheez jo aapko fresher se hired tak le jaye — worksheets, templates aur checklists included.</p>
+      <h2>More than a book. A complete kit.</h2>
     </div>
-    <div class="tk-grid">
-      <div class="tk-item reveal">
-        <span class="tk-ico">01</span>
-        <div><h3>3 Editable Resume Templates</h3><p>ATS-friendly Word format + blank resume builder.</p><span class="tk-page">Chapter 4 · Page 33–37</span></div>
+    <div style="height:56px"></div>
+    <div class="tk-list reveal d1">
+      <div class="tk-item">
+        <span class="tk-num">No. 01</span>
+        <h3>3 Editable Resume Templates</h3>
+        <p>ATS-friendly Word format, ready to fill and send. Plus a blank resume builder worksheet.</p>
+        <span class="tk-page">Chapter 4 · Page 33–37</span>
       </div>
-      <div class="tk-item reveal d1">
-        <span class="tk-ico">02</span>
-        <div><h3>50 Fresher Interview Q&amp;A</h3><p>Model answers + mock interview score sheet.</p><span class="tk-page">Chapter 6 · Page 45–54</span></div>
+      <div class="tk-item">
+        <span class="tk-num">No. 02</span>
+        <h3>50 Fresher Interview Q&amp;A</h3>
+        <p>Model answers for every real fresher question + a full mock interview score sheet.</p>
+        <span class="tk-page">Chapter 6 · Page 45–54</span>
       </div>
-      <div class="tk-item reveal d2">
-        <span class="tk-ico">03</span>
-        <div><h3>100 English Sentences (Hindi)</h3><p>Office, HR, salary, customer talk — with Hindi meaning.</p><span class="tk-page">Chapter 7 · Page 55–70</span></div>
+      <div class="tk-item">
+        <span class="tk-num">No. 03</span>
+        <h3>100 English Sentences</h3>
+        <p>Every sentence with Hindi meaning — HR talk, salary terms, customer service, role-play.</p>
+        <span class="tk-page">Chapter 7 · Page 55–70</span>
       </div>
-      <div class="tk-item reveal d3">
-        <span class="tk-ico">04</span>
-        <div><h3>20 HR WhatsApp Templates</h3><p>Ready-to-send scripts for HR, recruiters &amp; follow-ups.</p><span class="tk-page">Bonus · Page 92</span></div>
+      <div class="tk-item">
+        <span class="tk-num">No. 04</span>
+        <h3>20 HR WhatsApp Templates</h3>
+        <p>Copy-paste scripts for HRs, recruiters, follow-ups and interview confirmations.</p>
+        <span class="tk-page">Bonus · Page 92</span>
       </div>
-      <div class="tk-item reveal">
-        <span class="tk-ico">05</span>
-        <div><h3>30-Day Plan &amp; Calendar</h3><p>Week-by-week tracker + printable 30-day calendar.</p><span class="tk-page">Chapter 10 · Page 83–99</span></div>
+      <div class="tk-item">
+        <span class="tk-num">No. 05</span>
+        <h3>30-Day Plan &amp; Calendar</h3>
+        <p>Week-by-week roadmap, daily rhythm, printable 30-day calendar, weekly progress tracker.</p>
+        <span class="tk-page">Chapter 10 · Page 83–99</span>
       </div>
-      <div class="tk-item reveal d1">
-        <span class="tk-ico">06</span>
-        <div><h3>Job Scam Checklist</h3><p>12 red flags + company verification + cybercrime report guide.</p><span class="tk-page">Chapter 9 · Page 80–98</span></div>
+      <div class="tk-item">
+        <span class="tk-num">No. 06</span>
+        <h3>Job Scam Checklist</h3>
+        <p>12 red flags, company verification guide, cybercrime reporting steps (helpline 1930).</p>
+        <span class="tk-page">Chapter 9 · Page 80–98</span>
       </div>
     </div>
   </div>
@@ -894,12 +1054,13 @@
 
 <!-- ═══ PEEK INSIDE ═══ -->
 <section class="peek">
-  <span class="sec-idx">03 / Peek Inside</span>
   <div class="wrap">
-    <div class="sec-head reveal">
+    <div class="reveal">
+      <span class="sec-num">— 03 / Peek Inside</span>
       <span class="eyebrow">Real Pages From The Book</span>
-      <h2>Andar Kya Milta Hai — Khud Dekho</h2>
+      <h2>Andar kya milta hai — khud dekho.</h2>
     </div>
+    <div style="height:56px"></div>
     <div class="peek-grid">
       <div class="peek-card reveal">
         <span class="pk-num">Page 9 · Chapter 1</span>
@@ -927,41 +1088,41 @@
         <span class="pk-num">Page 80 · Chapter 9</span>
         <h3>12 Red Flags of Job Scams</h3>
         <p class="peek-quote">
-          "<b>Never pay for a job.</b> Any registration fee, security deposit or 'training charge' before offer = stop &amp; verify."
+          "<b>Never pay for a job.</b> Any registration fee, security deposit or 'training charge' before offer = stop and verify."
         </p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ═══ REVIEWS (NEW) ═══ -->
-<section class="reviews">
-  <span class="sec-idx">04 / Reviews</span>
+<!-- ═══ REVIEWS ═══ -->
+<section class="reviews" id="reviews">
   <div class="wrap">
-    <div class="sec-head reveal">
+    <div class="reveal">
+      <span class="sec-num">— 04 / Reviews</span>
       <span class="eyebrow">Reader Feedback</span>
-      <h2>What Freshers Are Saying</h2>
-      <p>Real readers, real results. Alag-alag cities, alag-alag backgrounds — ek hi book.</p>
+      <h2>What freshers are saying.</h2>
     </div>
+    <div style="height:52px"></div>
 
-    <!-- Review summary -->
-    <div class="review-summary reveal d1">
+    <!-- Summary -->
+    <div class="rev-summary reveal d1">
       <div>
-        <div class="rs-score">
-          <span class="rs-score-num">4.9</span>
-          <span class="rs-score-out">out of 5</span>
+        <div class="rs-big">
+          <span class="rs-num">4.7</span>
+          <span class="rs-out">out of 5</span>
         </div>
         <div class="rs-stars">★★★★★</div>
       </div>
       <div>
         <div class="rs-meta">Based on <b>2,340+</b> readers</div>
-        <div class="rs-meta" style="margin-top:4px">98% recommend · 1,100+ first jobs</div>
+        <div class="rs-meta"><b>98%</b> recommend · <b>1,100+</b> first jobs</div>
       </div>
     </div>
 
-    <!-- Review cards -->
-    <div class="rev-grid">
-      <div class="rev-card reveal">
+    <!-- Review grid -->
+    <div class="rev-grid reveal d2">
+      <div class="rev-card">
         <div class="rev-stars">★★★★★</div>
         <p class="rev-text">
           "12th pass hoon, English weak thi. Chapter 7 ke 100 sentences ne confidence de diya. Pehli baar call pe bol paaya — aur <b>2 mahine mein job lag gayi</b>. Thank you so much!"
@@ -976,7 +1137,7 @@
         </div>
       </div>
 
-      <div class="rev-card reveal d1">
+      <div class="rev-card">
         <div class="rev-stars">★★★★★</div>
         <p class="rev-text">
           "B.Com ke baad 4 mahine wait kar raha tha. Resume chapter padha, 3 templates use kiye — <b>24 din mein 5 interview calls</b> aaye. Pehli company mein accountant trainee select ho gaya."
@@ -991,10 +1152,10 @@
         </div>
       </div>
 
-      <div class="rev-card reveal d2">
+      <div class="rev-card">
         <div class="rev-stars">★★★★★</div>
         <p class="rev-text">
-          "Mere bhaiya ne meri book download kar di thi. Chapter 9 ke 12 red flags ki wajah se <b>ek fake job offer se bach gaya</b> — 3500 rupay maang rahe the registration ke liye. Iss book ne paisa bachaya, job bhi di."
+          "Chapter 9 ke 12 red flags ki wajah se <b>ek fake job offer se bach gaya</b> — 3500 rupay maang rahe the registration ke liye. Iss book ne paisa bachaya, job bhi di."
         </p>
         <div class="rev-foot">
           <div class="rev-av">AI</div>
@@ -1006,7 +1167,7 @@
         </div>
       </div>
 
-      <div class="rev-card reveal d3">
+      <div class="rev-card">
         <div class="rev-stars">★★★★★</div>
         <p class="rev-text">
           "Main 10th pass hoon, kabhi itna kuch padha nahi. Naukri pe profile kaise banana, WhatsApp pe HR ko kya likhna — sab clear tha. Chapter 10 ka 30-day plan follow kiya, <b>34th day job ka offer letter aa gaya</b>."
@@ -1021,10 +1182,10 @@
         </div>
       </div>
 
-      <div class="rev-card reveal">
+      <div class="rev-card">
         <div class="rev-stars">★★★★★</div>
         <p class="rev-text">
-          "B.E. fresher tha, but 'experience chahiye' sun sun kar frustrate ho gaya tha. Hidden experience section ne dimaag khol diya — internship, project, college event ko professionally likhna seekha. <b>3rd interview mein select</b> ho gaya."
+          "B.E. fresher tha, but 'experience chahiye' sun sun kar frustrate ho gaya tha. Hidden experience section ne dimaag khol diya. <b>3rd interview mein select</b> ho gaya."
         </p>
         <div class="rev-foot">
           <div class="rev-av">MS</div>
@@ -1036,10 +1197,10 @@
         </div>
       </div>
 
-      <div class="rev-card reveal d1">
+      <div class="rev-card">
         <div class="rev-stars">★★★★★</div>
         <p class="rev-text">
-          "Meri behen ki shaadi thi, gaon se sheher aana, phone pe English mein baat — bahut darr lagta tha. Chapter 6 ke 50 answers aur Chapter 7 ke sentences <b>2 din mein yaad kar liye</b>. Video interview bhi crack ho gaya."
+          "Gaon se sheher aana, phone pe English mein baat — bahut darr lagta tha. Chapter 6 ke 50 answers aur Chapter 7 ke sentences <b>2 din mein yaad kar liye</b>. Video interview bhi crack ho gaya."
         </p>
         <div class="rev-foot">
           <div class="rev-av">KN</div>
@@ -1051,10 +1212,10 @@
         </div>
       </div>
 
-      <div class="rev-card reveal d2">
+      <div class="rev-card">
         <div class="rev-stars">★★★★★</div>
         <p class="rev-text">
-          "CTC, PF, ESI, in-hand — yeh sab pehli baar samjha. Chapter 8 padh ke HR se salary ke baare mein bold ho gaya. Unhone mujhe offer letter samjha kar diya — <b>jo fresher ko normally nahi milta</b>."
+          "CTC, PF, ESI, in-hand — yeh sab pehli baar samjha. Chapter 8 padh ke HR se salary ke baare mein bold ho gaya — <b>jo fresher ko normally nahi milta</b>."
         </p>
         <div class="rev-foot">
           <div class="rev-av">AG</div>
@@ -1066,10 +1227,10 @@
         </div>
       </div>
 
-      <div class="rev-card reveal d3">
+      <div class="rev-card">
         <div class="rev-stars">★★★★★</div>
         <p class="rev-text">
-          "ITI diploma kiya tha, factory job hi soch raha tha. Chapter 3 ke 20 jobs padhe — pata chala warehouse supervisor bhi freshers leta hai. Ab <b>local factory mein production assistant</b> hoon. Shuruaat ho gayi."
+          "ITI diploma kiya tha, factory job hi soch raha tha. Chapter 3 ke 20 jobs padhe — pata chala warehouse supervisor bhi freshers leta hai. Ab <b>local factory mein production assistant</b> hoon."
         </p>
         <div class="rev-foot">
           <div class="rev-av">AP</div>
@@ -1081,10 +1242,10 @@
         </div>
       </div>
 
-      <div class="rev-card reveal">
+      <div class="rev-card">
         <div class="rev-stars">★★★★★</div>
         <p class="rev-text">
-          "199 rupay mein itna kuch? Mene socha tha PDF hi hogi. Actually 102 pages, worksheets, 20 WhatsApp templates — sab kuch. <b>Sabse achha investment</b> tha career ke liye. Aur sab kuch simple Hindi-English mein."
+          "199 rupay mein itna kuch? Mene socha tha PDF hi hogi. Actually 102 pages, worksheets, 20 WhatsApp templates — sab kuch. <b>Sabse achha investment</b> tha career ke liye."
         </p>
         <div class="rev-foot">
           <div class="rev-av">FN</div>
@@ -1101,63 +1262,67 @@
 
 <!-- ═══ VALUE ═══ -->
 <section class="value">
-  <span class="sec-idx">05 / Value</span>
   <div class="wrap">
-    <div class="sec-head reveal">
+    <div class="reveal">
+      <span class="sec-num">— 05 / Value</span>
       <span class="eyebrow">Honest Breakdown</span>
-      <h2>What's Inside — And What It's Worth</h2>
+      <h2>What's inside — and what it's worth.</h2>
     </div>
-    <div class="val-table reveal d1">
-      <div class="val-row">
-        <div class="val-item">The 102-page Career Handbook<small>10 chapters · 2027 Edition</small></div>
-        <div class="val-price">₹599</div>
-      </div>
-      <div class="val-row">
-        <div class="val-item">3 Editable Resume Templates + Builder<small>ATS-friendly Word format</small></div>
-        <div class="val-price">₹299</div>
-      </div>
-      <div class="val-row">
-        <div class="val-item">50 Interview Q&amp;A + Mock Score Sheet<small>Real fresher questions</small></div>
-        <div class="val-price">₹299</div>
-      </div>
-      <div class="val-row">
-        <div class="val-item">100 English Sentences with Hindi<small>Chapter 7 included</small></div>
-        <div class="val-price">₹249</div>
-      </div>
-      <div class="val-row">
-        <div class="val-item">20 HR WhatsApp Message Templates<small>Ready to copy-paste</small></div>
-        <div class="val-price">₹199</div>
-      </div>
-      <div class="val-row">
-        <div class="val-item">30-Day Plan + Worksheets &amp; Trackers<small>Salary, skills &amp; scam checklists</small></div>
-        <div class="val-price">₹164</div>
+    <div style="height:56px"></div>
+    <div class="val-wrap reveal d1">
+      <div class="val-table">
+        <div class="val-row">
+          <div class="val-item">The 102-page Career Handbook<small>10 chapters · 2027 Edition</small></div>
+          <div class="val-price">₹599</div>
+        </div>
+        <div class="val-row">
+          <div class="val-item">3 Editable Resume Templates + Builder<small>ATS-friendly Word format</small></div>
+          <div class="val-price">₹299</div>
+        </div>
+        <div class="val-row">
+          <div class="val-item">50 Interview Q&amp;A + Mock Score Sheet<small>Real fresher questions</small></div>
+          <div class="val-price">₹299</div>
+        </div>
+        <div class="val-row">
+          <div class="val-item">100 English Sentences with Hindi<small>Chapter 7 included</small></div>
+          <div class="val-price">₹249</div>
+        </div>
+        <div class="val-row">
+          <div class="val-item">20 HR WhatsApp Message Templates<small>Ready to copy-paste</small></div>
+          <div class="val-price">₹199</div>
+        </div>
+        <div class="val-row">
+          <div class="val-item">30-Day Plan + Worksheets &amp; Trackers<small>Salary, skills &amp; scam checklists</small></div>
+          <div class="val-price">₹164</div>
+        </div>
       </div>
       <div class="val-total">
         <div class="label">Total Value</div>
         <div class="total-price">₹1,809</div>
       </div>
-    </div>
-    <div class="val-today reveal d2">
-      <span class="val-today-l">Your Price Today</span>
-      <div class="val-today-p">₹199</div>
-      <span class="val-today-save">Save ₹1,610 · 89%</span>
+      <div class="val-final reveal d2">
+        <span class="vf-label">Your Price Today</span>
+        <div class="vf-price">₹199</div>
+        <div class="vf-save">Save ₹1,610 · 89%</div>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ═══ PRICING ═══ -->
+<!-- ═══ PRICING (DARK) ═══ -->
 <section class="pricing" id="pricing">
-  <span class="sec-idx">06 / Get Access</span>
   <div class="wrap">
-    <div class="sec-head reveal">
+    <div class="reveal">
+      <span class="sec-num">— 06 / Get Access</span>
       <span class="eyebrow">Instant Access</span>
       <h2>One payment. Lifetime access.</h2>
     </div>
+    <div style="height:56px"></div>
     <div class="price-box reveal d1">
       <span class="price-label">Complete Edition · 2027</span>
       <div class="price-big">₹199<span class="price-strike">₹1,809</span></div>
       <p class="price-desc">PDF Guide + 3 Editable Word Templates + Worksheets · Instant download</p>
-      <a href="https://rzp.io/l/YOUR-REAL-LINK" class="btn">Buy Now — ₹199</a>
+      <a href="https://rzp.io/l/YOUR-REAL-LINK" class="price-btn">Buy Now — ₹199</a>
       <div class="price-trust">
         <span>Secure Payment</span>
         <span>Instant Delivery</span>
@@ -1171,27 +1336,28 @@
 </section>
 
 <!-- ═══ FAQ ═══ -->
-<section class="faq">
-  <span class="sec-idx">07 / FAQ</span>
+<section class="faq" id="faq">
   <div class="wrap">
-    <div class="sec-head reveal">
+    <div class="reveal">
+      <span class="sec-num">— 07 / FAQ</span>
       <span class="eyebrow">Questions</span>
       <h2>Frequently asked.</h2>
     </div>
+    <div style="height:56px"></div>
     <div class="faq-list">
       <details class="reveal">
         <summary>Will this guarantee me a job?</summary>
         <p>No. This book gives practical guidance and preparation templates. As mentioned in the book's disclaimer, employment outcomes depend on your qualifications, skills, effort, location and market conditions — but you'll be far better prepared than most freshers.</p>
       </details>
-      <details class="reveal d1">
+      <details class="reveal">
         <summary>Is it in English or Hindi?</summary>
         <p>Simple English with Hindi support throughout — chapter titles, key concepts, and Chapter 7 has 100 English sentences with Hindi meaning.</p>
       </details>
-      <details class="reveal d2">
+      <details class="reveal">
         <summary>What do I receive after payment?</summary>
         <p>Instant download link — the 102-page PDF handbook + editable Word resume templates + worksheets and checklists.</p>
       </details>
-      <details class="reveal d3">
+      <details class="reveal">
         <summary>Who is this book for?</summary>
         <p>10th pass, 12th pass, ITI/diploma holders, and fresh graduates who have zero work experience and want their first job.</p>
       </details>
@@ -1199,7 +1365,7 @@
         <summary>Are salary figures guaranteed?</summary>
         <p>No. Salary figures in the book are indicative market estimates, not job offers or verified vacancies. Actual pay depends on company, city, and role.</p>
       </details>
-      <details class="reveal d1">
+      <details class="reveal">
         <summary>What if I have a download problem?</summary>
         <p>Email us at <a href="mailto:kalamculture@gmail.com">kalamculture@gmail.com</a> — we reply within 24 hours.</p>
       </details>
@@ -1210,15 +1376,18 @@
 <!-- ═══ FOOTER ═══ -->
 <footer>
   <div class="wrap">
-    <strong>First Job Without Experience — The Indian Career Handbook</strong>
-    <p>2027 Edition · © 2026 KalamCulture. All rights reserved.</p>
-    <p style="margin-top:12px">
+    <div class="ft-mark">K</div>
+    <strong>First Job Without Experience</strong>
+    <div class="ft-meta">The Indian Career Handbook · 2027 Edition</div>
+    <div class="ft-links">
       <a href="mailto:kalamculture@gmail.com">kalamculture@gmail.com</a>
-    </p>
+    </div>
     <p class="disclaimer">
       General information and guidance only. Not legal, financial or professional advice.
       No job, interview or salary guarantee. Salary figures are indicative estimates.
       All examples and sample resumes are fictional.
+      <br><br>
+      © 2026 KalamCulture. All rights reserved.
     </p>
   </div>
 </footer>
@@ -1229,18 +1398,18 @@
     <div class="sticky-price">₹199</div>
     <div class="sticky-sub">One-time · Instant</div>
   </div>
-  <a href="https://rzp.io/l/YOUR-REAL-LINK" class="btn">Buy Now</a>
+  <a href="https://rzp.io/l/YOUR-REAL-LINK">Buy Now</a>
 </div>
 
 <script>
-/* SCROLL PROGRESS */
+/* Scroll progress */
 const progress = document.getElementById('progress');
 window.addEventListener('scroll', () => {
   const total = document.body.scrollHeight - window.innerHeight;
   progress.style.width = (window.scrollY / total) * 100 + '%';
 }, {passive:true});
 
-/* SCROLL REVEAL */
+/* Scroll reveal */
 const io = new IntersectionObserver((entries) => {
   entries.forEach(e => {
     if (e.isIntersecting) {
@@ -1248,10 +1417,10 @@ const io = new IntersectionObserver((entries) => {
       io.unobserve(e.target);
     }
   });
-}, {threshold:0.1, rootMargin:'0px 0px -60px 0px'});
+}, {threshold:0.08, rootMargin:'0px 0px -80px 0px'});
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
-/* BOOK HOVER TILT */
+/* Book hover tilt */
 const book = document.querySelector('.book');
 if (book) {
   book.addEventListener('mousemove', (e) => {
@@ -1259,14 +1428,14 @@ if (book) {
     const x = (e.clientX - r.left) / r.width - 0.5;
     const y = (e.clientY - r.top) / r.height - 0.5;
     book.style.transform =
-      `rotateY(${-16 + x * 18}deg) rotateX(${4 - y * 10}deg) translateY(-16px) scale(1.05)`;
+      `rotateY(${-15 + x * 18}deg) rotateX(${5 - y * 10}deg) translateY(-18px) scale(1.05)`;
   });
   book.addEventListener('mouseleave', () => {
     book.style.transform = '';
   });
 }
 
-/* FAST TRACK TABS */
+/* Fast track tabs */
 const ftData = [
   { first: 'Chapter 3 & Chapter 4', then: 'Start the 30-day plan in Chapter 10 the same day' },
   { first: 'Chapter 6', then: 'Chapter 7 — sentences 1 to 40' },
