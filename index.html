@@ -9,64 +9,299 @@
       --bg: #F5F0E8;
       --surface: #FFFFFF;
       --primary: #1A2E22;
+      --primary-hover: #243F2F;
       --accent: #B08D57;
       --text: #1F2421;
       --muted: #5C635E;
       --border: #E2DACB;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: sans-serif; background-color: var(--bg); color: var(--text); line-height: 1.6; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
     .container { max-width: 960px; margin: 0 auto; padding: 0 20px; }
 
-    header { padding: 20px 0; border-bottom: 1px solid var(--border); }
-    .nav { display: flex; justify-content: space-between; align-items: center; }
-    .brand { font-weight: bold; font-size: 1.2rem; color: var(--primary); text-decoration: none; }
+    /* Header */
+    header {
+      padding: 20px 0;
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 1.15rem;
+      letter-spacing: -0.02em;
+    }
+    .brand-mark {
+      background: var(--primary);
+      color: var(--accent);
+      width: 34px;
+      height: 34px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: 1.2rem;
+    }
+    .nav-cta {
+      color: var(--primary);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border-bottom: 1px solid var(--accent);
+      padding-bottom: 2px;
+    }
 
-    .hero { padding: 50px 0; display: grid; gap: 40px; grid-template-columns: 1.2fr 0.8fr; align-items: center; }
-    h1 { font-size: 2.5rem; color: var(--primary); margin-bottom: 15px; }
-    .btn { display: inline-block; background: var(--primary); color: #fff; padding: 15px 25px; text-decoration: none; border-radius: 4px; font-weight: bold; }
+    /* Mobile-Friendly Hero (Fixed Stack) */
+    .hero {
+      padding: 40px 0 36px;
+      display: flex;
+      flex-direction: column-reverse;
+      gap: 32px;
+      align-items: center;
+      text-align: center;
+    }
+    .hero div #1 (Text) {
+      width: 100%;
+    }
+    .eyebrow {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.2rem;
+      line-height: 1.1;
+      color: var(--primary);
+      margin-bottom: 12px;
+    }
+    h1 em {
+      font-style: italic;
+      color: var(--accent);
+    }
+    .hero p {
+      color: var(--muted));
+      font-size: 0.95rem;
+      margin-bottom: 20px;
+      max-width: 420px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--primary);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 14px 24px;
+      border-radius: 4px;
+      transition: background 0.2s ease;
+      cursor: pointer;
+      border: none;
+    }
+    .btn:hover { background: var(--primary-hover; }
+    .sub-note {
+      margin-top: 10px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
 
-    /* Book Mockup */
-    .book-cover { background: var(--primary); color: #fff; padding: 40px; border-radius: 8px; text-align: center; }
+    /* Book Cover Mockup */
+    .hero div #2 (Cover) {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+    }
+    .book-cover {
+      width: 250px;
+      min-height: 350px;
+      background: var(--primary);
+      color: #FFFFFF;
+      padding: 28px 22px;
+      border-radius: 4px 10px 10px 4px;
+      border-left: 6px solid #101D15;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .book-cover .b-brand {
+      font-size: 0.75rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .book-cover .b-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8rem;
+      line-height: 1.15;
+      text-transform: uppercase;
+      margin: 20px 0;
+    }
+    .book-cover .b-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      border-top: 1px solid rgba(176,141,87, 0.35);
+      padding-top: 12px;
+      font-size: 0.75rem;
+      color: #D7D2C8;
+    }
+    .book-cover .b-vol {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.6rem;
+      color: var(--accent);
+      line-height: 1;
+    }
 
-    section { padding: 50px 0; border-top: 1px solid var(--border); }
-    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-    .card { background: var(--surface); padding: 20px; border: 1px solid var(--border); border-radius: 6px; }
+    /* Benefits / Offer Section */
+    section {
+      padding: 40px 0;
+      border-top: 1px solid var(--border);
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+    .card {
+      background: var(--surface);
+      padding: 24px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+    }
+    .offer-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 32px 24px;
+      text-align: center;
+      border-radius: 8px;
+    }
+    .price-row {
+      display: flex;
+      justify-content: center;
+      align-items: baseline;
+      gap: 8px;
+      margin: 12px 0 16px;
+    }
+    .price {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+    .check-list {
+      text-align: left;
+      list-style: none;
+      margin: 20px 0;
+      max-width: 360px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .check-list li {
+      padding: 6px 0;
+      border-bottom: 1px dashed var(--border);
+      font-size: 0.95rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
 
-    .offer-box { background: var(--surface); border: 1px solid var(--border); padding: 40px; text-align: center; border-radius: 8px; max-width: 600px; margin: 0 auto; }
-    .price { font-size: 2.5rem; font-weight: bold; color: var(--primary); margin: 20px 0; }
+    /* Footer */
+    footer {
+      padding: 30px 0;
+      text-align: center;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
 
-    footer { padding: 30px 0; text-align: center; border-top: 1px solid var(--border); font-size: 0.95rem; color: var(--muted); }
+    /* Desktop Media Query */
+    @media (min-width: 768px) {
+      .hero {
+        padding: 56px 0 48px;
+        flex-direction: row;
+        gap: 40px;
+        align-items: center;
+        text-align: left;
+      }
+      .hero div #1 (Text) { width: 55%; }
+      .hero div #2 (Cover) { width: 45%; }
+      .eyebrow { font-size: 0.78rem; text-align: left; }
+      h1 { font-size: 3.2rem; text-align: left; }
+      .hero p { font-size: 1.05rem; margin-left: 0; margin-right: 0; }
+      .btn { justify-content: center; width: auto; }
+      .grid-3 { grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    }
   </style>
 </head>
 <body>
 
   <header>
     <div class="container nav">
-      <a href="/" class="brand">KalamCulture</a>
-      <a href="#buy" style="color: var(--primary); font-weight: bold;">Get E-book — ₹99</a>
+      <a href="/" class="brand">
+        <span class="brand-mark">K</span>
+        <span>KalamCulture</span>
+      </a>
+      <a href="#buy" class="nav-cta">Get E-book — ₹99</a>
     </div>
   </header>
 
   <main>
+    <!-- Hero (Responsive Stack) -->
     <section class="hero container">
-      <div>
-        <h1>Ideas that move you forward.</h1>
-        <p>Practical, actionable e-books built for your next step in career and personal growth.</p>
-        <br>
+      <div id="hero-text">
+        <div class="eyebrow">The Digital Bookstore · Vol. 01 / 2026</div>
+        <h1>Ideas that move <em>you forward.</em></h1>
+        <p>Practical, no-fluff e-books built for your next step in career, money, and personal growth.</p>
         <a href="#buy" class="btn">Buy Now for ₹99 ↗</a>
+        <div class="sub-note">Digital PDF · Instant access after payment · Secure checkout by Razorpay</div>
       </div>
-      <div class="book-cover">
-        <h3>KalamCulture</h3>
-        <br><br>
-        <h2>First Job Without Experience</h2>
+      <div id="hero-cover">
+        <div class="book-cover">
+          <div class="b-brand">KalamCulture</div>
+          <div class="b-category">Career Guide</div>
+          <div class="b-title">First Job Without Experience</div>
+          <div class="b-foot">
+            <span class="b-sub">A practical guide<br />to getting started</span>
+            <span class="b-vol">01</span>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section>
+    <!-- What's Inside -->
+    <section id="features">
       <div class="container">
-        <h2>What's Inside</h2>
-        <br>
+        <div class="eyebrow">Inside the Guide</div>
+        <h2 class="section-title">Everything you need for your first offer.</h2>
         <div class="grid-3">
           <div class="card">
             <h3>Entry-Level Search</h3>
@@ -84,21 +319,38 @@
       </div>
     </section>
 
+    <!-- Pricing / Checkout -->
     <section id="buy">
-      <div class="offer-box">
-        <h2>First Job Without Experience</h2>
-        <div class="price">₹99</div>
-        <p>Instant digital download after payment.</p>
-        <br><br>
-        <!-- Replace with live Razorpay link -->
-        <a href="PASTE_RAZORPAY_LINK_HERE" class="btn" style="width: 100%;">Buy E-book Now — ₹99</a>
+      <div class="container">
+        <div class="offer-box">
+          <div class="eyebrow">Career · Beginner Guide</div>
+          <h2 class="section-title">First Job Without Experience</h2>
+          <div class="price-row">
+            <span class="price">₹99</span>
+            <span class="price-note">one-time payment</span>
+          </div>
+          <ul class="check-list">
+            <li>Simple, actionable fresher roadmap</li>
+            <li>Resume structure &amp; interview checklist</li>
+            <li>Clean Digital PDF readable on phone &amp; laptop</li>
+            <li>Instant download access after payment</li>
+          </ul>
+          <br />
+          <!-- Replace with live Razorpay link -->
+          <a href="PASTE_RAZORPAY_LINK_HERE" class="btn" style="width: 100%;">Buy E-book Now — ₹99 ↗</a>
+          <div class="sub-note">🔒 Secure checkout powered by Razorpay</div>
+        </div>
       </div>
     </section>
   </main>
 
   <footer>
-    <p>&copy; 2026 KalamCulture. All rights reserved.</p>
+    <div class="container">
+      <p>&copy; 2026 KalamCulture. All rights reserved.</p>
+    </div>
   </footer>
 
 </body>
 </html>
+
+
