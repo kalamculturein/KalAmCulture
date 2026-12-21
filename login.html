@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Login | KalamCulture</title>
+<meta name="description" content="Login to your KalamCulture account to download your purchased guide.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#17191c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#17191c;--bg2:#1e2125;--line:#363a40;--text:#f3f3f1;--mute:#a9aeb6;--dim:#7d838c;--white:#fff;--ink:#15171a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font-family:Inter,"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;font-size:17px;line-height:1.65;overflow-x:hidden}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+.serif,h1,h2,h3{font-family:"DM Serif Display","Playfair Display",Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:.005em;line-height:1.12}
+.wrap{width:min(1180px,100% - 48px);margin-inline:auto}
+.eyebrow{font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--mute);font-weight:500}
+.rule{width:56px;height:1px;background:var(--text);margin:22px 0}
+section{padding:112px 0}
+section+section{border-top:1px solid var(--line)}
+h2{font-size:clamp(2rem,4.2vw,3.2rem);text-transform:uppercase}
+.lead{color:var(--mute);max-width:620px;font-size:1.06rem}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(23,25,28,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.logo{font-family:"DM Serif Display",Georgia,serif;font-size:1.35rem;text-decoration:none;letter-spacing:.04em;text-transform:uppercase}
+.logo span{color:var(--mute)}
+.links{display:flex;align-items:center;gap:30px;font-size:.9rem}
+.links a{text-decoration:none;color:var(--mute)}
+.links a:hover{color:#fff}
+.links .lg{color:#fff;border:1px solid var(--line);padding:9px 20px}
+.links .lg:hover{border-color:#fff}
+
+/* buttons */
+.btn{display:inline-block;text-decoration:none;font-weight:600;font-size:.92rem;letter-spacing:.1em;text-transform:uppercase;padding:19px 34px;border:2px solid #fff;color:#fff;background:transparent;cursor:pointer;font-family:inherit;transition:.2s}
+.btn:hover{background:#fff;color:var(--ink)}
+.btn-solid{background:#fff;color:var(--ink)}
+.btn-solid:hover{background:transparent;color:#fff}
+.btn-block{display:block;text-align:center;width:100%}
+
+/* hero */
+.hero{padding:88px 0 104px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:72px;align-items:center}
+h1{font-size:clamp(2.7rem,6vw,4.9rem);text-transform:uppercase}
+.hero .sub{font-size:1.15rem;letter-spacing:.04em;text-transform:uppercase;margin-top:22px;font-weight:500}
+.hero p.lead{margin-top:22px}
+.cta-row{margin-top:40px}
+.fine{margin-top:18px;color:var(--mute);font-size:.95rem}
+.book-wrap{display:flex;justify-content:center}
+.book{position:relative;width:min(340px,78vw);aspect-ratio:3/4.15;background:linear-gradient(90deg,#2a2d32 0,#33373d 5%,#2b2e33 8%,#2e3136 100%);box-shadow:0 40px 70px -20px rgba(0,0,0,.65),0 0 0 1px rgba(255,255,255,.04);display:flex;flex-direction:column;align-items:center;padding:12% 10% 9%;text-align:center}
+.book::before{content:"";position:absolute;left:3.5%;top:0;bottom:0;width:1px;background:rgba(255,255,255,.1)}
+.book .arch{width:22%;height:auto;opacity:.85}
+.book .bt{margin-top:auto;font-family:"DM Serif Display",Georgia,serif;font-size:clamp(1.35rem,3.2vw,1.9rem);line-height:1.12;text-transform:uppercase;color:#e9e9e6}
+.book .bs{margin-top:14px;font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:#aeb2b8;line-height:1.7}
+.book .vl{width:1px;height:16%;background:rgba(255,255,255,.35);margin:9% 0 auto}
+.book .ba{font-size:.7rem;letter-spacing:.24em;color:#b9bdc3;text-transform:uppercase}
+
+/* stats */
+.stats{padding:0;border-top:1px solid var(--line)}
+.stats .wrap{display:grid;grid-template-columns:repeat(6,1fr)}
+.stat{padding:38px 14px;text-align:center;border-left:1px solid var(--line)}
+.stat:first-child{border-left:0}
+.stat b{display:block;font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:2.2rem;line-height:1}
+.stat span{display:block;margin-top:10px;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+
+/* features */
+.head{margin-bottom:56px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line)}
+.feat{padding:40px 34px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.feat:nth-child(3n){border-right:0}
+.feat:nth-last-child(-n+3){border-bottom:0}
+.feat .num{font-family:"DM Serif Display",Georgia,serif;color:var(--dim);font-size:1.1rem}
+.feat h3{font-size:1.4rem;margin:14px 0 10px}
+.feat p{color:var(--mute);font-size:.97rem}
+
+/* chapters */
+.chapters{display:grid;grid-template-columns:1fr 1fr;column-gap:64px}
+.ch{display:grid;grid-template-columns:54px 1fr;gap:10px;padding:26px 0;border-top:1px solid var(--line)}
+.ch .n{font-family:"DM Serif Display",Georgia,serif;font-size:1.5rem;color:var(--dim)}
+.ch h3{font-size:1.25rem;margin-bottom:6px}
+.ch p{color:var(--mute);font-size:.95rem}
+
+/* author */
+.author{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:start}
+.quote{font-family:"DM Serif Display",Georgia,serif;font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.3}
+.insights{display:grid;gap:0}
+.ins{padding:26px 0;border-top:1px solid var(--line)}
+.ins h3{font-size:1.25rem;margin-bottom:6px}
+.ins p{color:var(--mute);font-size:.97rem}
+.sign{margin-top:28px;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+
+/* reviews */
+.rev-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:48px}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.rev{border:1px solid var(--line);background:var(--bg2);padding:34px 30px;display:flex;flex-direction:column;gap:18px;position:relative}
+.stars{letter-spacing:.2em;font-size:.9rem}
+.rev blockquote{font-size:1.02rem;line-height:1.65;flex:1}
+.who{font-size:.85rem;color:var(--mute);border-top:1px solid var(--line);padding-top:16px}
+.who b{color:#fff;font-weight:600;display:block}
+.sample{position:absolute;top:14px;right:14px;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;border:1px dashed var(--dim);color:var(--dim);padding:3px 8px}
+.note{margin-top:26px;color:var(--dim);font-size:.88rem}
+.note a{color:var(--mute)}
+
+/* offer */
+.offer{max-width:720px;margin-inline:auto;text-align:center}
+.box{border:1px solid #fff;padding:60px 40px;margin-top:48px}
+.price{font-family:"DM Serif Display",Georgia,serif;font-size:clamp(4rem,10vw,6.4rem);line-height:1}
+.box ul{list-style:none;text-align:left;max-width:420px;margin:34px auto;display:grid;gap:12px}
+.box li{padding-left:28px;position:relative;color:var(--mute);font-size:.98rem}
+.box li::before{content:"";position:absolute;left:2px;top:.55em;width:12px;height:6px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(-45deg)}
+.secure{margin-top:18px;font-size:.85rem;color:var(--mute)}
+
+/* faq */
+.faq{max-width:820px;margin-top:48px}
+.faq details{border-top:1px solid var(--line);padding:22px 0}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;font-weight:500;display:flex;justify-content:space-between;gap:20px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.4rem;line-height:1;color:var(--mute)}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin-top:14px;color:var(--mute);font-size:.97rem}
+.faq a{color:#fff}
+
+/* footer */
+.disc{border-top:1px solid var(--line);padding:34px 0;font-size:.82rem;color:var(--dim);line-height:1.7}
+footer{border-top:1px solid var(--line);padding:30px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:.85rem;color:var(--mute)}
+footer nav{display:flex;gap:6px}
+footer nav a{text-decoration:none;padding:0 10px;border-left:1px solid var(--line)}
+footer nav a:first-child{border-left:0}
+footer nav a:hover{color:#fff}
+.buybar{display:none}
+
+/* auth / download / thank-you pages */
+.center{min-height:calc(100vh - 72px);display:flex;align-items:center;padding:72px 0}
+.narrow{width:min(520px,100% - 40px);margin-inline:auto}
+.card{border:1px solid var(--line);background:var(--bg2);padding:44px 38px}
+.tabs{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);margin:28px 0}
+.tabs button{background:transparent;border:0;color:var(--mute);padding:14px;font:inherit;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+.tabs button[aria-selected=true]{background:#fff;color:var(--ink);font-weight:600}
+label{display:block;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin:20px 0 8px}
+input{width:100%;background:var(--bg);border:1px solid var(--line);color:#fff;padding:15px 16px;font:inherit;font-size:1rem}
+input:focus{outline:none;border-color:#fff}
+.msg{margin-top:18px;font-size:.9rem;color:var(--mute);min-height:1.4em}
+.small{font-size:.88rem;color:var(--mute);margin-top:22px;text-align:center}
+.small a{color:#fff}
+.tick{width:84px;height:84px;border:1px solid #fff;border-radius:50%;display:grid;place-items:center;margin:0 auto 34px}
+.tick svg{width:38px;height:38px}
+.ty{text-align:center;max-width:640px;margin-inline:auto}
+.ty h1{font-size:clamp(2.4rem,6vw,4rem)}
+.ty p{color:var(--mute);margin-top:22px}
+.redir{margin-top:30px;font-size:.92rem;color:var(--mute)}
+.redir a{color:#fff}
+.bar{height:2px;background:var(--line);margin:18px auto 0;max-width:280px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:#fff;animation:fill 8s linear forwards}
+@keyframes fill{to{width:100%}}
+.dl-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:48px}
+.dl{border:1px solid #fff;background:var(--bg2);padding:40px 34px;display:flex;flex-direction:column;gap:14px}
+.dl .ic{width:56px;height:68px;border:1px solid #fff;position:relative;display:grid;place-items:center;font-size:.72rem;letter-spacing:.14em;font-weight:600}
+.dl .ic::after{content:"";position:absolute;right:-1px;top:-1px;width:14px;height:14px;background:var(--bg2);border-left:1px solid #fff;border-bottom:1px solid #fff}
+.dl h3{font-size:1.7rem}
+.dl p{color:var(--mute);font-size:.95rem;flex:1}
+.dl .meta{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.dl .btn{margin-top:8px;text-align:center}
+.extra{margin-top:24px;border:1px solid var(--line);padding:28px 34px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.extra h3{font-size:1.3rem}
+.extra p{color:var(--mute);font-size:.92rem}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);margin-top:56px}
+.steps div{padding:28px 26px;border-left:1px solid var(--line)}
+.steps div:first-child{border-left:0}
+.steps b{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:1.6rem;color:var(--dim)}
+.steps h3{font-size:1.15rem;margin:8px 0 6px}
+.steps p{color:var(--mute);font-size:.92rem}
+.safe{margin-top:40px;border-left:2px solid #fff;padding:6px 0 6px 22px;color:var(--mute);font-size:.95rem}
+.safe b{color:#fff}
+
+@media (max-width:1000px){
+  .hero-grid,.author{grid-template-columns:1fr;gap:56px}
+  .book-wrap{order:-1}
+  .grid3,.reviews{grid-template-columns:1fr 1fr}
+  .feat:nth-child(3n){border-right:1px solid var(--line)}
+  .feat:nth-child(2n){border-right:0}
+  .feat:nth-last-child(-n+3){border-bottom:1px solid var(--line)}
+  .feat:nth-last-child(-n+2){border-bottom:0}
+  .stats .wrap{grid-template-columns:repeat(3,1fr)}
+  .stat:nth-child(4){border-left:0}
+  .stat:nth-child(n+4){border-top:1px solid var(--line)}
+}
+@media (max-width:700px){
+  body{font-size:16px}
+  section{padding:76px 0}
+  .links a:not(.lg){display:none}
+  .links{gap:0}
+  .nav{height:64px}
+  .hero{padding:48px 0 72px}
+  .grid3,.reviews,.chapters,.dl-grid,.steps{grid-template-columns:1fr}
+  .feat{border-right:0!important;border-bottom:1px solid var(--line)!important}
+  .feat:last-child{border-bottom:0!important}
+  .steps div{border-left:0;border-top:1px solid var(--line)}
+  .steps div:first-child{border-top:0}
+  .box{padding:44px 22px}
+  .card{padding:34px 22px}
+  .btn{padding:18px 22px}
+  .hero .btn{display:block;text-align:center}
+  .buybar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--bg);border-top:1px solid #fff;padding:12px 18px;align-items:center;justify-content:space-between;gap:14px}
+  .buybar b{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:1.6rem}
+  .buybar .btn{padding:13px 26px;background:#fff;color:var(--ink)}
+  body.has-bar{padding-bottom:76px}
+  .center{min-height:auto;padding:48px 0}
+  .extra{flex-direction:column;align-items:flex-start}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bar i{animation:none;width:100%}}
+
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="logo" href="index.html">Kalam<span>Culture</span></a>
+<nav class="links"><a href="index.html">← Home</a></nav></div></header>
+
+<!--
+  LOGIN SETUP (important)
+  This page is the design + form only. A website cannot check passwords by itself.
+  To make login really work, connect a login service (for example Firebase Auth, Supabase Auth or your site builder's
+  member login) and put its address in LOGIN_ENDPOINT / SIGNUP_ENDPOINT in the script below.
+  Until then, the form shows "Login is not active yet".
+  After a successful login, send the user to download.html.
+-->
+<main class="center"><div class="narrow">
+  <div class="card">
+    <p class="eyebrow">Your account</p>
+    <h1 style="font-size:2.4rem;margin-top:14px" id="ttl">Welcome back</h1>
+    <p style="color:var(--mute);margin-top:10px;font-size:.97rem">Login with the email you used at payment to open your downloads.</p>
+    <div class="tabs" role="tablist">
+      <button role="tab" aria-selected="true" id="tl" type="button">Login</button>
+      <button role="tab" aria-selected="false" id="ts" type="button">Create account</button>
+    </div>
+    <form id="f" novalidate>
+      <div id="nameRow" hidden><label for="nm">Full name</label><input id="nm" type="text" autocomplete="name" placeholder="Your name"></div>
+      <label for="em">Email</label><input id="em" type="email" autocomplete="email" placeholder="you@example.com" required>
+      <label for="pw">Password</label><input id="pw" type="password" autocomplete="current-password" placeholder="Minimum 8 characters" required minlength="8">
+      <button class="btn btn-solid btn-block" style="margin-top:28px" type="submit" id="go">Login</button>
+      <p class="msg" id="msg" role="status"></p>
+    </form>
+    <p class="small">Forgot password? <a href="mailto:kalamculturein@gmail.com?subject=Password%20help">Email us</a></p>
+    <p class="small" style="margin-top:10px">Not bought yet? <a href="index.html#buy">Get the guide for ₹199</a></p>
+  </div>
+</div></main>
+<script>
+var LOGIN_ENDPOINT="YOUR-LOGIN-ENDPOINT", SIGNUP_ENDPOINT="YOUR-SIGNUP-ENDPOINT";
+var mode="login",$=function(i){return document.getElementById(i)};
+function setMode(m){mode=m;var s=m==="signup";
+  $("tl").setAttribute("aria-selected",!s);$("ts").setAttribute("aria-selected",s);
+  $("nameRow").hidden=!s;$("go").textContent=s?"Create account":"Login";
+  $("ttl").textContent=s?"Create your account":"Welcome back";
+  $("pw").autocomplete=s?"new-password":"current-password";$("msg").textContent=""}
+$("tl").onclick=function(){setMode("login")};$("ts").onclick=function(){setMode("signup")};
+$("f").addEventListener("submit",function(e){e.preventDefault();
+  var em=$("em").value.trim(),pw=$("pw").value,m=$("msg");
+  if(!/^\S+@\S+\.\S+$/.test(em)){m.textContent="Please enter a valid email.";return}
+  if(pw.length<8){m.textContent="Password must be at least 8 characters.";return}
+  var url=mode==="signup"?SIGNUP_ENDPOINT:LOGIN_ENDPOINT;
+  if(url.indexOf("YOUR-")===0){m.textContent="Login is not active yet. Please email kalamculturein@gmail.com and we will send your download.";return}
+  m.textContent="Please wait...";
+  fetch(url,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:em,password:pw,name:$("nm").value})})
+   .then(function(r){if(!r.ok)throw 0;window.location.href="download.html"})
+   .catch(function(){m.textContent="Could not continue. Check your details and try again."});
+});
+</script>
+
+<footer><div class="wrap"><span>© 2026 KalamCulture</span><nav><a href="index.html">Home</a><a href="mailto:kalamculturein@gmail.com">Contact</a></nav></div></footer>
+</body>
+</html>
