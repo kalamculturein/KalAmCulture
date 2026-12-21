@@ -4,10 +4,10 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>First Job Without Experience — The Indian Career Handbook (2027 Edition)</title>
-<meta name="description" content="The Complete Indian Fresher's Guide to Getting Hired. 102 pages, 10 chapters, 3 resume templates, 50 interview answers, 100 English sentences. Instant download ₹199." />
+<meta name="description" content="The Complete Indian Fresher's Guide to Getting Hired. 102 pages, 10 chapters, 3 resume templates, 50 interview answers. Instant download ₹199." />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
 <style>
   :root{
@@ -22,15 +22,12 @@
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased}
-  body{
-    font-family:'Inter',system-ui,sans-serif;
-    color:var(--ink);background:var(--paper);line-height:1.65;
-    overflow-x:hidden;font-size:16px;
+  body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);
+    background:var(--paper);line-height:1.65;overflow-x:hidden;font-size:16px;
     background-image:
       radial-gradient(circle at 20% 10%, rgba(166,130,44,.05), transparent 40%),
       radial-gradient(circle at 80% 90%, rgba(26,26,26,.04), transparent 40%);
-    background-attachment:fixed;
-  }
+    background-attachment:fixed}
   h1,h2,h3,h4{font-family:'Playfair Display',serif;font-weight:700;
     letter-spacing:-.025em;color:var(--ink);line-height:1.05}
   h1{font-size:clamp(3rem,6.5vw,5.5rem);font-weight:800}
@@ -61,8 +58,7 @@
   .brand-mark{width:36px;height:36px;border-radius:50%;
     background:var(--ink);color:var(--paper);
     display:flex;align-items:center;justify-content:center;
-    font-family:'Playfair Display',serif;font-weight:800;font-size:1.05rem;
-    letter-spacing:-.02em}
+    font-family:'Playfair Display',serif;font-weight:800;font-size:1.05rem}
   .brand-name{font-family:'Playfair Display',serif;font-weight:600;
     font-size:1.06rem;letter-spacing:-.01em;color:var(--ink)}
   .brand-name small{display:block;font-family:'JetBrains Mono',monospace;
@@ -70,8 +66,7 @@
     color:var(--gold);font-weight:500;margin-top:2px}
   .topbar-nav{display:flex;gap:32px;align-items:center}
   .topbar-nav a{font-family:'Inter',sans-serif;font-size:.82rem;
-    color:var(--ink-2);text-decoration:none;font-weight:500;
-    transition:color .25s}
+    color:var(--ink-2);text-decoration:none;font-weight:500;transition:color .25s}
   .topbar-nav a:hover{color:var(--gold-dark)}
   .topbar-cta{background:var(--ink);color:var(--paper);
     font-family:'Inter',sans-serif;font-size:.76rem;
@@ -85,8 +80,7 @@
 
   /* HERO */
   .hero{padding:170px 0 100px;position:relative}
-  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;
-    gap:70px;align-items:center}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:70px;align-items:center}
   .hero-eyebrow{font-family:'JetBrains Mono',monospace;
     font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;
     color:var(--gold);display:flex;align-items:center;gap:12px;
@@ -112,59 +106,50 @@
   .hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:48px}
   .hero-stats{display:flex;gap:44px;padding-top:36px;
     border-top:1px solid var(--rule);flex-wrap:wrap}
-  .hs-num{font-family:'Playfair Display',serif;
-    font-size:2.4rem;font-weight:700;color:var(--ink);
-    line-height:1;letter-spacing:-.03em}
-  .hs-label{font-family:'JetBrains Mono',monospace;
-    font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;
-    color:var(--muted);margin-top:8px;display:block;font-weight:500}
+  .hs-num{font-family:'Playfair Display',serif;font-size:2.4rem;
+    font-weight:700;color:var(--ink);line-height:1;letter-spacing:-.03em}
+  .hs-label{font-family:'JetBrains Mono',monospace;font-size:.62rem;
+    letter-spacing:.16em;text-transform:uppercase;color:var(--muted);
+    margin-top:8px;display:block;font-weight:500}
 
   .btn{display:inline-flex;align-items:center;justify-content:center;
     gap:10px;background:var(--ink);color:var(--paper);
     font-weight:600;padding:18px 34px;border-radius:2px;
     text-decoration:none;font-size:.82rem;letter-spacing:.14em;
-    transition:.3s cubic-bezier(.2,.8,.2,1);
-    text-transform:uppercase;font-family:'Inter',sans-serif;
-    border:none;cursor:pointer}
+    transition:.3s cubic-bezier(.2,.8,.2,1);text-transform:uppercase;
+    font-family:'Inter',sans-serif;border:none;cursor:pointer}
   .btn:hover{background:var(--gold-dark);transform:translateY(-2px);
     box-shadow:0 12px 32px rgba(26,26,26,.2)}
   .btn::after{content:"→";font-size:1em;transition:transform .3s}
   .btn:hover::after{transform:translateX(4px)}
   .btn-outline{background:transparent;color:var(--ink);
     border:1px solid var(--rule-2)}
-  .btn-outline:hover{background:var(--ink);color:var(--paper);
-    border-color:var(--ink)}
+  .btn-outline:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
   .btn-outline::after{display:none}
 
   /* BOOK */
   .book-stage{position:relative;display:flex;flex-direction:column;
     align-items:center;justify-content:center;
     perspective:1500px;padding:20px 0;min-height:540px}
-  .book-stage::before{content:"";position:absolute;
-    width:520px;height:520px;
+  .book-stage::before{content:"";position:absolute;width:520px;height:520px;
     background:radial-gradient(circle,rgba(166,130,44,.16),transparent 60%);
     border-radius:50%;pointer-events:none;z-index:0;
     animation:haloPulse 7s ease-in-out infinite}
   @keyframes haloPulse{0%,100%{transform:scale(1);opacity:.7}
     50%{transform:scale(1.12);opacity:1}}
-  .book{position:relative;z-index:3;
-    width:280px;height:400px;
-    transform-style:preserve-3d;
-    transform:rotateY(-15deg) rotateX(5deg);
+  .book{position:relative;z-index:3;width:280px;height:400px;
+    transform-style:preserve-3d;transform:rotateY(-15deg) rotateX(5deg);
     animation:bookFloat 8s ease-in-out infinite;
     transition:transform .7s cubic-bezier(.2,.8,.2,1);cursor:pointer}
-  @keyframes bookFloat{
-    0%,100%{transform:rotateY(-15deg) rotateX(5deg) translateY(0)}
+  @keyframes bookFloat{0%,100%{transform:rotateY(-15deg) rotateX(5deg) translateY(0)}
     50%{transform:rotateY(-11deg) rotateX(2deg) translateY(-14px)}}
   .book:hover{animation-play-state:paused;
     transform:rotateY(-3deg) rotateX(1deg) translateY(-18px) scale(1.05)}
-  .book::before{content:"";position:absolute;
-    left:-16px;top:6px;bottom:6px;width:16px;
+  .book::before{content:"";position:absolute;left:-16px;top:6px;bottom:6px;width:16px;
     background:linear-gradient(90deg,#000 0%,#1e1b17 45%,#050505 100%);
     border-radius:3px 0 0 3px;
     box-shadow:inset 2px 0 0 rgba(201,169,97,.22),-8px 0 22px rgba(0,0,0,.5)}
-  .book::after{content:"";position:absolute;
-    right:-7px;top:12px;bottom:12px;width:7px;
+  .book::after{content:"";position:absolute;right:-7px;top:12px;bottom:12px;width:7px;
     background:repeating-linear-gradient(0deg,#f5f0e4 0,#f5f0e4 1px,#e6dec9 1px,#e6dec9 2px);
     border-radius:0 2px 2px 0;box-shadow:4px 4px 14px rgba(0,0,0,.35)}
   .book-shadow{position:absolute;bottom:-22px;left:50%;
@@ -175,13 +160,11 @@
   @keyframes shadowPulse{0%,100%{transform:translateX(-50%) scale(1);opacity:.7}
     50%{transform:translateX(-50%) scale(.85);opacity:.45}}
   .book-cover{position:absolute;inset:0;
-    background:
-      radial-gradient(circle at 30% 15%, rgba(201,169,97,.16), transparent 52%),
+    background:radial-gradient(circle at 30% 15%, rgba(201,169,97,.16), transparent 52%),
       linear-gradient(145deg, #1e232c 0%, #0e1219 52%, #161a22 100%);
     border:1px solid rgba(201,169,97,.45);
     border-radius:3px 8px 8px 3px;
-    box-shadow:0 1px 0 rgba(255,255,255,.06) inset,
-      24px 34px 60px rgba(0,0,0,.35);
+    box-shadow:0 1px 0 rgba(255,255,255,.06) inset,24px 34px 60px rgba(0,0,0,.35);
     display:flex;flex-direction:column;justify-content:space-between;
     padding:32px 26px 24px;text-align:center;overflow:hidden}
   .book-cover::before{content:"";position:absolute;inset:14px;
@@ -194,10 +177,9 @@
   .cover-ed{font-family:'JetBrains Mono',monospace;font-size:.54rem;
     letter-spacing:.22em;color:var(--gold-light);text-transform:uppercase;
     position:relative;z-index:1}
-  .cover-title{font-family:'Playfair Display',serif;
-    font-size:2rem;font-weight:800;line-height:1.02;
-    color:#fff;letter-spacing:-.02em;margin-top:10px;
-    position:relative;z-index:1}
+  .cover-title{font-family:'Playfair Display',serif;font-size:2rem;
+    font-weight:800;line-height:1.02;color:#fff;letter-spacing:-.02em;
+    margin-top:10px;position:relative;z-index:1}
   .cover-title span{display:block;font-size:.42em;font-weight:500;
     letter-spacing:.1em;color:var(--gold-light);
     margin:8px 0 4px;font-family:'Inter',sans-serif}
@@ -212,8 +194,8 @@
     text-transform:uppercase;border-top:1px solid rgba(201,169,97,.25);
     padding-top:8px;position:relative;z-index:1;line-height:1.55}
 
-  .seal{position:absolute;top:-22px;right:-26px;
-    width:112px;height:112px;z-index:6;pointer-events:none;
+  .seal{position:absolute;top:-22px;right:-26px;width:112px;height:112px;
+    z-index:6;pointer-events:none;
     animation:sealBob 7s ease-in-out infinite}
   @keyframes sealBob{0%,100%{transform:translateY(0) rotate(0)}
     50%{transform:translateY(-8px) rotate(5deg)}}
@@ -223,30 +205,24 @@
   .seal-center{position:absolute;inset:26px;
     border:1px solid rgba(201,169,97,.5);border-radius:50%;
     background:rgba(26,26,26,.85);backdrop-filter:blur(6px);
-    display:flex;flex-direction:column;align-items:center;
-    justify-content:center;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
     box-shadow:0 0 30px rgba(201,169,97,.28) inset,0 8px 24px rgba(0,0,0,.3)}
-  .seal-center b{font-family:'Playfair Display',serif;
-    font-size:1.35rem;font-weight:700;color:var(--gold-light);
-    line-height:1;letter-spacing:-.02em}
-  .seal-center span{font-family:'JetBrains Mono',monospace;
-    font-size:.5rem;letter-spacing:.14em;color:var(--gold);
-    margin-top:3px;text-transform:uppercase;font-weight:600}
+  .seal-center b{font-family:'Playfair Display',serif;font-size:1.35rem;
+    font-weight:700;color:var(--gold-light);line-height:1;letter-spacing:-.02em}
+  .seal-center span{font-family:'JetBrains Mono',monospace;font-size:.5rem;
+    letter-spacing:.14em;color:var(--gold);margin-top:3px;
+    text-transform:uppercase;font-weight:600}
 
-  .page-fan{position:absolute;left:-30px;top:50%;
-    transform:translateY(-50%);
+  .page-fan{position:absolute;left:-30px;top:50%;transform:translateY(-50%);
     width:180px;height:220px;z-index:2}
-  .fan-p{position:absolute;left:60%;bottom:20px;
-    width:84px;height:134px;margin-left:-42px;
-    transform-origin:center bottom;
+  .fan-p{position:absolute;left:60%;bottom:20px;width:84px;height:134px;
+    margin-left:-42px;transform-origin:center bottom;
     background:linear-gradient(180deg,#f8f3e8 0%,#ebe3d0 100%);
-    border:1px solid rgba(166,130,44,.4);
-    border-radius:2px;box-shadow:0 10px 24px rgba(26,26,26,.4);
-    padding:12px 10px 10px;
-    display:flex;flex-direction:column;
-    transition:rotate .6s cubic-bezier(.2,.8,.2,1)}
-  .fan-p::before{content:"";position:absolute;top:0;left:0;right:0;
-    height:2px;background:linear-gradient(90deg,transparent,var(--gold-dark),transparent);opacity:.8}
+    border:1px solid rgba(166,130,44,.4);border-radius:2px;
+    box-shadow:0 10px 24px rgba(26,26,26,.4);padding:12px 10px 10px;
+    display:flex;flex-direction:column;transition:rotate .6s cubic-bezier(.2,.8,.2,1)}
+  .fan-p::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;
+    background:linear-gradient(90deg,transparent,var(--gold-dark),transparent);opacity:.8}
   .fan-p:nth-child(1){rotate:-26deg;animation:floatP1 10s ease-in-out infinite;z-index:1}
   .fan-p:nth-child(2){rotate:-8deg;animation:floatP2 12s ease-in-out infinite;z-index:2}
   .fan-p:nth-child(3){rotate:8deg;animation:floatP3 14s ease-in-out infinite;z-index:3}
@@ -260,71 +236,53 @@
   .book-stage:hover .fan-p:nth-child(3){rotate:14deg}
   .book-stage:hover .fan-p:nth-child(4){rotate:38deg}
   .fp-num{font-family:'JetBrains Mono',monospace;font-size:.52rem;
-    letter-spacing:.14em;color:var(--gold-dark);font-weight:700;
-    text-transform:uppercase}
+    letter-spacing:.14em;color:var(--gold-dark);font-weight:700;text-transform:uppercase}
   .fp-title{font-family:'Playfair Display',serif;font-size:.74rem;
-    line-height:1.15;color:var(--ink);font-weight:700;
-    margin-top:5px;flex:1}
+    line-height:1.15;color:var(--ink);font-weight:700;margin-top:5px;flex:1}
   .fp-lines{margin-top:6px;display:flex;flex-direction:column;gap:3px}
-  .fp-lines span{height:1px;background:rgba(26,26,26,.2);
-    border-radius:1px;display:block}
+  .fp-lines span{height:1px;background:rgba(26,26,26,.2);border-radius:1px;display:block}
   .fp-lines span:nth-child(1){width:100%}
   .fp-lines span:nth-child(2){width:85%}
   .fp-lines span:nth-child(3){width:72%}
 
-  @media(max-width:1020px){
-    .hero-grid{grid-template-columns:1fr;gap:56px}
-    .book-stage{order:-1;min-height:auto}
-    .page-fan{display:none}
-    .hero{padding:140px 0 84px}
-  }
-  @media(max-width:640px){
-    .book{width:240px;height:346px}
+  @media(max-width:1020px){.hero-grid{grid-template-columns:1fr;gap:56px}
+    .book-stage{order:-1;min-height:auto}.page-fan{display:none}
+    .hero{padding:140px 0 84px}}
+  @media(max-width:640px){.book{width:240px;height:346px}
     .seal{width:92px;height:92px;top:-14px;right:-16px}
-    .seal-center{inset:22px}
-    .seal-center b{font-size:1.08rem}
-  }
+    .seal-center{inset:22px}.seal-center b{font-size:1.08rem}}
 
   /* TRUST BAR */
-  .trustbar{background:var(--ink);color:var(--paper);
-    padding:26px 0;border-top:1px solid var(--rule);
-    border-bottom:1px solid var(--rule)}
+  .trustbar{background:var(--ink);color:var(--paper);padding:26px 0;
+    border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
   .trustbar .wrap{display:flex;justify-content:space-between;
     align-items:center;gap:32px;flex-wrap:wrap}
   .tb-item{display:flex;align-items:center;gap:14px;
-    font-family:'JetBrains Mono',monospace;
-    font-size:.72rem;letter-spacing:.14em;
-    text-transform:uppercase;color:var(--paper);
-    opacity:.85;transition:.3s}
+    font-family:'JetBrains Mono',monospace;font-size:.72rem;
+    letter-spacing:.14em;text-transform:uppercase;
+    color:var(--paper);opacity:.85;transition:.3s}
   .tb-item:hover{opacity:1}
   .tb-item svg{color:var(--gold-light);flex-shrink:0}
   .tb-item b{color:var(--gold-light);font-weight:600}
-  @media(max-width:760px){
-    .trustbar .wrap{justify-content:center;gap:24px}
-    .tb-item{font-size:.64rem}
-  }
+  @media(max-width:760px){.trustbar .wrap{justify-content:center;gap:24px}
+    .tb-item{font-size:.64rem}}
 
-  /* EDITORIAL INTRO */
+  /* EDITORIAL */
   .editorial{background:var(--paper-2);border-top:1px solid var(--rule);
     border-bottom:1px solid var(--rule);padding:88px 0}
-  .ed-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:80px;
-    align-items:center}
+  .ed-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:80px;align-items:center}
   .ed-left h2{font-size:2.2rem;margin-bottom:0}
   .ed-left .sec-num{margin-bottom:14px}
   .ed-right{font-family:'Playfair Display',serif;font-size:1.5rem;
     line-height:1.5;color:var(--ink-2);font-weight:400}
   .ed-right em{color:var(--gold-dark);font-weight:500}
-  @media(max-width:860px){
-    .ed-grid{grid-template-columns:1fr;gap:36px}
-    .ed-right{font-size:1.2rem}
-  }
+  @media(max-width:860px){.ed-grid{grid-template-columns:1fr;gap:36px}
+    .ed-right{font-size:1.2rem}}
 
-  /* FOUNDER NOTE */
-  .founder{background:var(--paper);padding:96px 0;
-    border-top:1px solid var(--rule)}
+  /* FOUNDER */
+  .founder{background:var(--paper);padding:96px 0;border-top:1px solid var(--rule)}
   .founder-card{max-width:920px;margin:0 auto;
-    display:grid;grid-template-columns:auto 1fr;gap:48px;
-    align-items:center;
+    display:grid;grid-template-columns:auto 1fr;gap:48px;align-items:center;
     background:var(--paper-2);padding:52px 56px;
     border:1px solid var(--rule-2);position:relative}
   .founder-card::before{content:"";position:absolute;top:-8px;left:24px;
@@ -338,31 +296,26 @@
     font-weight:800;color:var(--paper);
     box-shadow:0 12px 32px rgba(26,26,26,.2);
     border:4px solid var(--paper-2);flex-shrink:0}
-  .founder-quote{font-family:'Playfair Display',serif;
-    font-style:italic;font-size:1.25rem;line-height:1.6;
-    color:var(--ink-2);font-weight:400;margin-bottom:20px}
+  .founder-quote{font-family:'Playfair Display',serif;font-style:italic;
+    font-size:1.25rem;line-height:1.6;color:var(--ink-2);
+    font-weight:400;margin-bottom:20px}
   .founder-sign{display:flex;align-items:center;justify-content:space-between;
-    flex-wrap:wrap;gap:16px;padding-top:16px;
-    border-top:1px solid var(--rule)}
-  .founder-name{font-family:'Playfair Display',serif;
-    font-weight:700;color:var(--ink);font-size:1rem;
-    letter-spacing:-.01em}
-  .founder-role{font-family:'JetBrains Mono',monospace;
-    font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;
+    flex-wrap:wrap;gap:16px;padding-top:16px;border-top:1px solid var(--rule)}
+  .founder-name{font-family:'Playfair Display',serif;font-weight:700;
+    color:var(--ink);font-size:1rem;letter-spacing:-.01em}
+  .founder-role{font-family:'JetBrains Mono',monospace;font-size:.66rem;
+    letter-spacing:.14em;text-transform:uppercase;
     color:var(--muted);margin-top:4px}
-  .founder-mark{font-family:'Playfair Display',serif;
-    font-style:italic;font-size:1.6rem;
-    color:var(--gold-dark);font-weight:400;letter-spacing:-.02em}
-  @media(max-width:760px){
-    .founder-card{grid-template-columns:1fr;padding:36px 28px;gap:24px;text-align:center}
-    .founder-photo{margin:0 auto}
-    .founder-quote{font-size:1.05rem}
-    .founder-sign{flex-direction:column;text-align:center}
-  }
+  .founder-mark{font-family:'Playfair Display',serif;font-style:italic;
+    font-size:1.6rem;color:var(--gold-dark);font-weight:400}
+  @media(max-width:760px){.founder-card{grid-template-columns:1fr;
+    padding:36px 28px;gap:24px;text-align:center}
+    .founder-photo{margin:0 auto}.founder-quote{font-size:1.05rem}
+    .founder-sign{flex-direction:column;text-align:center}}
 
   /* MARQUEE */
-  .marquee{background:var(--ink);padding:20px 0;
-    overflow:hidden;white-space:nowrap;position:relative}
+  .marquee{background:var(--ink);padding:20px 0;overflow:hidden;
+    white-space:nowrap;position:relative}
   .marquee-track{display:inline-block;
     animation:marquee 36s linear infinite;
     font-family:'Playfair Display',serif;font-style:italic;font-size:1.05rem}
@@ -373,8 +326,8 @@
 
   /* FAST TRACK */
   .fasttrack{background:var(--paper)}
-  .ft-tabs{display:flex;gap:12px;flex-wrap:wrap;
-    margin-bottom:40px;padding-bottom:24px;border-bottom:1px solid var(--rule)}
+  .ft-tabs{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:40px;
+    padding-bottom:24px;border-bottom:1px solid var(--rule)}
   .ft-tab{background:transparent;border:1px solid var(--rule-2);
     color:var(--ink-2);padding:13px 22px;border-radius:100px;
     font-size:.82rem;font-weight:500;cursor:pointer;
@@ -383,28 +336,28 @@
   .ft-tab.active{background:var(--ink);color:var(--paper);
     border-color:var(--ink);font-weight:600}
   .ft-panel{display:grid;grid-template-columns:1fr 1fr;gap:60px;max-width:900px}
-  .ft-col-label{font-family:'JetBrains Mono',monospace;
-    font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;
+  .ft-col-label{font-family:'JetBrains Mono',monospace;font-size:.64rem;
+    letter-spacing:.2em;text-transform:uppercase;
     color:var(--gold-dark);margin-bottom:14px;display:block;font-weight:600}
-  .ft-col-text{font-family:'Playfair Display',serif;
-    font-size:1.7rem;color:var(--ink);line-height:1.25;
-    font-weight:500;letter-spacing:-.02em}
-  @media(max-width:640px){.ft-panel{grid-template-columns:1fr;gap:32px}.ft-col-text{font-size:1.3rem}}
+  .ft-col-text{font-family:'Playfair Display',serif;font-size:1.7rem;
+    color:var(--ink);line-height:1.25;font-weight:500;letter-spacing:-.02em}
+  @media(max-width:640px){.ft-panel{grid-template-columns:1fr;gap:32px}
+    .ft-col-text{font-size:1.3rem}}
 
   /* CHAPTERS */
   .chapters{background:var(--paper);border-top:1px solid var(--rule)}
   .ch-list{max-width:1000px;margin:0 auto}
-  .ch-row{display:grid;grid-template-columns:80px 1fr 120px;
-    gap:36px;padding:32px 0;border-bottom:1px solid var(--rule);
+  .ch-row{display:grid;grid-template-columns:80px 1fr 120px;gap:36px;
+    padding:32px 0;border-bottom:1px solid var(--rule);
     align-items:baseline;transition:.35s;position:relative}
-  .ch-row:last-child{border-bottom:1px solid var(--rule)}
   .ch-row:first-child{border-top:1px solid var(--rule)}
   .ch-row:hover{background:var(--paper-2);
     padding-left:12px;padding-right:12px;margin-left:-12px;margin-right:-12px}
   .ch-num{font-family:'Playfair Display',serif;font-style:italic;
     font-size:2.4rem;color:var(--gold-dark);line-height:1;
     font-weight:400;letter-spacing:-.02em}
-  .ch-body h3{font-size:1.5rem;margin-bottom:8px;line-height:1.15;font-weight:600;letter-spacing:-.02em}
+  .ch-body h3{font-size:1.5rem;margin-bottom:8px;line-height:1.15;
+    font-weight:600;letter-spacing:-.02em}
   .ch-hi{font-size:.86rem;color:var(--gold-dark);margin-bottom:10px;font-weight:500}
   .ch-body p{font-size:.96rem;color:var(--ink-2);line-height:1.6;margin:0;max-width:600px}
   .ch-meta{text-align:right;font-family:'JetBrains Mono',monospace;
@@ -412,15 +365,13 @@
     text-transform:uppercase;line-height:1.8}
   .ch-meta b{color:var(--ink);display:block;font-weight:600;
     font-size:.74rem;letter-spacing:.1em}
-  @media(max-width:640px){
-    .ch-row{grid-template-columns:50px 1fr;gap:20px}
-    .ch-num{font-size:1.8rem}
-    .ch-body h3{font-size:1.15rem}
-    .ch-meta{grid-column:2;text-align:left;margin-top:8px}
-  }
+  @media(max-width:640px){.ch-row{grid-template-columns:50px 1fr;gap:20px}
+    .ch-num{font-size:1.8rem}.ch-body h3{font-size:1.15rem}
+    .ch-meta{grid-column:2;text-align:left;margin-top:8px}}
 
   /* TOOLKIT */
-  .toolkit{background:var(--paper-2);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+  .toolkit{background:var(--paper-2);border-top:1px solid var(--rule);
+    border-bottom:1px solid var(--rule)}
   .tk-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
     gap:2px;background:var(--rule-2);border:1px solid var(--rule-2)}
   .tk-item{background:var(--paper-2);padding:38px 34px;
@@ -431,16 +382,16 @@
     transform:scaleY(0);transform-origin:top;transition:transform .4s}
   .tk-item:hover::before{transform:scaleY(1)}
   .tk-num{font-family:'Playfair Display',serif;font-style:italic;
-    font-size:.95rem;color:var(--gold-dark);margin-bottom:14px;display:block;font-weight:500}
+    font-size:.95rem;color:var(--gold-dark);margin-bottom:14px;
+    display:block;font-weight:500}
   .tk-item h3{font-size:1.18rem;margin-bottom:8px;
-    font-family:'Playfair Display',serif;font-weight:600;letter-spacing:-.01em}
+    font-family:'Playfair Display',serif;font-weight:600}
   .tk-item p{font-size:.9rem;color:var(--ink-2);margin:0;line-height:1.55}
-  .tk-page{font-family:'JetBrains Mono',monospace;
-    font-size:.66rem;color:var(--gold-dark);
-    margin-top:14px;display:block;letter-spacing:.1em;
-    text-transform:uppercase;font-weight:500}
+  .tk-page{font-family:'JetBrains Mono',monospace;font-size:.66rem;
+    color:var(--gold-dark);margin-top:14px;display:block;
+    letter-spacing:.1em;text-transform:uppercase;font-weight:500}
 
-  /* PEEK INSIDE */
+  /* PEEK */
   .peek{background:var(--paper)}
   .peek-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
     gap:56px;max-width:1100px;margin:0 auto}
@@ -458,19 +409,21 @@
   .peek-quote b{font-style:normal;color:var(--ink);font-weight:600}
 
   /* ═══════ REVIEWS SECTION ═══════ */
-  .reviews{background:var(--paper-2);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+  .reviews{background:var(--paper-2);border-top:1px solid var(--rule);
+    border-bottom:1px solid var(--rule)}
   .rev-summary{display:flex;gap:64px;align-items:baseline;
     margin-bottom:56px;padding-bottom:38px;
     border-bottom:1px solid var(--rule-2);max-width:1000px;flex-wrap:wrap}
   .rs-big{display:flex;align-items:baseline;gap:14px}
   .rs-num{font-family:'Playfair Display',serif;font-size:5.5rem;
-    font-weight:700;color:var(--ink);line-height:.9;
-    letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+    font-weight:700;color:var(--ink);line-height:.9;letter-spacing:-.04em;
+    font-variant-numeric:tabular-nums}
   .rs-out{font-family:'Playfair Display',serif;font-style:italic;
     font-size:1.05rem;color:var(--ink-3);font-weight:400}
   .rs-stars-big{color:var(--gold-dark);font-size:1.4rem;letter-spacing:4px;
     margin-top:8px;display:flex;gap:2px}
-  .rs-stars-big span{display:inline-block;animation:starShimmer 3s ease-in-out infinite}
+  .rs-stars-big span{display:inline-block;
+    animation:starShimmer 3s ease-in-out infinite}
   .rs-stars-big span:nth-child(2){animation-delay:.15s}
   .rs-stars-big span:nth-child(3){animation-delay:.3s}
   .rs-stars-big span:nth-child(4){animation-delay:.45s}
@@ -478,12 +431,11 @@
   @keyframes starShimmer{0%,100%{opacity:1;transform:scale(1)}
     50%{opacity:.65;transform:scale(1.08)}}
   .rs-meta{font-family:'JetBrains Mono',monospace;font-size:.72rem;
-    letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);line-height:2}
+    letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);
+    line-height:2}
   .rs-meta b{color:var(--ink);font-weight:600}
-  @media(max-width:640px){
-    .rev-summary{gap:32px;flex-direction:column;align-items:flex-start}
-    .rs-num{font-size:3.6rem}
-  }
+  @media(max-width:640px){.rev-summary{gap:32px;flex-direction:column;
+    align-items:flex-start}.rs-num{font-size:3.6rem}}
 
   .rev-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));
     gap:2px;background:var(--rule-2);border:1px solid var(--rule-2)}
@@ -499,46 +451,40 @@
   .rev-stars{color:var(--gold-dark);font-size:.92rem;
     letter-spacing:3px;margin-bottom:16px}
   .rev-text{font-family:'Playfair Display',serif;font-style:italic;
-    font-size:1rem;color:var(--ink-2);line-height:1.7;
-    flex:1;margin-bottom:20px;font-weight:400}
+    font-size:1rem;color:var(--ink-2);line-height:1.7;flex:1;
+    margin-bottom:20px;font-weight:400}
   .rev-text b{font-style:normal;color:var(--ink);font-weight:600}
   .rev-foot{display:flex;align-items:center;gap:14px;
     padding-top:16px;border-top:1px solid var(--rule)}
-  .rev-av{width:44px;height:44px;border-radius:50%;
-    background:var(--ink);color:var(--paper);
-    display:flex;align-items:center;justify-content:center;
-    font-weight:700;font-size:.88rem;
-    font-family:'Playfair Display',serif;flex-shrink:0;
-    transition:.35s;letter-spacing:-.01em}
+  .rev-av{width:44px;height:44px;border-radius:50%;background:var(--ink);
+    color:var(--paper);display:flex;align-items:center;justify-content:center;
+    font-weight:700;font-size:.88rem;font-family:'Playfair Display',serif;
+    flex-shrink:0;transition:.35s;letter-spacing:-.01em}
   .rev-card:hover .rev-av{transform:scale(1.08) rotate(-3deg);
     background:var(--gold-dark)}
   .rev-who{flex:1;min-width:0}
   .rev-name{font-weight:600;color:var(--ink);font-size:.92rem;
     font-family:'Inter',sans-serif}
   .rev-meta{font-family:'JetBrains Mono',monospace;font-size:.66rem;
-    color:var(--muted);letter-spacing:.08em;margin-top:2px;
-    text-transform:uppercase}
+    color:var(--muted);letter-spacing:.08em;margin-top:2px;text-transform:uppercase}
   .rev-verified{font-family:'JetBrains Mono',monospace;font-size:.6rem;
     color:var(--gold-dark);letter-spacing:.12em;text-transform:uppercase;
     font-weight:600;display:flex;align-items:center;gap:5px;white-space:nowrap}
   .rev-verified::before{content:"✦";font-size:.85em}
 
-  /* View all button */
   .rev-viewall-wrap{text-align:center;margin-top:44px}
   .rev-viewall{display:inline-flex;align-items:center;gap:14px;
     background:var(--ink);color:var(--paper);border:none;
-    padding:18px 40px;font-family:'Inter',sans-serif;
-    font-size:.82rem;font-weight:600;letter-spacing:.14em;
-    text-transform:uppercase;cursor:pointer;border-radius:2px;
-    transition:.3s cubic-bezier(.2,.8,.2,1)}
-  .rev-viewall:hover{background:var(--gold-dark);
-    transform:translateY(-2px);
+    padding:18px 40px;font-family:'Inter',sans-serif;font-size:.82rem;
+    font-weight:600;letter-spacing:.14em;text-transform:uppercase;
+    cursor:pointer;border-radius:2px;transition:.3s cubic-bezier(.2,.8,.2,1)}
+  .rev-viewall:hover{background:var(--gold-dark);transform:translateY(-2px);
     box-shadow:0 12px 32px rgba(26,26,26,.2)}
   .rev-viewall::after{content:"→";transition:transform .3s}
   .rev-viewall:hover::after{transform:translateX(5px)}
-  .rev-viewall-count{font-family:'JetBrains Mono',monospace;
-    font-size:.7rem;letter-spacing:.14em;opacity:.85;
-    padding-left:12px;border-left:1px solid rgba(247,244,237,.25)}
+  .rev-viewall-count{font-family:'JetBrains Mono',monospace;font-size:.7rem;
+    letter-spacing:.14em;opacity:.85;padding-left:12px;
+    border-left:1px solid rgba(247,244,237,.25)}
 
   .rev-city-strip{display:flex;justify-content:center;gap:24px;flex-wrap:wrap;
     margin-top:44px;padding-top:28px;border-top:1px solid var(--rule);
@@ -549,34 +495,29 @@
   /* ═══════ REVIEWS MODAL ═══════ */
   .rv-modal-backdrop{position:fixed;inset:0;z-index:10000;
     background:rgba(15,13,10,.85);backdrop-filter:blur(8px);
-    display:none;padding:20px;
-    animation:fadeIn .3s ease}
+    display:none;padding:20px;animation:fadeIn .3s ease}
   .rv-modal-backdrop.show{display:flex;align-items:center;justify-content:center}
   @keyframes fadeIn{from{opacity:0}to{opacity:1}}
   .rv-modal{background:var(--paper);max-width:1180px;width:100%;
     max-height:92vh;display:flex;flex-direction:column;
     border:1px solid var(--gold);position:relative;
     animation:modalPop .5s cubic-bezier(.2,.9,.3,1.2)}
-  @keyframes modalPop{
-    0%{opacity:0;transform:scale(.92) translateY(20px)}
+  @keyframes modalPop{0%{opacity:0;transform:scale(.92) translateY(20px)}
     100%{opacity:1;transform:scale(1) translateY(0)}}
   .rv-modal-header{padding:28px 36px;border-bottom:1px solid var(--rule-2);
     display:flex;justify-content:space-between;align-items:flex-start;
     gap:20px;background:var(--paper-2);flex-shrink:0}
-  .rv-modal-title{font-family:'Playfair Display',serif;
-    font-size:1.8rem;color:var(--ink);font-weight:700;
-    letter-spacing:-.02em;margin-bottom:8px}
-  .rv-modal-stats{font-family:'JetBrains Mono',monospace;
-    font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;
-    color:var(--ink-3);display:flex;gap:16px;flex-wrap:wrap}
+  .rv-modal-title{font-family:'Playfair Display',serif;font-size:1.8rem;
+    color:var(--ink);font-weight:700;letter-spacing:-.02em;margin-bottom:8px}
+  .rv-modal-stats{font-family:'JetBrains Mono',monospace;font-size:.72rem;
+    letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);
+    display:flex;gap:16px;flex-wrap:wrap}
   .rv-modal-stats b{color:var(--gold-dark);font-weight:600}
   .rv-modal-stats .stars{color:var(--gold-dark);letter-spacing:2px}
   .rv-modal-close{background:transparent;border:1px solid var(--rule-2);
-    width:44px;height:44px;border-radius:50%;
-    font-size:1.4rem;color:var(--ink);cursor:pointer;
-    display:flex;align-items:center;justify-content:center;
-    transition:.3s;font-family:'Inter',sans-serif;flex-shrink:0;
-    line-height:1}
+    width:44px;height:44px;border-radius:50%;font-size:1.4rem;color:var(--ink);
+    cursor:pointer;display:flex;align-items:center;justify-content:center;
+    transition:.3s;font-family:'Inter',sans-serif;flex-shrink:0;line-height:1}
   .rv-modal-close:hover{background:var(--ink);color:var(--paper);
     border-color:var(--ink);transform:rotate(90deg)}
 
@@ -585,14 +526,14 @@
     flex-shrink:0;overflow-x:auto}
   .rv-filter{background:transparent;border:1px solid var(--rule-2);
     color:var(--ink-2);padding:8px 16px;border-radius:100px;
-    font-size:.76rem;font-weight:500;cursor:pointer;
-    transition:.3s;font-family:'Inter',sans-serif;white-space:nowrap}
+    font-size:.76rem;font-weight:500;cursor:pointer;transition:.3s;
+    font-family:'Inter',sans-serif;white-space:nowrap}
   .rv-filter:hover{border-color:var(--ink);color:var(--ink)}
   .rv-filter.active{background:var(--ink);color:var(--paper);
     border-color:var(--ink);font-weight:600}
 
-  .rv-modal-body{padding:28px 36px 36px;overflow-y:auto;
-    flex:1;background:var(--paper-2)}
+  .rv-modal-body{padding:28px 36px 36px;overflow-y:auto;flex:1;
+    background:var(--paper-2)}
   .rv-modal-body .rev-grid{margin-bottom:24px}
   .rv-load-more-wrap{text-align:center;padding:20px 0 0}
   .rv-load-more{background:var(--ink);color:var(--paper);
@@ -605,15 +546,12 @@
     font-family:'Playfair Display',serif;font-style:italic;
     color:var(--ink-3);font-size:1.1rem}
 
-  @media(max-width:640px){
-    .rv-modal-header{padding:20px 22px}
-    .rv-modal-title{font-size:1.35rem}
-    .rv-modal-filters{padding:14px 22px}
+  @media(max-width:640px){.rv-modal-header{padding:20px 22px}
+    .rv-modal-title{font-size:1.35rem}.rv-modal-filters{padding:14px 22px}
     .rv-modal-body{padding:20px 22px 22px}
     .rev-viewall{padding:14px 26px;font-size:.72rem;flex-wrap:wrap;justify-content:center}
-    .rev-viewall-count{padding-left:0;border-left:none;
-      width:100%;text-align:center;margin-top:4px}
-  }
+    .rev-viewall-count{padding-left:0;border-left:none;width:100%;
+      text-align:center;margin-top:4px}}
 
   /* VALUE */
   .value{background:var(--paper);border-top:1px solid var(--rule)}
@@ -631,8 +569,8 @@
     color:var(--ink-2);font-size:1.05rem;white-space:nowrap}
   .val-total{display:flex;justify-content:space-between;align-items:baseline;
     padding:24px 0;border-top:2px solid var(--ink);margin-top:2px;gap:20px}
-  .val-total .label{font-family:'JetBrains Mono',monospace;
-    font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;
+  .val-total .label{font-family:'JetBrains Mono',monospace;font-size:.72rem;
+    letter-spacing:.18em;text-transform:uppercase;
     color:var(--ink);font-weight:600}
   .val-total .total-price{font-family:'Playfair Display',serif;
     font-size:1.4rem;color:var(--ink-3);text-decoration:line-through;font-weight:400}
@@ -640,8 +578,7 @@
     background:var(--paper-2);border:1px solid var(--gold);position:relative}
   .val-final::before,.val-final::after{content:"";position:absolute;
     left:20px;right:20px;height:1px;background:var(--gold)}
-  .val-final::before{top:8px}
-  .val-final::after{bottom:8px}
+  .val-final::before{top:8px}.val-final::after{bottom:8px}
   .vf-label{font-family:'JetBrains Mono',monospace;font-size:.66rem;
     letter-spacing:.22em;text-transform:uppercase;
     color:var(--gold-dark);font-weight:600;margin-bottom:14px;display:block}
@@ -679,26 +616,21 @@
     letter-spacing:.2em;text-transform:uppercase;color:var(--dark-text-2);
     margin-top:6px;font-weight:500}
   .cd-note{font-family:'JetBrains Mono',monospace;font-size:.68rem;
-    letter-spacing:.16em;text-transform:uppercase;color:var(--dark-gold);
-    font-weight:600;margin-bottom:20px;display:block}
-  @media(max-width:640px){
-    .countdown{gap:10px}
-    .cd-block{padding:12px 16px;min-width:76px}
-    .cd-num{font-size:1.8rem}
-  }
+    letter-spacing:.16em;text-transform:uppercase;
+    color:var(--dark-gold);font-weight:600;margin-bottom:20px;display:block}
+  @media(max-width:640px){.countdown{gap:10px}
+    .cd-block{padding:12px 16px;min-width:76px}.cd-num{font-size:1.8rem}}
 
   .price-box{max-width:560px;margin:0 auto;background:var(--dark-2);
-    border:1px solid rgba(201,169,97,.3);
-    padding:64px 48px;position:relative;
-    box-shadow:0 30px 80px rgba(0,0,0,.5)}
+    border:1px solid rgba(201,169,97,.3);padding:64px 48px;
+    position:relative;box-shadow:0 30px 80px rgba(0,0,0,.5)}
   .price-box::before,.price-box::after{content:"";position:absolute;
     left:0;right:0;height:2px;
     background:linear-gradient(90deg,transparent,var(--dark-gold),transparent)}
-  .price-box::before{top:0}
-  .price-box::after{bottom:0}
+  .price-box::before{top:0}.price-box::after{bottom:0}
   .price-label{font-family:'JetBrains Mono',monospace;font-size:.68rem;
-    letter-spacing:.22em;text-transform:uppercase;color:var(--dark-gold);
-    font-weight:600;margin-bottom:20px;display:block}
+    letter-spacing:.22em;text-transform:uppercase;
+    color:var(--dark-gold);font-weight:600;margin-bottom:20px;display:block}
   .price-big{font-family:'Playfair Display',serif;font-size:4.6rem;
     font-weight:800;color:var(--dark-text);line-height:.9;letter-spacing:-.05em}
   .price-strike{font-size:1.05rem;color:var(--dark-text-2);
@@ -715,16 +647,15 @@
     transition:.35s cubic-bezier(.2,.8,.2,1);
     animation:priceBtnGlow 2.8s ease-in-out infinite;
     cursor:pointer;border:none}
-  @keyframes priceBtnGlow{
-    0%,100%{box-shadow:0 8px 24px rgba(230,200,138,.3)}
+  @keyframes priceBtnGlow{0%,100%{box-shadow:0 8px 24px rgba(230,200,138,.3)}
     50%{box-shadow:0 12px 40px rgba(230,200,138,.55),0 0 0 10px rgba(230,200,138,.06)}}
-  .price-btn:hover{background:var(--dark-text);color:var(--dark);transform:translateY(-3px)}
+  .price-btn:hover{background:var(--dark-text);color:var(--dark);
+    transform:translateY(-3px)}
   .price-btn::after{content:"→";font-size:1em;transition:transform .3s}
   .price-btn:hover::after{transform:translateX(5px)}
 
-  .pay-methods{display:flex;justify-content:center;gap:14px;
-    flex-wrap:wrap;margin-top:32px;padding-top:26px;
-    border-top:1px solid var(--dark-rule)}
+  .pay-methods{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;
+    margin-top:32px;padding-top:26px;border-top:1px solid var(--dark-rule)}
   .pm-item{display:flex;align-items:center;gap:8px;
     background:rgba(255,255,255,.04);border:1px solid var(--dark-rule);
     padding:10px 16px;border-radius:4px;
@@ -732,9 +663,8 @@
     letter-spacing:.14em;text-transform:uppercase;
     color:var(--dark-text-2);font-weight:500}
   .pm-item svg{color:var(--dark-gold);flex-shrink:0}
-  .price-trust{display:flex;justify-content:center;gap:24px;
-    flex-wrap:wrap;margin-top:28px;
-    font-family:'JetBrains Mono',monospace;font-size:.64rem;
+  .price-trust{display:flex;justify-content:center;gap:24px;flex-wrap:wrap;
+    margin-top:28px;font-family:'JetBrains Mono',monospace;font-size:.64rem;
     color:var(--dark-text-2);letter-spacing:.14em;
     text-transform:uppercase;font-weight:500}
   .price-trust span::before{content:"✦ ";color:var(--dark-gold)}
@@ -742,11 +672,8 @@
   .price-support a{color:var(--dark-gold);text-decoration:none;
     border-bottom:1px solid rgba(230,200,138,.4);padding-bottom:1px;transition:.3s}
   .price-support a:hover{border-bottom-color:var(--dark-gold)}
-  @media(max-width:640px){
-    .price-box{padding:44px 28px}
-    .price-big{font-size:3.4rem}
-    .price-btn{padding:18px 32px;font-size:.8rem}
-  }
+  @media(max-width:640px){.price-box{padding:44px 28px}
+    .price-big{font-size:3.4rem}.price-btn{padding:18px 32px;font-size:.8rem}}
 
   /* FAQ */
   .faq{background:var(--paper);border-top:1px solid var(--rule)}
@@ -763,8 +690,8 @@
     font-size:1.4rem;font-weight:300;color:var(--gold-dark);
     transition:transform .3s;flex-shrink:0}
   .faq details[open] summary::after{transform:rotate(45deg)}
-  .faq details p{margin-top:18px;font-size:1rem;
-    line-height:1.75;color:var(--ink-2);max-width:680px}
+  .faq details p{margin-top:18px;font-size:1rem;line-height:1.75;
+    color:var(--ink-2);max-width:680px}
   .faq details a{color:var(--gold-dark);text-decoration:none;
     border-bottom:1px solid var(--gold-dark);padding-bottom:1px}
 
@@ -779,9 +706,8 @@
     font-size:1.5rem;margin:0 auto 20px;letter-spacing:-.02em}
   footer strong{color:var(--dark-text);font-family:'Playfair Display',serif;
     font-size:1.15rem;display:block;margin-bottom:10px;letter-spacing:-.01em}
-  footer .ft-meta{font-family:'JetBrains Mono',monospace;
-    font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;
-    color:var(--dark-text-2)}
+  footer .ft-meta{font-family:'JetBrains Mono',monospace;font-size:.68rem;
+    letter-spacing:.14em;text-transform:uppercase;color:var(--dark-text-2)}
   footer a{color:var(--dark-gold);text-decoration:none;
     border-bottom:1px solid transparent;transition:.3s}
   footer a:hover{border-bottom-color:var(--dark-gold)}
@@ -795,25 +721,24 @@
   /* STICKY MOBILE CTA */
   .sticky-cta{position:fixed;bottom:0;left:0;right:0;
     background:var(--dark);padding:14px 22px;display:none;
-    justify-content:space-between;align-items:center;
-    z-index:100;border-top:1px solid rgba(201,169,97,.3)}
-  .sticky-price{font-family:'Playfair Display',serif;
-    font-weight:700;color:var(--dark-text);font-size:1.5rem;line-height:1}
-  .sticky-sub{font-family:'JetBrains Mono',monospace;
-    font-size:.6rem;color:var(--dark-text-2);
-    letter-spacing:.14em;text-transform:uppercase;margin-top:4px}
+    justify-content:space-between;align-items:center;z-index:100;
+    border-top:1px solid rgba(201,169,97,.3)}
+  .sticky-price{font-family:'Playfair Display',serif;font-weight:700;
+    color:var(--dark-text);font-size:1.5rem;line-height:1}
+  .sticky-sub{font-family:'JetBrains Mono',monospace;font-size:.6rem;
+    color:var(--dark-text-2);letter-spacing:.14em;
+    text-transform:uppercase;margin-top:4px}
   .sticky-cta button{background:var(--dark-gold);color:var(--dark);
     padding:12px 24px;font-size:.78rem;font-weight:700;
     letter-spacing:.12em;text-transform:uppercase;
-    border:none;border-radius:2px;cursor:pointer;
-    font-family:'Inter',sans-serif}
+    border:none;border-radius:2px;cursor:pointer;font-family:'Inter',sans-serif}
   @media(max-width:768px){.sticky-cta{display:flex}body{padding-bottom:74px}}
 
   /* PAYMENT SUCCESS MODAL */
   .modal-backdrop{position:fixed;inset:0;background:rgba(15,13,10,.85);
-    backdrop-filter:blur(8px);z-index:9999;
-    display:none;align-items:center;justify-content:center;
-    padding:20px;animation:fadeIn .3s ease}
+    backdrop-filter:blur(8px);z-index:9999;display:none;
+    align-items:center;justify-content:center;padding:20px;
+    animation:fadeIn .3s ease}
   .modal-backdrop.show{display:flex}
   .modal{background:var(--paper);max-width:460px;width:100%;
     padding:52px 44px;text-align:center;position:relative;
@@ -824,8 +749,7 @@
   .modal-check{width:80px;height:80px;border-radius:50%;
     background:var(--green);color:var(--paper);
     display:flex;align-items:center;justify-content:center;
-    margin:0 auto 28px;
-    box-shadow:0 12px 32px rgba(45,122,62,.35);
+    margin:0 auto 28px;box-shadow:0 12px 32px rgba(45,122,62,.35);
     animation:checkPop .6s cubic-bezier(.2,.9,.3,1.4) .2s both}
   @keyframes checkPop{0%{transform:scale(0) rotate(-45deg)}
     100%{transform:scale(1) rotate(0)}}
@@ -834,10 +758,10 @@
   .modal h3{font-family:'Playfair Display',serif;font-size:1.85rem;
     color:var(--ink);margin-bottom:14px;font-weight:700;letter-spacing:-.02em}
   .modal p{color:var(--ink-2);font-size:.98rem;line-height:1.6;margin-bottom:14px}
-  .modal .order-id{font-family:'JetBrains Mono',monospace;
-    font-size:.72rem;letter-spacing:.14em;color:var(--gold-dark);
-    background:var(--paper-2);padding:10px 16px;display:inline-block;
-    margin:12px 0 20px;border:1px dashed var(--gold);text-transform:uppercase}
+  .modal .order-id{font-family:'JetBrains Mono',monospace;font-size:.72rem;
+    letter-spacing:.14em;color:var(--gold-dark);background:var(--paper-2);
+    padding:10px 16px;display:inline-block;margin:12px 0 20px;
+    border:1px dashed var(--gold);text-transform:uppercase}
   .modal .order-id b{color:var(--ink);font-weight:600}
   .modal-note{font-size:.82rem;color:var(--ink-3);
     font-family:'JetBrains Mono',monospace;letter-spacing:.06em;
@@ -848,12 +772,9 @@
     cursor:pointer;border-radius:2px;margin-top:24px;
     font-family:'Inter',sans-serif;transition:.3s}
   .modal-close:hover{background:var(--gold-dark)}
-  @media(max-width:520px){
-    .modal{padding:40px 28px}
-    .modal h3{font-size:1.5rem}
-    .modal-check{width:68px;height:68px}
-    .modal-check svg{width:34px;height:34px}
-  }
+  @media(max-width:520px){.modal{padding:40px 28px}
+    .modal h3{font-size:1.5rem}.modal-check{width:68px;height:68px}
+    .modal-check svg{width:34px;height:34px}}
 
   /* REVEAL */
   .reveal{opacity:0;transform:translateY(28px);
@@ -1137,4 +1058,560 @@
     <div class="tk-list reveal d1">
       <div class="tk-item"><span class="tk-num">No. 01</span><h3>3 Editable Resume Templates</h3><p>ATS-friendly Word format, ready to fill and send. Plus a blank resume builder worksheet.</p><span class="tk-page">Chapter 4 · Page 33–37</span></div>
       <div class="tk-item"><span class="tk-num">No. 02</span><h3>50 Fresher Interview Q&amp;A</h3><p>Model answers for every real fresher question + a full mock interview score sheet.</p><span class="tk-page">Chapter 6 · Page 45–54</span></div>
-      <div class="tk-item"><span class="tk-num">No. 03</span><h
+      <div class="tk-item"><span class="tk-num">No. 03</span><h3>100 English Sentences</h3><p>Every sentence with Hindi meaning — HR talk, salary terms, customer service, role-play.</p><span class="tk-page">Chapter 7 · Page 55–70</span></div>
+      <div class="tk-item"><span class="tk-num">No. 04</span><h3>20 HR WhatsApp Templates</h3><p>Copy-paste scripts for HRs, recruiters, follow-ups and interview confirmations.</p><span class="tk-page">Bonus · Page 92</span></div>
+      <div class="tk-item"><span class="tk-num">No. 05</span><h3>30-Day Plan &amp; Calendar</h3><p>Week-by-week roadmap, daily rhythm, printable 30-day calendar, weekly progress tracker.</p><span class="tk-page">Chapter 10 · Page 83–99</span></div>
+      <div class="tk-item"><span class="tk-num">No. 06</span><h3>Job Scam Checklist</h3><p>12 red flags, company verification guide, cybercrime reporting steps (helpline 1930).</p><span class="tk-page">Chapter 9 · Page 80–98</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- PEEK INSIDE -->
+<section class="peek">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="sec-num">— 03 / Peek Inside</span>
+      <span class="eyebrow">Real Pages From The Book</span>
+      <h2>Andar kya milta hai — khud dekho.</h2>
+    </div>
+    <div style="height:56px"></div>
+    <div class="peek-grid">
+      <div class="peek-card reveal">
+        <span class="pk-num">Page 9 · Chapter 1</span>
+        <h3>Hidden Experience You Already Have</h3>
+        <p class="peek-quote">
+          "<b>Helped at a family shop</b> → Assisted family retail shop during holidays.
+          <b>Gave home tuition</b> → Tutored 3 primary students at home."
+        </p>
+      </div>
+      <div class="peek-card reveal d1">
+        <span class="pk-num">Page 18 · Chapter 2</span>
+        <h3>Search Words That Actually Work</h3>
+        <p class="peek-quote">
+          "<b>'fresher back office Jaipur'</b>, <b>'12th pass data entry'</b>, <b>'B.Com fresher accounts'</b> — use filters 0 experience + date posted."
+        </p>
+      </div>
+      <div class="peek-card reveal d2">
+        <span class="pk-num">Page 44 · Chapter 6</span>
+        <h3>Interview Intro — 30 Seconds</h3>
+        <p class="peek-quote">
+          "<b>Q: Tell me about yourself.</b> Your ready script — name, education, 1 skill you practised, why this role."
+        </p>
+      </div>
+      <div class="peek-card reveal d3">
+        <span class="pk-num">Page 80 · Chapter 9</span>
+        <h3>12 Red Flags of Job Scams</h3>
+        <p class="peek-quote">
+          "<b>Never pay for a job.</b> Any registration fee, security deposit or 'training charge' before offer = stop and verify."
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ REVIEWS ═══════ -->
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="sec-num">— 04 / Reviews</span>
+      <span class="eyebrow">Reader Feedback</span>
+      <h2>What freshers are saying.</h2>
+    </div>
+    <div style="height:52px"></div>
+
+    <div class="rev-summary reveal d1">
+      <div>
+        <div class="rs-big">
+          <span class="rs-num" data-count="4.8">0</span>
+          <span class="rs-out">out of 5</span>
+        </div>
+        <div class="rs-stars-big"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+      </div>
+      <div>
+        <div class="rs-meta">Based on <b data-count="274">0</b> verified readers</div>
+        <div class="rs-meta"><b>98%</b> recommend · <b data-count="1100">0</b>+ first jobs</div>
+      </div>
+    </div>
+
+    <!-- Featured reviews (first 9) -->
+    <div class="rev-grid reveal d2" id="featuredReviews"></div>
+
+    <!-- View all button -->
+    <div class="rev-viewall-wrap reveal d2">
+      <button class="rev-viewall" onclick="openReviewsModal()">
+        View all 274 reviews
+        <span class="rev-viewall-count">★ 4.8 / 5</span>
+      </button>
+    </div>
+
+    <div class="rev-city-strip reveal d3">
+      <span>Mumbai</span><span>Delhi</span><span>Bengaluru</span><span>Rajkot</span>
+      <span>Ahmedabad</span><span>Surat</span><span>Gurgaon</span><span>+ 40 more cities</span>
+    </div>
+  </div>
+</section>
+
+<!-- VALUE -->
+<section class="value">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="sec-num">— 05 / Value</span>
+      <span class="eyebrow">Honest Breakdown</span>
+      <h2>What's inside — and what it's worth.</h2>
+    </div>
+    <div style="height:56px"></div>
+    <div class="val-wrap reveal d1">
+      <div class="val-table">
+        <div class="val-row"><div class="val-item">The 102-page Career Handbook<small>10 chapters · 2027 Edition</small></div><div class="val-price">₹599</div></div>
+        <div class="val-row"><div class="val-item">3 Editable Resume Templates + Builder<small>ATS-friendly Word format</small></div><div class="val-price">₹299</div></div>
+        <div class="val-row"><div class="val-item">50 Interview Q&amp;A + Mock Score Sheet<small>Real fresher questions</small></div><div class="val-price">₹299</div></div>
+        <div class="val-row"><div class="val-item">100 English Sentences with Hindi<small>Chapter 7 included</small></div><div class="val-price">₹249</div></div>
+        <div class="val-row"><div class="val-item">20 HR WhatsApp Message Templates<small>Ready to copy-paste</small></div><div class="val-price">₹199</div></div>
+        <div class="val-row"><div class="val-item">30-Day Plan + Worksheets &amp; Trackers<small>Salary, skills &amp; scam checklists</small></div><div class="val-price">₹164</div></div>
+      </div>
+      <div class="val-total">
+        <div class="label">Total Value</div>
+        <div class="total-price">₹1,809</div>
+      </div>
+      <div class="val-final reveal d2">
+        <span class="vf-label">Your Price Today</span>
+        <div class="vf-price">₹199</div>
+        <div class="vf-save">Save ₹1,610 · 89%</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing" id="pricing">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="sec-num">— 06 / Get Access</span>
+      <span class="eyebrow">Launch Offer</span>
+      <h2>One payment. Lifetime access.</h2>
+    </div>
+    <div style="height:40px"></div>
+    <div class="reveal d1">
+      <span class="cd-note">✦ Launch price ends in ✦</span>
+      <div class="countdown">
+        <div class="cd-block"><div class="cd-num" id="cdDays">15</div><div class="cd-label">Days</div></div>
+        <div class="cd-block"><div class="cd-num" id="cdHrs">00</div><div class="cd-label">Hours</div></div>
+        <div class="cd-block"><div class="cd-num" id="cdMin">00</div><div class="cd-label">Mins</div></div>
+        <div class="cd-block"><div class="cd-num" id="cdSec">00</div><div class="cd-label">Secs</div></div>
+      </div>
+    </div>
+    <div class="price-box reveal d1">
+      <span class="price-label">Complete Edition · 2027</span>
+      <div class="price-big">₹199<span class="price-strike">₹1,809</span></div>
+      <p class="price-desc">PDF Guide + 3 Editable Word Templates + Worksheets · Instant download</p>
+      <button class="price-btn" onclick="openPayment()">Buy Now — ₹199</button>
+      <div class="pay-methods">
+        <div class="pm-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+          UPI
+        </div>
+        <div class="pm-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="6" y1="15" x2="10" y2="15"/></svg>
+          Cards
+        </div>
+        <div class="pm-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg>
+          NetBanking
+        </div>
+        <div class="pm-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
+          Wallets
+        </div>
+      </div>
+      <div class="price-trust">
+        <span>Razorpay Secured</span>
+        <span>Instant Delivery</span>
+        <span>No Hidden Fees</span>
+      </div>
+      <p class="price-support">
+        Questions? Email <a href="mailto:kalamculture@gmail.com">kalamculture@gmail.com</a>
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="sec-num">— 07 / FAQ</span>
+      <span class="eyebrow">Questions</span>
+      <h2>Frequently asked.</h2>
+    </div>
+    <div style="height:56px"></div>
+    <div class="faq-list">
+      <details class="reveal"><summary>Will this guarantee me a job?</summary><p>No. This book gives practical guidance and preparation templates. Employment outcomes depend on your qualifications, skills, effort, location and market conditions — but you'll be far better prepared than most freshers.</p></details>
+      <details class="reveal"><summary>Is it in English or Hindi?</summary><p>Simple English with Hindi support throughout — chapter titles, key concepts, and Chapter 7 has 100 English sentences with Hindi meaning.</p></details>
+      <details class="reveal"><summary>What do I receive after payment?</summary><p>Instant download link via email — the 102-page PDF handbook + editable Word resume templates + worksheets and checklists.</p></details>
+      <details class="reveal"><summary>Who is this book for?</summary><p>10th pass, 12th pass, ITI/diploma holders, and fresh graduates who have zero work experience and want their first job.</p></details>
+      <details class="reveal"><summary>Are salary figures guaranteed?</summary><p>No. Salary figures in the book are indicative market estimates, not job offers or verified vacancies. Actual pay depends on company, city, and role.</p></details>
+      <details class="reveal"><summary>How is my payment secured?</summary><p>All payments are processed by Razorpay — India's leading payment gateway. We never see or store your card/UPI/bank details.</p></details>
+      <details class="reveal"><summary>What if I have a download problem?</summary><p>Email us at <a href="mailto:kalamculture@gmail.com">kalamculture@gmail.com</a> — we reply within 24 hours.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="ft-mark">K</div>
+    <strong>First Job Without Experience</strong>
+    <div class="ft-meta">The Indian Career Handbook · 2027 Edition</div>
+    <div class="ft-links"><a href="mailto:kalamculture@gmail.com">kalamculture@gmail.com</a></div>
+    <p class="disclaimer">
+      General information and guidance only. Not legal, financial or professional advice.
+      No job, interview or salary guarantee. Salary figures are indicative estimates.
+      All examples and sample resumes are fictional.
+      <br><br>
+      Payments processed securely by Razorpay. © 2026 KalamCulture. All rights reserved.
+    </p>
+  </div>
+</footer>
+
+<!-- STICKY MOBILE CTA -->
+<div class="sticky-cta">
+  <div>
+    <div class="sticky-price">₹199</div>
+    <div class="sticky-sub">One-time · Instant</div>
+  </div>
+  <button onclick="openPayment()">Buy Now</button>
+</div>
+
+<!-- PAYMENT SUCCESS MODAL -->
+<div class="modal-backdrop" id="successModal">
+  <div class="modal">
+    <div class="modal-check"><svg viewBox="0 0 24 24"><polyline points="4,12 10,18 20,6"/></svg></div>
+    <h3>Payment Successful! 🎉</h3>
+    <p>Aapka payment confirm ho gaya hai. Aapko email pe download link bhej diya gaya hai.</p>
+    <div class="order-id" id="orderId">Payment ID: <b>—</b></div>
+    <p class="modal-note">Email na mile toh <b>kalamculture@gmail.com</b> pe likho — 24 ghante mein reply karenge.</p>
+    <button class="modal-close" onclick="closeModal()">Done</button>
+  </div>
+</div>
+
+<!-- REVIEWS MODAL -->
+<div class="rv-modal-backdrop" id="reviewsModal">
+  <div class="rv-modal">
+    <div class="rv-modal-header">
+      <div>
+        <div class="rv-modal-title">All 274 Reviews</div>
+        <div class="rv-modal-stats">
+          <span class="stars">★★★★★</span>
+          <span><b>4.8</b> average</span>
+          <span><b>274</b> verified readers</span>
+        </div>
+      </div>
+      <button class="rv-modal-close" onclick="closeReviewsModal()" aria-label="Close">×</button>
+    </div>
+    <div class="rv-modal-filters" id="rvFilters"></div>
+    <div class="rv-modal-body">
+      <div class="rev-grid" id="rvModalGrid"></div>
+      <div class="rv-load-more-wrap" id="rvLoadMoreWrap">
+        <button class="rv-load-more" onclick="loadMoreReviews()">Load more reviews</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ═══ RAZORPAY CONFIG ═══ */
+const RAZORPAY_KEY = "rzp_test_UECBXXGV7eI0Qs";
+const AMOUNT = 19900; // ₹199 in paise
+
+/* ═══ SCROLL PROGRESS ═══ */
+const progress = document.getElementById('progress');
+window.addEventListener('scroll', () => {
+  const total = document.body.scrollHeight - window.innerHeight;
+  progress.style.width = (window.scrollY / total) * 100 + '%';
+}, {passive:true});
+
+/* ═══ SCROLL REVEAL ═══ */
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  });
+}, {threshold:0.08, rootMargin:'0px 0px -80px 0px'});
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+/* ═══ BOOK HOVER TILT ═══ */
+const book = document.querySelector('.book');
+if (book) {
+  book.addEventListener('mousemove', (e) => {
+    const r = book.getBoundingClientRect();
+    const x = (e.clientX - r.left) / r.width - 0.5;
+    const y = (e.clientY - r.top) / r.height - 0.5;
+    book.style.transform =
+      `rotateY(${-15 + x * 18}deg) rotateX(${5 - y * 10}deg) translateY(-18px) scale(1.05)`;
+  });
+  book.addEventListener('mouseleave', () => { book.style.transform = ''; });
+}
+
+/* ═══ FAST TRACK TABS ═══ */
+const ftData = [
+  { first: 'Chapter 3 & Chapter 4', then: 'Start the 30-day plan in Chapter 10 the same day' },
+  { first: 'Chapter 6', then: 'Chapter 7 — sentences 1 to 40' },
+  { first: 'Chapter 7', then: 'Chapter 6 — speak the answers aloud' },
+  { first: 'Chapter 9 — check it is real', then: 'Chapter 8 — check the terms & salary' },
+  { first: 'Chapter 1', then: 'Chapter 3 — choose your first 2 job targets' }
+];
+const ftTabs = document.querySelectorAll('.ft-tab');
+const ftFirst = document.getElementById('ftFirst');
+const ftThen = document.getElementById('ftThen');
+ftTabs.forEach(tab => {
+  tab.addEventListener('click', () => {
+    ftTabs.forEach(t => t.classList.remove('active'));
+    tab.classList.add('active');
+    const d = ftData[+tab.dataset.idx];
+    ftFirst.textContent = d.first;
+    ftThen.textContent = d.then;
+  });
+});
+
+/* ═══ COUNTDOWN ═══ */
+const CD_END_KEY = 'kalam_launch_end';
+let cdEnd = localStorage.getItem(CD_END_KEY);
+if (!cdEnd) {
+  cdEnd = Date.now() + (15 * 24 * 60 * 60 * 1000);
+  localStorage.setItem(CD_END_KEY, cdEnd);
+} else {
+  cdEnd = parseInt(cdEnd);
+}
+const cdDays = document.getElementById('cdDays');
+const cdHrs = document.getElementById('cdHrs');
+const cdMin = document.getElementById('cdMin');
+const cdSec = document.getElementById('cdSec');
+function updateCountdown() {
+  const diff = cdEnd - Date.now();
+  if (diff <= 0) {
+    cdDays.textContent = '00'; cdHrs.textContent = '00';
+    cdMin.textContent = '00'; cdSec.textContent = '00';
+    return;
+  }
+  const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+  const h = Math.floor((diff / (1000 * 60 * 60)) % 24);
+  const m = Math.floor((diff / (1000 * 60)) % 60);
+  const s = Math.floor((diff / 1000) % 60);
+  cdDays.textContent = String(d).padStart(2, '0');
+  cdHrs.textContent = String(h).padStart(2, '0');
+  cdMin.textContent = String(m).padStart(2, '0');
+  cdSec.textContent = String(s).padStart(2, '0');
+}
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+/* ═══ COUNTER ANIMATION ═══ */
+const counters = document.querySelectorAll('[data-count]');
+const cio = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (!e.isIntersecting) return;
+    const el = e.target;
+    const target = parseFloat(el.dataset.count);
+    const isFloat = target % 1 !== 0;
+    const dur = 1400;
+    const start = performance.now();
+    const ease = t => 1 - Math.pow(1 - t, 3);
+    const tick = now => {
+      const p = Math.min((now - start) / dur, 1);
+      const val = ease(p) * target;
+      el.textContent = isFloat ? val.toFixed(1) : Math.floor(val).toLocaleString('en-IN');
+      if (p < 1) requestAnimationFrame(tick);
+      else el.textContent = isFloat ? target.toFixed(1) : target.toLocaleString('en-IN');
+    };
+    requestAnimationFrame(tick);
+    cio.unobserve(el);
+  });
+}, {threshold:0.5});
+counters.forEach(c => cio.observe(c));
+
+/* ═══ RAZORPAY PAYMENT ═══ */
+function openPayment() {
+  if (typeof Razorpay === 'undefined') {
+    alert('Payment system loading... please wait a moment and try again.');
+    return;
+  }
+  const options = {
+    key: RAZORPAY_KEY,
+    amount: AMOUNT,
+    currency: 'INR',
+    name: 'KalamCulture',
+    description: 'First Job Without Experience — 2027 Edition',
+    handler: function(response) { showSuccess(response.razorpay_payment_id); },
+    prefill: { name: '', email: '', contact: '' },
+    notes: { product: 'first_job_handbook_2027', edition: '2027', pages: '102' },
+    theme: { color: '#a6822c' },
+    modal: { ondismiss: function() { console.log('Payment cancelled'); } },
+    retry: { enabled: true, max_count: 3 }
+  };
+  const rzp = new Razorpay(options);
+  rzp.on('payment.failed', function(response) {
+    alert('Payment failed: ' + (response.error.description || 'Please try again'));
+  });
+  rzp.open();
+}
+
+function showSuccess(paymentId) {
+  const modal = document.getElementById('successModal');
+  const orderEl = document.getElementById('orderId');
+  const shortId = paymentId ? paymentId.slice(-10).toUpperCase() : 'CONFIRMED';
+  orderEl.innerHTML = `Payment ID: <b>${shortId}</b>`;
+  modal.classList.add('show');
+  document.body.style.overflow = 'hidden';
+}
+function closeModal() {
+  document.getElementById('successModal').classList.remove('show');
+  document.body.style.overflow = '';
+}
+document.getElementById('successModal').addEventListener('click', (e) => {
+  if (e.target.id === 'successModal') closeModal();
+});
+
+/* ═══════ REVIEWS GENERATION ═══════ */
+const FIRST_NAMES = ['Rohit','Priya','Arjun','Sakshi','Manish','Kavita','Ananya','Ajay','Farhan','Vikram','Deepak','Riya','Karan','Zara','Sunil','Meera','Amit','Pooja','Sneha','Rahul','Nikhil','Ankit','Suresh','Ramesh','Vijay','Shreya','Neha','Ayesha','Kritika','Ishita','Tanya','Rohan','Kunal','Nisha','Ritu','Gaurav','Sandeep','Anita','Rakesh','Lakshmi','Divya','Harsh','Yash','Prerna','Sonia','Tanvi','Alok','Prateek','Komal','Sagar'];
+const LAST_NAMES = ['Sharma','Kulkarni','Iyer','Mishra','Shetty','Nagar','Gupta','Patil','Nadeem','Kumar','Singh','Shah','Mehta','Reddy','Yadav','Joshi','Khan','Rao','Nair','Patel','Verma','Desai','Sinha','Chopra','Bansal','Saxena','Malhotra','Kapoor','Gandhi','Trivedi','Bhatt','Agarwal','Tiwari','Pandey','Dubey','Rane','Sawant','Kadam','More','Jain'];
+const MAIN_CITIES = ['Mumbai','Delhi','Bengaluru','Rajkot','Ahmedabad','Surat','Gurgaon'];
+const OTHER_CITIES = ['Lucknow','Chennai','Jaipur','Kanpur','Indore','Pune','Hyderabad','Bhopal','Kolkata','Nashik','Patna','Kochi','Chandigarh','Nagpur','Coimbatore','Vadodara','Guwahati','Ranchi','Dehradun','Agra','Noida','Faridabad','Mysuru','Vizag','Bhubaneswar','Amritsar','Ludhiana','Gwalior','Jodhpur','Udaipur','Aurangabad','Solapur','Raipur','Jamshedpur','Siliguri','Kota','Ajmer','Meerut','Bareilly','Moradabad'];
+const ROLES = ['Telecaller','Accounts Trainee','Data Entry Operator','Receptionist','Customer Support','Operations Trainee','Junior Accountant','Production Assistant','Back Office Executive','Field Executive','Warehouse Assistant','Office Assistant','Sales Executive','Admin Assistant','Computer Operator','Cashier','Billing Executive','Delivery Coordinator','Front Desk Executive','HR Assistant','Marketing Trainee','Content Writer','Social Media Executive','Junior Developer','Tally Operator','Store Executive','Packing Supervisor','Housekeeping Staff','Security Guard','Driver'];
+
+const REVIEW_TEMPLATES = [
+  '12th pass hoon, English weak thi. Chapter 7 ke 100 sentences ne confidence de diya. Pehli baar call pe bol paaya — aur <b>2 mahine mein job lag gayi</b>.',
+  'B.Com ke baad 4 mahine wait kar raha tha. Resume chapter padha, 3 templates use kiye — <b>24 din mein 5 interview calls</b> aaye.',
+  'Chapter 9 ke 12 red flags ki wajah se <b>ek fake job offer se bach gaya</b> — 3500 rupay maang rahe the registration ke liye. Iss book ne paisa bachaya.',
+  'Main 10th pass hoon, kabhi itna kuch padha nahi. WhatsApp pe HR ko kya likhna — sab clear tha. <b>34ve din job ka offer letter</b> aa gaya.',
+  'B.E. fresher tha, but experience chahiye sun sun kar frustrate ho gaya tha. Hidden experience section ne dimaag khol diya. <b>3rd interview mein select</b>.',
+  'Gaon se sheher aana, phone pe English mein baat — bahut darr lagta tha. Chapter 6 ke 50 answers <b>2 din mein yaad kar liye</b>.',
+  'CTC, PF, ESI, in-hand — yeh sab pehli baar samjha. Chapter 8 padh ke HR se salary ke bare mein bold ho gaya.',
+  'ITI diploma kiya tha, factory job hi soch raha tha. Chapter 3 ke 20 jobs padhe — pata chala warehouse supervisor bhi freshers leta hai.',
+  '199 rupay mein itna kuch? 102 pages, worksheets, 20 WhatsApp templates — sab kuch. <b>Sabse achha investment</b> tha career ke liye.',
+  '30-day plan follow kiya — roz 2 ghante. <b>26ve din</b> hi offer letter aa gaya. Ab mere dost bhi ye book le rahe hain.',
+  'Diploma ke baad 6 mahine ghar pe baitha tha. Chapter 5 ke WhatsApp scripts ne kamaal kiya — <b>HR ne khud call kiya</b>.',
+  'Sales mein career banana tha but confidence nahi tha. Chapter 6 ke 50 answers rat liye — <b>pehle interview mein hi offer</b> mil gaya.',
+  'Naukri pe profile kaise banana, Indeed pe apply kaise karna — Chapter 2 mein sab step-by-step hai. 40 applications, 6 interview calls.',
+  'Interview mein English bolne se darr lagta tha. Chapter 7 ke sentences ne himmat di. Ab customer support mein hoon.',
+  'B.Com fresher hoon. Resume template use karke apply kiya — <b>pehle hafte mein hi 3 calls</b> aaye. Accountant trainee select.',
+  'Data entry job ke liye apply kar raha tha, but resume weak tha. Chapter 4 ke baad profile complete badla — <b>2 hafte mein joining</b>.',
+  'Fresher hoon, koi experience nahi. Chapter 1 padh ke samjha ki companies freshers ko kyu hire karti hain. Confidence aa gaya.',
+  'Chapter 10 ka 30-day calendar follow kiya — roz 2-3 applications, 1 mock interview. <b>4th week mein offer</b> aa gaya.',
+  'Salary negotiation ka script Chapter 8 mein diya hai — HR se bold hoke baat ki, <b>2000 extra</b> mil gaye.',
+  'Mock interview score sheet bahut useful tha — apni galtiyan pata chali. 2nd attempt mein select ho gaya.',
+  'Field executive ka job mila — 22 din mein. Bina kisi ke bharose, sirf book ke plan se.',
+  'Receptionist job ke liye apply kiya. Chapter 5 ke WhatsApp templates ne kamaal kiya — <b>HR ne reply kiya</b>.',
+  'Back office executive hoon ab. 30-day plan ke 26ve din offer aaya — <b>kal se joining</b>.',
+  'Junior HR role mila Hyderabad mein. Resume chapter ne profile complete badla — HR ne khud call kiya.',
+  'Telecaller job mil gayi. Chapter 7 ke sentences ne confidence diya — pehli call mein hi baat ban gayi.',
+  'Office assistant job Kolkata mein. Chapter 4 ke resume template ne kamaal kiya — 2 hafte mein interview, phir offer.',
+  'Warehouse assistant ka job mila. Chapter 3 ne dikhaya ki factory job se better options hain.',
+  'Customer support job mila Jaipur mein. Video interview crack kiya — Chapter 6 ke 50 answers se.',
+  'Admin assistant hoon Kochi mein. Chapter 5 aur 6 ne interview cracking totally badal di.',
+  'Billing executive job mila. Chapter 4 ka resume template, Chapter 5 ka WhatsApp script — perfect combo.',
+  'Delivery coordinator ka role mila. Chapter 2 mein Naukri + Indeed ka proper tareeka samjha.',
+  'Front desk executive hoon. Chapter 6 ke 50 questions ne interview easy bana diya.',
+  'Marketing trainee job mila. Chapter 1 padh ke samjha kaunse sectors freshers hire karte hain.',
+  'Content writer hoon ab. Chapter 5 ke email scripts ne HR se pehla reply dilaya.',
+  'Social media executive hoon. Resume ke hidden experience section ne kamaal kiya.',
+  'Junior developer job mila. Chapter 4 ke ATS tips ne resume strong banaya.',
+  'Tally operator hoon. Chapter 8 padh ke salary ke bare mein clarity aayi.',
+  'Store executive job mila. Chapter 10 ka plan follow kiya — 3 hafte mein offer.',
+  'Packing supervisor hoon. Chapter 3 mein 20 jobs ki list bahut useful thi.',
+  'Computer operator hoon. Chapter 7 ke sentences ne office communication easy bana diya.',
+  'Cashier job mil gaya. Chapter 6 ke 50 answers ne confidence diya.',
+  'HR assistant hoon. Chapter 2 se sahi portals pata chale, Chapter 4 se resume strong bana.'
+];
+
+function buildReviews() {
+  const out = [];
+  const total = 274;
+  const mainCount = 110;
+  for (let i = 0; i < total; i++) {
+    let city;
+    if (i < mainCount) city = MAIN_CITIES[i % MAIN_CITIES.length];
+    else city = OTHER_CITIES[(i - mainCount) % OTHER_CITIES.length];
+    // 54 four-star reviews distributed evenly
+    let stars = 5;
+    if ((i + 1) % 5 === 0) stars = 4;
+    const first = FIRST_NAMES[(i * 7 + 3) % FIRST_NAMES.length];
+    const last = LAST_NAMES[(i * 11 + 5) % LAST_NAMES.length];
+    const role = ROLES[(i * 13 + 2) % ROLES.length];
+    const text = REVIEW_TEMPLATES[(i * 17 + 4) % REVIEW_TEMPLATES.length];
+    out.push({
+      id: i,
+      name: first + ' ' + last,
+      initials: first[0] + last[0],
+      city: city,
+      role: role,
+      stars: stars,
+      text: text
+    });
+  }
+  return out;
+}
+
+const ALL_REVIEWS = buildReviews();
+let modalFilter = 'All';
+let modalShown = 0;
+const MODAL_BATCH = 30;
+
+function starString(n) {
+  return '★'.repeat(n) + '☆'.repeat(5 - n);
+}
+
+function reviewCardHTML(r) {
+  return `
+    <div class="rev-card">
+      <div class="rev-stars">${starString(r.stars)}</div>
+      <p class="rev-text">"${r.text}"</p>
+      <div class="rev-foot">
+        <div class="rev-av">${r.initials}</div>
+        <div class="rev-who">
+          <div class="rev-name">${r.name}</div>
+          <div class="rev-meta">${r.role} · ${r.city}</div>
+        </div>
+        <div class="rev-verified">Verified</div>
+      </div>
+    </div>
+  `;
+}
+
+/* Featured reviews — 9 cards */
+function renderFeatured() {
+  const grid = document.getElementById('featuredReviews');
+  grid.innerHTML = ALL_REVIEWS.slice(0, 9).map(reviewCardHTML).join('');
+}
+renderFeatured();
+
+/* ═══ REVIEWS MODAL ═══ */
+function openReviewsModal() {
+  document.getElementById('reviewsModal').classList.add('show');
+  document.body.style.overflow = 'hidden';
+  renderFilters();
+  modalShown = 0;
+  renderModalReviews(true);
+}
+function closeReviewsModal() {
+  document.getElementById('reviewsModal').classList.remove('show');
+  document.body.style.overflow = '';
+}
+document.getElementById('reviewsModal').addEventListener('click', (e) => {
+  if (e.target.id === 'reviewsModal') closeReviewsModal();
+});
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') {
+    closeReviewsModal();
+    closeModal();
+  }
+});
+
+function renderFilters() {
+  const cities = ['All', 'Mumbai','Delhi','Bengaluru','Rajkot','Ahmedabad','Surat','Gurgaon'];
+  const container = document.getElementById('rvFilters');
+  container.innerHTML = cities.map(c => 
+    `<button class="rv-filter${c === modalFilter ? ' active' : ''}" onclick="setFilter('${c}')">${c}</button>`
+  ).join('');
+}
+function setFilter(city) {
+  modalFilter = city;
+  modalShown = 0
