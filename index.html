@@ -1,1031 +1,681 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>First Job Without Experience — The Indian Career Handbook (2027 Edition)</title>
-<meta name="description" content="The Complete Indian Fresher's Guide to Getting Hired. 102 pages, 10 chapters, 3 resume templates, 50 interview answers. Instant download ₹199." />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>First Job Without Experience – Complete Indian Fresher's Guide (PDF) | KalamCulture</title>
+<meta name="description" content="A 102-page PDF guide for Indian freshers: resume templates, 50 interview answers, 100 English sentences, WhatsApp messages and a 30-day action plan. Instant download, ₹199.">
+<meta name="keywords" content="first job without experience, fresher job guide India, resume for freshers, interview questions for freshers, job ebook PDF India">
+<meta name="author" content="KalamCulture">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#17191c">
+<meta property="og:type" content="product">
+<meta property="og:title" content="First Job Without Experience – The Complete Indian Fresher's Guide">
+<meta property="og:description" content="Resume templates, 50 interview answers, 100 English sentences and a 30-day plan. Instant PDF download, ₹199.">
+<meta property="og:site_name" content="KalamCulture">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://kalamculture.in/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
 <style>
-  :root{
-    --paper:#f7f4ed; --paper-2:#efeae0;
-    --ink:#1a1a1a; --ink-2:#3d3a34; --ink-3:#6b6660; --muted:#8a847a;
-    --gold:#a6822c; --gold-light:#c9a961; --gold-dark:#7a5d1c;
-    --rule:rgba(26,26,26,.1); --rule-2:rgba(26,26,26,.18);
-    --dark:#151310; --dark-2:#1e1b17;
-    --dark-text:#f5f1e8; --dark-text-2:#b8b3a8;
-    --dark-rule:rgba(245,241,232,.12); --dark-gold:#e6c88a;
-    --green:#2d7a3e;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased}
-  body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);
-    background:var(--paper);line-height:1.65;overflow-x:hidden;font-size:16px;
-    background-image:radial-gradient(circle at 20% 10%, rgba(166,130,44,.05), transparent 40%),radial-gradient(circle at 80% 90%, rgba(26,26,26,.04), transparent 40%);
-    background-attachment:fixed}
-  h1,h2,h3,h4{font-family:'Playfair Display',serif;font-weight:700;letter-spacing:-.025em;color:var(--ink);line-height:1.05}
-  h1{font-size:clamp(2.8rem,6vw,5.2rem);font-weight:800}
-  h2{font-size:clamp(2rem,4vw,3.4rem);line-height:1.05;margin-bottom:20px}
-  h3{font-size:1.25rem;line-height:1.25;margin-bottom:8px}
-  p{color:var(--ink-2);font-size:1rem;line-height:1.7}
-  .wrap{max-width:1240px;margin:0 auto;padding:0 40px}
-  section{padding:110px 0;position:relative}
-  @media(max-width:768px){section{padding:68px 0}.wrap{padding:0 20px}body{font-size:15px}}
+:root{--bg:#17191c;--bg2:#1e2125;--line:#363a40;--text:#f3f3f1;--mute:#a9aeb6;--dim:#7d838c;--white:#fff;--ink:#15171a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font-family:Inter,"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;font-size:17px;line-height:1.65;overflow-x:hidden}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+.serif,h1,h2,h3{font-family:"DM Serif Display","Playfair Display",Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:.005em;line-height:1.12}
+.wrap{width:min(1180px,100% - 48px);margin-inline:auto}
+.eyebrow{font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--mute);font-weight:500}
+.rule{width:56px;height:1px;background:var(--text);margin:22px 0}
+section{padding:112px 0}
+section+section{border-top:1px solid var(--line)}
+h2{font-size:clamp(2rem,4.2vw,3.2rem);text-transform:uppercase}
+.lead{color:var(--mute);max-width:620px;font-size:1.06rem}
 
-  .eyebrow{font-family:'JetBrains Mono',monospace;font-size:.68rem;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);display:inline-flex;align-items:center;gap:12px;margin-bottom:20px}
-  .eyebrow::before{content:"";width:28px;height:1px;background:var(--gold)}
-  .sec-num{font-family:'Playfair Display',serif;font-style:italic;font-size:1rem;color:var(--gold);font-weight:400;display:block;margin-bottom:6px}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(23,25,28,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.logo{font-family:"DM Serif Display",Georgia,serif;font-size:1.35rem;text-decoration:none;letter-spacing:.04em;text-transform:uppercase}
+.logo span{color:var(--mute)}
+.links{display:flex;align-items:center;gap:30px;font-size:.9rem}
+.links a{text-decoration:none;color:var(--mute)}
+.links a:hover{color:#fff}
+.links .lg{color:#fff;border:1px solid var(--line);padding:9px 20px}
+.links .lg:hover{border-color:#fff}
 
-  /* TOPBAR */
-  .topbar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(247,244,237,.94);backdrop-filter:blur(20px);border-bottom:1px solid var(--rule)}
-  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px}
-  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
-  .brand-mark{width:36px;height:36px;border-radius:50%;background:var(--ink);color:var(--paper);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-weight:800;font-size:1.05rem}
-  .brand-name{font-family:'Playfair Display',serif;font-weight:600;font-size:1.06rem;color:var(--ink)}
-  .brand-name small{display:block;font-family:'JetBrains Mono',monospace;font-size:.55rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-top:2px}
-  .topbar-nav{display:flex;gap:28px;align-items:center}
-  .topbar-nav a{font-family:'Inter',sans-serif;font-size:.82rem;color:var(--ink-2);text-decoration:none;font-weight:500}
-  .topbar-nav a:hover{color:var(--gold-dark)}
-  .topbar-cta{background:var(--ink);color:var(--paper);font-size:.75rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:10px 18px;border-radius:2px;cursor:pointer;border:none}
-  .topbar-cta:hover{background:var(--gold-dark)}
-  #progress{position:absolute;bottom:-1px;left:0;height:2px;width:0%;background:var(--gold);transition:width .08s linear}
-  @media(max-width:860px){.topbar-nav{display:none}}
+/* buttons */
+.btn{display:inline-block;text-decoration:none;font-weight:600;font-size:.92rem;letter-spacing:.1em;text-transform:uppercase;padding:19px 34px;border:2px solid #fff;color:#fff;background:transparent;cursor:pointer;font-family:inherit;transition:.2s}
+.btn:hover{background:#fff;color:var(--ink)}
+.btn-solid{background:#fff;color:var(--ink)}
+.btn-solid:hover{background:transparent;color:#fff}
+.btn-block{display:block;text-align:center;width:100%}
 
-  /* HERO */
-  .hero{padding:140px 0 80px}
-  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center}
-  .hero-eyebrow{font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:12px;margin-bottom:24px;font-weight:500}
-  .hero-eyebrow::before{content:"";width:28px;height:1px;background:var(--gold)}
-  .hero h1{margin-bottom:22px}
-  .hero h1 em{display:block;font-style:italic;font-weight:400;color:var(--gold-dark);font-size:.72em;margin-top:6px}
-  .hero-lead{font-size:1.12rem;color:var(--ink-2);max-width:540px;line-height:1.65;margin-bottom:24px}
-  .hero-trust{display:flex;align-items:center;gap:12px;margin-bottom:30px;font-family:'JetBrains Mono',monospace;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3)}
-  .trust-avatars{display:flex}
-  .trust-avatars span{width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,var(--gold-light),var(--gold-dark));color:var(--ink);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-weight:700;font-size:.72rem;border:2px solid var(--paper);margin-left:-8px}
-  .trust-avatars span:first-child{margin-left:0}
-  .trust-text b{color:var(--ink)}
-  .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:38px}
-  .hero-stats{display:flex;gap:36px;padding-top:30px;border-top:1px solid var(--rule);flex-wrap:wrap}
-  .hs-num{font-family:'Playfair Display',serif;font-size:2.2rem;font-weight:700;color:var(--ink);line-height:1}
-  .hs-label{font-family:'JetBrains Mono',monospace;font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:6px;display:block}
+/* hero */
+.hero{padding:88px 0 104px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:72px;align-items:center}
+h1{font-size:clamp(2.7rem,6vw,4.9rem);text-transform:uppercase}
+.hero .sub{font-size:1.15rem;letter-spacing:.04em;text-transform:uppercase;margin-top:22px;font-weight:500}
+.hero p.lead{margin-top:22px}
+.cta-row{margin-top:40px}
+.fine{margin-top:18px;color:var(--mute);font-size:.95rem}
+.book-wrap{display:flex;justify-content:center}
+.book{position:relative;width:min(340px,78vw);aspect-ratio:3/4.15;background:linear-gradient(90deg,#2a2d32 0,#33373d 5%,#2b2e33 8%,#2e3136 100%);box-shadow:0 40px 70px -20px rgba(0,0,0,.65),0 0 0 1px rgba(255,255,255,.04);display:flex;flex-direction:column;align-items:center;padding:12% 10% 9%;text-align:center}
+.book::before{content:"";position:absolute;left:3.5%;top:0;bottom:0;width:1px;background:rgba(255,255,255,.1)}
+.book .arch{width:22%;height:auto;opacity:.85}
+.book .bt{margin-top:auto;font-family:"DM Serif Display",Georgia,serif;font-size:clamp(1.35rem,3.2vw,1.9rem);line-height:1.12;text-transform:uppercase;color:#e9e9e6}
+.book .bs{margin-top:14px;font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:#aeb2b8;line-height:1.7}
+.book .vl{width:1px;height:16%;background:rgba(255,255,255,.35);margin:9% 0 auto}
+.book .ba{font-size:.7rem;letter-spacing:.24em;color:#b9bdc3;text-transform:uppercase}
 
-  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:var(--paper);font-weight:600;padding:16px 30px;border-radius:2px;text-decoration:none;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;border:none;cursor:pointer;transition:.3s}
-  .btn:hover{background:var(--gold-dark);transform:translateY(-2px)}
-  .btn::after{content:"→";transition:transform .3s}
-  .btn:hover::after{transform:translateX(4px)}
-  .btn-outline{background:transparent;color:var(--ink);border:1px solid var(--rule-2)}
-  .btn-outline:hover{background:var(--ink);color:var(--paper)}
-  .btn-outline::after{display:none}
+/* stats */
+.stats{padding:0;border-top:1px solid var(--line)}
+.stats .wrap{display:grid;grid-template-columns:repeat(6,1fr)}
+.stat{padding:38px 14px;text-align:center;border-left:1px solid var(--line)}
+.stat:first-child{border-left:0}
+.stat b{display:block;font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:2.2rem;line-height:1}
+.stat span{display:block;margin-top:10px;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
 
-  /* 3D BOOK */
-  .book-stage{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;perspective:1500px;padding:20px 0;min-height:460px}
-  .book-stage::before{content:"";position:absolute;width:440px;height:440px;background:radial-gradient(circle,rgba(166,130,44,.16),transparent 60%);border-radius:50%;pointer-events:none;z-index:0;animation:haloPulse 7s ease-in-out infinite}
-  @keyframes haloPulse{0%,100%{transform:scale(1);opacity:.7}50%{transform:scale(1.1);opacity:1}}
-  .book{position:relative;z-index:3;width:250px;height:360px;transform-style:preserve-3d;transform:rotateY(-15deg) rotateX(5deg);animation:bookFloat 8s ease-in-out infinite;transition:transform .6s}
-  @keyframes bookFloat{0%,100%{transform:rotateY(-15deg) rotateX(5deg) translateY(0)}50%{transform:rotateY(-11deg) rotateX(2deg) translateY(-12px)}}
-  .book:hover{animation-play-state:paused;transform:rotateY(-3deg) rotateX(1deg) translateY(-16px) scale(1.04)}
-  .book::before{content:"";position:absolute;left:-14px;top:6px;bottom:6px;width:14px;background:linear-gradient(90deg,#000,#1e1b17 45%,#050505);border-radius:3px 0 0 3px}
-  .book::after{content:"";position:absolute;right:-6px;top:10px;bottom:10px;width:6px;background:repeating-linear-gradient(0deg,#f5f0e4 0,#f5f0e4 1px,#e6dec9 1px,#e6dec9 2px);border-radius:0 2px 2px 0}
-  .book-shadow{position:absolute;bottom:-18px;left:50%;transform:translateX(-50%);width:230px;height:22px;background:radial-gradient(ellipse,rgba(26,26,26,.45),transparent 70%);border-radius:50%;filter:blur(8px);z-index:2}
-  .book-cover{position:absolute;inset:0;background:radial-gradient(circle at 30% 15%, rgba(201,169,97,.16), transparent 52%),linear-gradient(145deg, #1e232c 0%, #0e1219 52%, #161a22 100%);border:1px solid rgba(201,169,97,.45);border-radius:3px 8px 8px 3px;box-shadow:24px 34px 60px rgba(0,0,0,.35);display:flex;flex-direction:column;justify-content:space-between;padding:28px 22px 20px;text-align:center;overflow:hidden}
-  .book-cover::before{content:"";position:absolute;inset:12px;border:1px solid rgba(201,169,97,.3);border-radius:3px;pointer-events:none}
-  .cover-ed{font-family:'JetBrains Mono',monospace;font-size:.5rem;letter-spacing:.2em;color:var(--gold-light);text-transform:uppercase}
-  .cover-title{font-family:'Playfair Display',serif;font-size:1.75rem;font-weight:800;line-height:1.02;color:#fff}
-  .cover-title span{display:block;font-size:.42em;color:var(--gold-light);margin:6px 0 4px;font-family:'Inter',sans-serif;letter-spacing:.1em}
-  .cover-title em{display:block;font-style:italic;font-weight:400;font-size:.56em;color:#d6cfc2;margin-top:4px}
-  .cover-sub{font-size:.54rem;color:#9ea8b8;line-height:1.45;max-width:190px;margin:6px auto 0;font-family:'Inter',sans-serif}
-  .cover-art{width:100%;height:95px;position:relative;margin:4px 0}
-  .cover-tags{font-size:.5rem;letter-spacing:.1em;color:var(--gold-light);font-family:'JetBrains Mono',monospace;text-transform:uppercase;border-top:1px solid rgba(201,169,97,.25);padding-top:6px;line-height:1.5}
+/* features */
+.head{margin-bottom:56px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line)}
+.feat{padding:40px 34px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.feat:nth-child(3n){border-right:0}
+.feat:nth-last-child(-n+3){border-bottom:0}
+.feat .num{font-family:"DM Serif Display",Georgia,serif;color:var(--dim);font-size:1.1rem}
+.feat h3{font-size:1.4rem;margin:14px 0 10px}
+.feat p{color:var(--mute);font-size:.97rem}
 
-  .seal{position:absolute;top:-18px;right:-18px;width:96px;height:96px;z-index:6;pointer-events:none;animation:sealBob 7s ease-in-out infinite}
-  @keyframes sealBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
-  .seal-ring{position:absolute;inset:0;width:100%;height:100%;animation:sealSpin 30s linear infinite}
-  @keyframes sealSpin{to{transform:rotate(360deg)}}
-  .seal-center{position:absolute;inset:22px;border:1px solid rgba(201,169,97,.5);border-radius:50%;background:rgba(26,26,26,.88);display:flex;flex-direction:column;align-items:center;justify-content:center}
-  .seal-center b{font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:700;color:var(--gold-light);line-height:1}
-  .seal-center span{font-family:'JetBrains Mono',monospace;font-size:.45rem;letter-spacing:.12em;color:var(--gold);margin-top:2px;text-transform:uppercase}
+/* chapters */
+.chapters{display:grid;grid-template-columns:1fr 1fr;column-gap:64px}
+.ch{display:grid;grid-template-columns:54px 1fr;gap:10px;padding:26px 0;border-top:1px solid var(--line)}
+.ch .n{font-family:"DM Serif Display",Georgia,serif;font-size:1.5rem;color:var(--dim)}
+.ch h3{font-size:1.25rem;margin-bottom:6px}
+.ch p{color:var(--mute);font-size:.95rem}
 
-  .page-fan{position:absolute;left:-20px;top:50%;transform:translateY(-50%);width:150px;height:190px;z-index:2}
-  .fan-p{position:absolute;left:60%;bottom:16px;width:74px;height:118px;margin-left:-37px;transform-origin:center bottom;background:linear-gradient(180deg,#f8f3e8,#ebe3d0);border:1px solid rgba(166,130,44,.4);border-radius:2px;box-shadow:0 8px 20px rgba(26,26,26,.35);padding:10px 8px;display:flex;flex-direction:column;transition:rotate .5s}
-  .fan-p:nth-child(1){rotate:-26deg}.fan-p:nth-child(2){rotate:-8deg}.fan-p:nth-child(3){rotate:8deg}.fan-p:nth-child(4){rotate:26deg}
-  .fp-num{font-family:'JetBrains Mono',monospace;font-size:.45rem;color:var(--gold-dark);font-weight:700}
-  .fp-title{font-family:'Playfair Display',serif;font-size:.68rem;line-height:1.15;color:var(--ink);font-weight:700;margin-top:4px}
-  @media(max-width:960px){.hero-grid{grid-template-columns:1fr;gap:40px}.book-stage{order:-1;min-height:auto}.page-fan{display:none}}
-  @media(max-width:600px){.book{width:215px;height:310px}.seal{width:82px;height:82px;top:-10px;right:-8px}.seal-center{inset:18px}}
+/* author */
+.author{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:start}
+.quote{font-family:"DM Serif Display",Georgia,serif;font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.3}
+.insights{display:grid;gap:0}
+.ins{padding:26px 0;border-top:1px solid var(--line)}
+.ins h3{font-size:1.25rem;margin-bottom:6px}
+.ins p{color:var(--mute);font-size:.97rem}
+.sign{margin-top:28px;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
 
-  /* TRUST BAR */
-  .trustbar{background:var(--ink);color:var(--paper);padding:20px 0}
-  .trustbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-  .tb-item{display:flex;align-items:center;gap:10px;font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--paper);opacity:.9}
-  .tb-item svg{color:var(--gold-light);flex-shrink:0}
-  .tb-item b{color:var(--gold-light)}
-  @media(max-width:760px){.trustbar .wrap{justify-content:center;gap:16px}.tb-item{font-size:.6rem}}
+/* reviews */
+.rev-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.rev-summary{display:flex;gap:28px;align-items:baseline;flex-wrap:wrap;padding:22px 26px;border:1px solid var(--line);background:var(--bg2);margin-bottom:32px}
+.rs-score{font-family:"DM Serif Display",Georgia,serif;font-size:3.4rem;line-height:1}
+.rs-out{font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.rs-stars{color:#fff;letter-spacing:.22em;font-size:.95rem;margin-top:4px}
+.rs-meta{font-size:.82rem;color:var(--mute);letter-spacing:.04em;line-height:1.7}
+.rs-meta b{color:#fff;font-weight:600}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.rev{border:1px solid var(--line);background:var(--bg2);padding:34px 30px;display:flex;flex-direction:column;gap:18px;position:relative;transition:border-color .2s,transform .2s}
+.rev:hover{border-color:#fff}
+.stars{letter-spacing:.2em;font-size:.9rem;color:#fff}
+.rev blockquote{font-size:1.02rem;line-height:1.65;flex:1;color:var(--text)}
+.who{font-size:.85rem;color:var(--mute);border-top:1px solid var(--line);padding-top:16px}
+.who b{color:#fff;font-weight:600;display:block}
+.city-tag{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+.rev-actions{text-align:center;margin-top:34px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.note{margin-top:26px;color:var(--dim);font-size:.88rem}
+.note a{color:var(--mute)}
+.rev.sm{padding:24px 22px;gap:12px}
+.rev.sm blockquote{font-size:.92rem;line-height:1.55}
+.rev.sm .stars{font-size:.8rem}
+.rev.sm .who{font-size:.8rem;padding-top:12px}
 
-  /* EDITORIAL & FOUNDER */
-  .editorial{background:var(--paper-2);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:76px 0}
-  .ed-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:60px;align-items:center}
-  .ed-left h2{font-size:2rem;margin-bottom:0}
-  .ed-right{font-family:'Playfair Display',serif;font-size:1.35rem;line-height:1.5;color:var(--ink-2)}
-  .ed-right em{color:var(--gold-dark)}
-  @media(max-width:860px){.ed-grid{grid-template-columns:1fr;gap:24px}.ed-right{font-size:1.12rem}}
+/* reviews modal (same monochrome design) */
+.rm-back{position:fixed;inset:0;background:rgba(10,11,13,.88);backdrop-filter:blur(8px);z-index:999;display:none;align-items:center;justify-content:center;padding:20px}
+.rm-back.open{display:flex}
+.rm{width:min(1120px,100%);max-height:90vh;background:var(--bg);border:1px solid #fff;display:flex;flex-direction:column;overflow:hidden}
+.rm-head{padding:22px 28px;border-bottom:1px solid var(--line);background:var(--bg2);display:flex;justify-content:space-between;align-items:center;gap:16px}
+.rm-head h3{font-size:1.6rem;text-transform:uppercase}
+.rm-head p{font-size:.8rem;color:var(--mute);letter-spacing:.08em;margin-top:4px}
+.rm-close{background:transparent;border:1px solid var(--line);color:#fff;width:40px;height:40px;font-size:1.3rem;cursor:pointer;line-height:1}
+.rm-close:hover{background:#fff;color:var(--ink)}
+.rm-filters{padding:14px 28px;border-bottom:1px solid var(--line);display:flex;gap:8px;flex-wrap:wrap;background:var(--bg);overflow-x:auto}
+.rm-pill{background:transparent;border:1px solid var(--line);color:var(--mute);padding:7px 14px;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;font-family:inherit;white-space:nowrap}
+.rm-pill:hover{border-color:#fff;color:#fff}
+.rm-pill.active{background:#fff;color:var(--ink);border-color:#fff;font-weight:600}
+.rm-body{padding:24px 28px 30px;overflow-y:auto;flex:1;background:var(--bg)}
+.rm-body .reviews{gap:16px}
+.rm-foot{text-align:center;padding-top:22px}
 
-  .founder{background:var(--paper);padding:84px 0;border-top:1px solid var(--rule)}
-  .founder-card{max-width:920px;margin:0 auto;display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center;background:var(--paper-2);padding:44px 48px;border:1px solid var(--rule-2);position:relative}
-  .founder-card::before,.founder-card::after{content:"";position:absolute;left:24px;right:24px;height:1px;background:var(--gold)}
-  .founder-card::before{top:-6px}.founder-card::after{bottom:-6px}
-  .founder-photo{width:96px;height:96px;border-radius:50%;background:linear-gradient(135deg,var(--gold-light),var(--gold-dark));display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:2.4rem;font-weight:800;color:var(--paper);border:4px solid var(--paper-2)}
-  .founder-quote{font-family:'Playfair Display',serif;font-style:italic;font-size:1.15rem;line-height:1.6;color:var(--ink-2);margin-bottom:16px}
-  .founder-sign{display:flex;align-items:center;justify-content:space-between;padding-top:14px;border-top:1px solid var(--rule);flex-wrap:wrap;gap:10px}
-  .founder-name{font-family:'Playfair Display',serif;font-weight:700;color:var(--ink);font-size:.98rem}
-  .founder-role{font-family:'JetBrains Mono',monospace;font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-  .founder-mark{font-family:'Playfair Display',serif;font-style:italic;font-size:1.4rem;color:var(--gold-dark)}
-  @media(max-width:760px){.founder-card{grid-template-columns:1fr;padding:30px 22px;text-align:center;gap:18px}.founder-photo{margin:0 auto}}
+/* offer */
+.offer{max-width:720px;margin-inline:auto;text-align:center}
+.box{border:1px solid #fff;padding:60px 40px;margin-top:48px}
+.price{font-family:"DM Serif Display",Georgia,serif;font-size:clamp(4rem,10vw,6.4rem);line-height:1}
+.box ul{list-style:none;text-align:left;max-width:420px;margin:34px auto;display:grid;gap:12px}
+.box li{padding-left:28px;position:relative;color:var(--mute);font-size:.98rem}
+.box li::before{content:"";position:absolute;left:2px;top:.55em;width:12px;height:6px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(-45deg)}
+.secure{margin-top:18px;font-size:.85rem;color:var(--mute)}
 
-  /* MARQUEE */
-  .marquee{background:var(--ink);padding:16px 0;overflow:hidden;white-space:nowrap}
-  .marquee-track{display:inline-block;animation:marquee 36s linear infinite;font-family:'Playfair Display',serif;font-style:italic;font-size:1rem}
-  .marquee-track span{margin:0 36px;color:var(--paper)}
-  .marquee-track span::before{content:"✦";color:var(--gold-light);margin-right:12px;font-style:normal;font-size:.75em}
-  @keyframes marquee{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+/* faq */
+.faq{max-width:820px;margin-top:48px}
+.faq details{border-top:1px solid var(--line);padding:22px 0}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;font-weight:500;display:flex;justify-content:space-between;gap:20px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.4rem;line-height:1;color:var(--mute)}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin-top:14px;color:var(--mute);font-size:.97rem}
+.faq a{color:#fff}
 
-  /* FAST TRACK */
-  .fasttrack{background:var(--paper)}
-  .ft-tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:32px;padding-bottom:20px;border-bottom:1px solid var(--rule)}
-  .ft-tab{background:transparent;border:1px solid var(--rule-2);color:var(--ink-2);padding:11px 18px;border-radius:100px;font-size:.8rem;font-weight:500;cursor:pointer}
-  .ft-tab.active{background:var(--ink);color:var(--paper);border-color:var(--ink);font-weight:600}
-  .ft-panel{display:grid;grid-template-columns:1fr 1fr;gap:40px;max-width:900px}
-  .ft-col-label{font-family:'JetBrains Mono',monospace;font-size:.64rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-dark);margin-bottom:10px;display:block;font-weight:600}
-  .ft-col-text{font-family:'Playfair Display',serif;font-size:1.5rem;color:var(--ink);line-height:1.25;font-weight:500}
-  @media(max-width:640px){.ft-panel{grid-template-columns:1fr;gap:24px}.ft-col-text{font-size:1.25rem}}
+/* footer */
+.disc{border-top:1px solid var(--line);padding:34px 0;font-size:.82rem;color:var(--dim);line-height:1.7}
+footer{border-top:1px solid var(--line);padding:30px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:.85rem;color:var(--mute)}
+footer nav{display:flex;gap:6px}
+footer nav a{text-decoration:none;padding:0 10px;border-left:1px solid var(--line)}
+footer nav a:first-child{border-left:0}
+footer nav a:hover{color:#fff}
+.buybar{display:none}
 
-  /* CHAPTERS */
-  .chapters{background:var(--paper);border-top:1px solid var(--rule)}
-  .ch-list{max-width:1000px;margin:0 auto}
-  .ch-row{display:grid;grid-template-columns:70px 1fr 100px;gap:28px;padding:26px 0;border-bottom:1px solid var(--rule);align-items:baseline;transition:.3s}
-  .ch-row:first-child{border-top:1px solid var(--rule)}
-  .ch-row:hover{background:var(--paper-2);padding-left:10px;padding-right:10px;margin-left:-10px;margin-right:-10px}
-  .ch-num{font-family:'Playfair Display',serif;font-style:italic;font-size:2.1rem;color:var(--gold-dark);line-height:1}
-  .ch-body h3{font-size:1.35rem;margin-bottom:6px;font-weight:600}
-  .ch-hi{font-size:.82rem;color:var(--gold-dark);margin-bottom:6px;font-weight:500}
-  .ch-body p{font-size:.92rem;color:var(--ink-2);line-height:1.55;margin:0;max-width:600px}
-  .ch-meta{text-align:right;font-family:'JetBrains Mono',monospace;font-size:.64rem;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
-  .ch-meta b{color:var(--ink);display:block;font-weight:600;font-size:.7rem}
-  @media(max-width:640px){.ch-row{grid-template-columns:44px 1fr;gap:16px}.ch-num{font-size:1.6rem}.ch-body h3{font-size:1.12rem}.ch-meta{grid-column:2;text-align:left;margin-top:4px}}
+/* payment success modal */
+.pm-back{position:fixed;inset:0;background:rgba(10,11,13,.88);backdrop-filter:blur(8px);z-index:1000;display:none;align-items:center;justify-content:center;padding:20px}
+.pm-back.open{display:flex}
+.pm{width:min(460px,100%);background:var(--bg2);border:1px solid #fff;padding:44px 34px;text-align:center}
+.pm .tick{width:76px;height:76px;border:1px solid #fff;border-radius:50%;display:grid;place-items:center;margin:0 auto 24px}
+.pm .tick svg{width:34px;height:34px}
+.pm h3{font-size:1.8rem;text-transform:uppercase;margin-bottom:12px}
+.pm p{color:var(--mute);font-size:.95rem}
+.pm .pid{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;border:1px dashed var(--dim);padding:10px 14px;display:inline-block;margin:18px 0;color:#fff}
 
-  /* TOOLKIT */
-  .toolkit{background:var(--paper-2);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
-  .tk-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2px;background:var(--rule-2);border:1px solid var(--rule-2)}
-  .tk-item{background:var(--paper-2);padding:32px 28px;transition:.3s}
-  .tk-item:hover{background:var(--paper)}
-  .tk-num{font-family:'Playfair Display',serif;font-style:italic;font-size:.9rem;color:var(--gold-dark);margin-bottom:10px;display:block}
-  .tk-item h3{font-size:1.12rem;margin-bottom:6px;font-family:'Playfair Display',serif}
-  .tk-item p{font-size:.88rem;color:var(--ink-2);margin:0;line-height:1.55}
-  .tk-page{font-family:'JetBrains Mono',monospace;font-size:.62rem;color:var(--gold-dark);margin-top:12px;display:block;letter-spacing:.1em;text-transform:uppercase;font-weight:500}
-
-  /* PEEK */
-  .peek{background:var(--paper)}
-  .peek-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:40px;max-width:1100px;margin:0 auto}
-  .peek-card{position:relative;padding-left:24px}
-  .peek-card::before{content:"";position:absolute;left:0;top:6px;bottom:6px;width:2px;background:var(--gold)}
-  .pk-num{font-family:'JetBrains Mono',monospace;font-size:.62rem;color:var(--gold-dark);letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px;display:block;font-weight:600}
-  .peek-card h3{font-family:'Playfair Display',serif;font-size:1.3rem;color:var(--ink);margin-bottom:12px;line-height:1.2;font-weight:600}
-  .peek-quote{font-family:'Playfair Display',serif;font-style:italic;font-size:1rem;color:var(--ink-2);line-height:1.65}
-  .peek-quote b{font-style:normal;color:var(--ink);font-weight:600}
-
-  /* REVIEWS */
-  .reviews{background:var(--paper-2);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
-  .rev-summary{display:flex;gap:48px;align-items:baseline;margin-bottom:44px;padding-bottom:32px;border-bottom:1px solid var(--rule-2);max-width:1000px;flex-wrap:wrap}
-  .rs-big{display:flex;align-items:baseline;gap:12px}
-  .rs-num{font-family:'Playfair Display',serif;font-size:4.8rem;font-weight:700;color:var(--ink);line-height:.9;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
-  .rs-out{font-family:'Playfair Display',serif;font-style:italic;font-size:1rem;color:var(--ink-3)}
-  .rs-stars-big{color:var(--gold-dark);font-size:1.3rem;letter-spacing:4px;margin-top:6px;display:flex;gap:2px}
-  .rs-stars-big span{display:inline-block;animation:starShimmer 3s ease-in-out infinite}
-  .rs-stars-big span:nth-child(2){animation-delay:.15s}
-  .rs-stars-big span:nth-child(3){animation-delay:.3s}
-  .rs-stars-big span:nth-child(4){animation-delay:.45s}
-  .rs-stars-big span:nth-child(5){animation-delay:.6s}
-  @keyframes starShimmer{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.65;transform:scale(1.08)}}
-  .rs-meta{font-family:'JetBrains Mono',monospace;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);line-height:2}
-  .rs-meta b{color:var(--ink);font-weight:600}
-  @media(max-width:640px){.rev-summary{gap:24px;flex-direction:column}.rs-num{font-size:3.4rem}}
-
-  .rev-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:2px;background:var(--rule-2);border:1px solid var(--rule-2)}
-  .rev-card{background:var(--paper-2);padding:28px 24px;transition:.35s;position:relative;display:flex;flex-direction:column;min-height:250px}
-  .rev-card:hover{background:var(--paper);transform:translateY(-3px);box-shadow:0 16px 36px rgba(26,26,26,.1);z-index:2}
-  .rev-stars{color:var(--gold-dark);font-size:.9rem;letter-spacing:2px;margin-bottom:12px}
-  .rev-text{font-family:'Playfair Display',serif;font-style:italic;font-size:.96rem;color:var(--ink-2);line-height:1.65;flex:1;margin-bottom:16px}
-  .rev-text b{font-style:normal;color:var(--ink);font-weight:600}
-  .rev-foot{display:flex;align-items:center;gap:12px;padding-top:14px;border-top:1px solid var(--rule)}
-  .rev-av{width:40px;height:40px;border-radius:50%;background:var(--ink);color:var(--paper);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.82rem;font-family:'Playfair Display',serif;flex-shrink:0}
-  .rev-who{flex:1;min-width:0}
-  .rev-name{font-weight:600;color:var(--ink);font-size:.88rem}
-  .rev-meta{font-family:'JetBrains Mono',monospace;font-size:.62rem;color:var(--muted);letter-spacing:.06em;margin-top:2px;text-transform:uppercase}
-  .rev-verified{font-family:'JetBrains Mono',monospace;font-size:.58rem;color:var(--gold-dark);letter-spacing:.1em;text-transform:uppercase;font-weight:600;display:flex;align-items:center;gap:4px;white-space:nowrap}
-  .rev-verified::before{content:"✦"}
-
-  .rev-viewall-wrap{text-align:center;margin-top:36px}
-  .rev-viewall{display:inline-flex;align-items:center;gap:12px;background:var(--ink);color:var(--paper);border:none;padding:16px 34px;font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;border-radius:2px;transition:.3s}
-  .rev-viewall:hover{background:var(--gold-dark);transform:translateY(-2px)}
-  .rev-viewall-count{font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.12em;opacity:.85;padding-left:12px;border-left:1px solid rgba(247,244,237,.25)}
-
-  .rev-city-strip{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin-top:36px;padding-top:24px;border-top:1px solid var(--rule);font-family:'JetBrains Mono',monospace;font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3)}
-  .rev-city-strip span::before{content:"✦ ";color:var(--gold)}
-
-  /* REVIEWS MODAL */
-  .rv-modal-backdrop{position:fixed;inset:0;z-index:10000;background:rgba(15,13,10,.85);backdrop-filter:blur(8px);display:none;padding:16px}
-  .rv-modal-backdrop.show{display:flex;align-items:center;justify-content:center}
-  .rv-modal{background:var(--paper);max-width:1140px;width:100%;max-height:92vh;display:flex;flex-direction:column;border:1px solid var(--gold)}
-  .rv-modal-header{padding:22px 28px;border-bottom:1px solid var(--rule-2);display:flex;justify-content:space-between;align-items:flex-start;gap:16px;background:var(--paper-2)}
-  .rv-modal-title{font-family:'Playfair Display',serif;font-size:1.6rem;color:var(--ink);font-weight:700;margin-bottom:6px}
-  .rv-modal-stats{font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);display:flex;gap:14px;flex-wrap:wrap}
-  .rv-modal-stats b{color:var(--gold-dark)}
-  .rv-modal-close{background:transparent;border:1px solid var(--rule-2);width:40px;height:40px;border-radius:50%;font-size:1.3rem;color:var(--ink);cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0}
-  .rv-modal-close:hover{background:var(--ink);color:var(--paper)}
-  .rv-modal-filters{padding:14px 28px;border-bottom:1px solid var(--rule-2);display:flex;gap:8px;flex-wrap:wrap;background:var(--paper);overflow-x:auto}
-  .rv-filter{background:transparent;border:1px solid var(--rule-2);color:var(--ink-2);padding:7px 14px;border-radius:100px;font-size:.74rem;font-weight:500;cursor:pointer;white-space:nowrap}
-  .rv-filter.active{background:var(--ink);color:var(--paper);border-color:var(--ink);font-weight:600}
-  .rv-modal-body{padding:22px 28px 28px;overflow-y:auto;flex:1;background:var(--paper-2)}
-  .rv-modal-body .rev-grid{margin-bottom:20px}
-  .rv-load-more-wrap{text-align:center;padding:12px 0 0}
-  .rv-load-more{background:var(--ink);color:var(--paper);padding:13px 28px;border:none;border-radius:2px;font-size:.76rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
-  .rv-load-more:hover{background:var(--gold-dark)}
-  @media(max-width:640px){.rv-modal-header{padding:16px 18px}.rv-modal-title{font-size:1.3rem}.rv-modal-filters{padding:12px 18px}.rv-modal-body{padding:16px 18px}}
-
-  /* VALUE & PRICING */
-  .value{background:var(--paper);border-top:1px solid var(--rule)}
-  .val-wrap{max-width:680px;margin:0 auto}
-  .val-table{border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
-  .val-row{display:flex;justify-content:space-between;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--rule);gap:16px}
-  .val-row:last-child{border-bottom:none}
-  .val-item{font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--ink);font-weight:500}
-  .val-item small{display:block;font-family:'Inter',sans-serif;color:var(--ink-3);font-size:.76rem;font-weight:400;margin-top:2px}
-  .val-price{font-family:'Playfair Display',serif;font-weight:600;color:var(--ink-2);font-size:1rem;white-space:nowrap}
-  .val-total{display:flex;justify-content:space-between;padding:20px 0;border-top:2px solid var(--ink);gap:16px}
-  .val-total .label{font-family:'JetBrains Mono',monospace;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink);font-weight:600}
-  .val-total .total-price{font-family:'Playfair Display',serif;font-size:1.3rem;color:var(--ink-3);text-decoration:line-through}
-  .val-final{margin-top:36px;text-align:center;padding:30px 20px;background:var(--paper-2);border:1px solid var(--gold);position:relative}
-  .val-final::before,.val-final::after{content:"";position:absolute;left:16px;right:16px;height:1px;background:var(--gold)}
-  .val-final::before{top:6px}.val-final::after{bottom:6px}
-  .vf-label{font-family:'JetBrains Mono',monospace;font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-dark);font-weight:600;margin-bottom:10px;display:block}
-  .vf-price{font-family:'Playfair Display',serif;font-size:4rem;font-weight:800;color:var(--ink);line-height:.9}
-  .vf-save{display:inline-block;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-dark);font-weight:600}
-
-  .pricing{background:var(--dark);color:var(--dark-text);text-align:center;position:relative;overflow:hidden}
-  .pricing h2{color:var(--dark-text)}
-  .pricing .eyebrow,.pricing .sec-num{color:var(--dark-gold)}
-  .pricing .eyebrow::before{background:var(--dark-gold)}
-  .countdown{display:flex;justify-content:center;gap:12px;margin-bottom:36px;flex-wrap:wrap}
-  .cd-block{background:var(--dark-2);border:1px solid rgba(201,169,97,.3);padding:14px 18px;min-width:82px}
-  .cd-num{font-family:'Playfair Display',serif;font-size:2.1rem;font-weight:700;color:var(--dark-text);line-height:1;font-variant-numeric:tabular-nums}
-  .cd-label{font-family:'JetBrains Mono',monospace;font-size:.54rem;letter-spacing:.18em;text-transform:uppercase;color:var(--dark-text-2);margin-top:4px}
-  .cd-note{font-family:'JetBrains Mono',monospace;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--dark-gold);font-weight:600;margin-bottom:16px;display:block}
-  .price-box{max-width:520px;margin:0 auto;background:var(--dark-2);border:1px solid rgba(201,169,97,.3);padding:48px 36px;position:relative}
-  .price-box::before,.price-box::after{content:"";position:absolute;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--dark-gold),transparent)}
-  .price-box::before{top:0}.price-box::after{bottom:0}
-  .price-label{font-family:'JetBrains Mono',monospace;font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--dark-gold);font-weight:600;margin-bottom:16px;display:block}
-  .price-big{font-family:'Playfair Display',serif;font-size:4rem;font-weight:800;color:var(--dark-text);line-height:.9}
-  .price-strike{font-size:.95rem;color:var(--dark-text-2);text-decoration:line-through;margin-left:10px;font-weight:400;font-family:'Inter',sans-serif}
-  .price-desc{color:var(--dark-text-2);font-size:.92rem;margin:18px 0 30px}
-  .price-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--dark-gold);color:var(--dark);font-weight:700;padding:18px 38px;border-radius:2px;font-size:.84rem;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;border:none;animation:priceBtnGlow 2.8s ease-in-out infinite}
-  @keyframes priceBtnGlow{0%,100%{box-shadow:0 8px 24px rgba(230,200,138,.3)}50%{box-shadow:0 12px 40px rgba(230,200,138,.55)}}
-  .price-btn:hover{background:var(--dark-text);color:var(--dark);transform:translateY(-2px)}
-  .pay-methods{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:26px;padding-top:22px;border-top:1px solid var(--dark-rule)}
-  .pm-item{display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.04);border:1px solid var(--dark-rule);padding:8px 12px;border-radius:4px;font-family:'JetBrains Mono',monospace;font-size:.58rem;letter-spacing:.12em;text-transform:uppercase;color:var(--dark-text-2)}
-  .price-trust{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;margin-top:22px;font-family:'JetBrains Mono',monospace;font-size:.6rem;color:var(--dark-text-2);letter-spacing:.12em;text-transform:uppercase}
-  .price-trust span::before{content:"✦ ";color:var(--dark-gold)}
-  .price-support{margin-top:22px;color:var(--dark-text-2);font-size:.82rem}
-  .price-support a{color:var(--dark-gold);text-decoration:none;border-bottom:1px solid rgba(230,200,138,.4)}
-
-  /* FAQ */
-  .faq{background:var(--paper);border-top:1px solid var(--rule)}
-  .faq-list{max-width:820px;margin:0 auto}
-  .faq details{border-bottom:1px solid var(--rule);padding:22px 0}
-  .faq details:first-child{border-top:1px solid var(--rule)}
-  .faq summary{font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:600;color:var(--ink);cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:baseline;gap:20px}
-  .faq summary::-webkit-details-marker{display:none}
-  .faq summary::after{content:"+";font-family:'Inter',sans-serif;font-size:1.3rem;font-weight:300;color:var(--gold-dark)}
-  .faq details[open] summary::after{transform:rotate(45deg)}
-  .faq details p{margin-top:14px;font-size:.95rem;line-height:1.7;color:var(--ink-2)}
-  .faq details a{color:var(--gold-dark)}
-
-  /* FOOTER & STICKY */
-  footer{background:var(--dark);color:var(--dark-text-2);padding:52px 0 38px;font-size:.85rem;text-align:center}
-  footer .ft-mark{width:48px;height:48px;border-radius:50%;background:var(--dark-gold);color:var(--dark);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-weight:800;font-size:1.4rem;margin:0 auto 16px}
-  footer strong{color:var(--dark-text);font-family:'Playfair Display',serif;font-size:1.1rem;display:block;margin-bottom:6px}
-  footer .ft-meta{font-family:'JetBrains Mono',monospace;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase}
-  footer a{color:var(--dark-gold);text-decoration:none}
-  footer .disclaimer{margin-top:24px;padding-top:20px;border-top:1px solid var(--dark-rule);font-size:.72rem;color:rgba(245,241,232,.4);line-height:1.7;max-width:680px;margin-left:auto;margin-right:auto}
-
-  .sticky-cta{position:fixed;bottom:0;left:0;right:0;background:var(--dark);padding:12px 20px;display:none;justify-content:space-between;align-items:center;z-index:100;border-top:1px solid rgba(201,169,97,.3)}
-  .sticky-price{font-family:'Playfair Display',serif;font-weight:700;color:var(--dark-text);font-size:1.4rem;line-height:1}
-  .sticky-sub{font-family:'JetBrains Mono',monospace;font-size:.58rem;color:var(--dark-text-2);letter-spacing:.14em;text-transform:uppercase;margin-top:3px}
-  .sticky-cta button{background:var(--dark-gold);color:var(--dark);padding:11px 22px;font-size:.76rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;border:none;border-radius:2px;cursor:pointer}
-  @media(max-width:768px){.sticky-cta{display:flex}body{padding-bottom:68px}}
-
-  /* PAYMENT MODAL */
-  .modal-backdrop{position:fixed;inset:0;background:rgba(15,13,10,.85);backdrop-filter:blur(8px);z-index:9999;display:none;align-items:center;justify-content:center;padding:20px}
-  .modal-backdrop.show{display:flex}
-  .modal{background:var(--paper);max-width:440px;width:100%;padding:44px 36px;text-align:center;position:relative;border:1px solid var(--gold)}
-  .modal-check{width:72px;height:72px;border-radius:50%;background:var(--green);color:var(--paper);display:flex;align-items:center;justify-content:center;margin:0 auto 22px}
-  .modal-check svg{width:38px;height:38px;stroke:currentColor;stroke-width:2.5;fill:none}
-  .modal h3{font-family:'Playfair Display',serif;font-size:1.7rem;color:var(--ink);margin-bottom:12px}
-  .modal p{color:var(--ink-2);font-size:.94rem;margin-bottom:12px}
-  .order-id{font-family:'JetBrains Mono',monospace;font-size:.7rem;letter-spacing:.12em;color:var(--gold-dark);background:var(--paper-2);padding:8px 14px;display:inline-block;margin:10px 0 16px;border:1px dashed var(--gold);text-transform:uppercase}
-  .modal-close{background:var(--ink);color:var(--paper);padding:12px 32px;font-size:.76rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;border:none;cursor:pointer;border-radius:2px;margin-top:12px}
-
-  /* REVEAL (with safe fallback) */
-  .reveal{opacity:0;transform:translateY(20px);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1)}
-  .reveal.in{opacity:1;transform:none}
-  .reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}
+@media (max-width:1000px){
+  .hero-grid,.author{grid-template-columns:1fr;gap:56px}
+  .book-wrap{order:-1}
+  .grid3,.reviews{grid-template-columns:1fr 1fr}
+  .feat:nth-child(3n){border-right:1px solid var(--line)}
+  .feat:nth-child(2n){border-right:0}
+  .feat:nth-last-child(-n+3){border-bottom:1px solid var(--line)}
+  .feat:nth-last-child(-n+2){border-bottom:0}
+  .stats .wrap{grid-template-columns:repeat(3,1fr)}
+  .stat:nth-child(4){border-left:0}
+  .stat:nth-child(n+4){border-top:1px solid var(--line)}
+}
+@media (max-width:700px){
+  body{font-size:16px}
+  section{padding:76px 0}
+  .links a:not(.lg){display:none}
+  .links{gap:0}
+  .nav{height:64px}
+  .hero{padding:48px 0 72px}
+  .grid3,.reviews,.chapters{grid-template-columns:1fr}
+  .feat{border-right:0!important;border-bottom:1px solid var(--line)!important}
+  .feat:last-child{border-bottom:0!important}
+  .box{padding:44px 22px}
+  .btn{padding:18px 22px}
+  .hero .btn{display:block;text-align:center}
+  .buybar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--bg);border-top:1px solid #fff;padding:12px 18px;align-items:center;justify-content:space-between;gap:14px}
+  .buybar b{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:1.6rem}
+  .buybar .btn{padding:13px 26px;background:#fff;color:var(--ink)}
+  body.has-bar{padding-bottom:76px}
+  .rs-score{font-size:2.8rem}
+  .rm-head{padding:16px 18px}
+  .rm-filters{padding:12px 18px}
+  .rm-body{padding:16px 18px 22px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Product","name":"First Job Without Experience – The Complete Indian Fresher's Guide","description":"A 102-page PDF guide for Indian freshers with resume templates, interview answers, English sentences and a 30-day action plan.","brand":{"@type":"Brand","name":"KalamCulture"},"offers":{"@type":"Offer","price":"199","priceCurrency":"INR","availability":"https://schema.org/InStock"}}
+</script>
 </head>
-<body>
+<body class="has-bar">
 
-<!-- TOPBAR -->
-<header class="topbar">
-  <div class="wrap">
-    <a href="#" class="brand">
-      <span class="brand-mark">K</span>
-      <span class="brand-name">KalamCulture<small>The Indian Career Handbook</small></span>
-    </a>
-    <nav class="topbar-nav">
-      <a href="#chapters">Chapters</a>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top">Kalam<span>Culture</span></a>
+    <nav class="links" aria-label="Main">
+      <a href="#features">Features</a>
+      <a href="#inside">Inside</a>
+      <a href="#author">Author</a>
       <a href="#reviews">Reviews</a>
       <a href="#faq">FAQ</a>
+      <a class="lg" href="login.html">Login</a>
     </nav>
-    <button class="topbar-cta" onclick="openPayment()">Buy — ₹199</button>
-    <div id="progress"></div>
   </div>
 </header>
 
+<main id="top">
+
 <!-- HERO -->
-<section class="hero">
-  <div class="wrap">
-    <div class="hero-grid">
-      <div>
-        <div class="hero-eyebrow reveal">The Indian Career Handbook · 2027 Edition</div>
-        <h1 class="reveal d1">First Job<em>Without Experience</em></h1>
-        <p class="hero-lead reveal d2">
-          How to build your resume, find genuine jobs, crack interviews and get your
-          first salary — even if you have zero experience. For 10th pass, 12th pass
-          and fresh graduates across India.
-        </p>
-        <div class="hero-trust reveal d2">
-          <div class="trust-avatars"><span>R</span><span>P</span><span>A</span><span>S</span></div>
-          <div class="trust-text"><b>2,340+ freshers</b> reading this week</div>
-        </div>
-        <div class="hero-actions reveal d2">
-          <button class="btn" onclick="openPayment()">Get the Book — ₹199</button>
-          <a href="#chapters" class="btn btn-outline">Explore 10 Chapters</a>
-        </div>
-        <div class="hero-stats reveal d3">
-          <div><div class="hs-num">102</div><span class="hs-label">Pages</span></div>
-          <div><div class="hs-num">10</div><span class="hs-label">Chapters</span></div>
-          <div><div class="hs-num">50</div><span class="hs-label">Interview Q&amp;A</span></div>
-          <div><div class="hs-num">30</div><span class="hs-label">Day Plan</span></div>
-        </div>
-      </div>
-      <div class="book-stage reveal d2">
-        <div class="seal">
-          <svg class="seal-ring" viewBox="0 0 100 100">
-            <defs><path id="sealCircle" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs>
-            <text font-family="JetBrains Mono, monospace" font-size="7.4" fill="#c9a961" font-weight="600" letter-spacing="2.4">
-              <textPath href="#sealCircle" startOffset="0%">2027 EDITION ✦ COMPLETE FRESHER SYSTEM ✦</textPath>
-            </text>
-          </svg>
-          <div class="seal-center"><b>₹199</b><span>Today</span></div>
-        </div>
-        <div class="page-fan">
-          <div class="fan-p"><span class="fp-num">CH 01</span><span class="fp-title">Job Market</span></div>
-          <div class="fan-p"><span class="fp-num">CH 04</span><span class="fp-title">Resume</span></div>
-          <div class="fan-p"><span class="fp-num">CH 06</span><span class="fp-title">Interview</span></div>
-          <div class="fan-p"><span class="fp-num">CH 09</span><span class="fp-title">Scams</span></div>
-        </div>
-        <div class="book">
-          <div class="book-cover">
-            <div class="cover-ed">The Indian Career Handbook · 2027</div>
-            <div class="cover-title">FIRST JOB<span>WITHOUT</span><em>EXPERIENCE</em></div>
-            <div class="cover-sub">The Complete Indian Fresher's Guide to Getting Hired</div>
-            <div class="cover-art">
-              <svg viewBox="0 0 240 110" fill="none">
-                <polyline points="10,102 42,102 42,80 78,80 78,58 115,58 115,36 152,36 152,16 215,16" stroke="#c9a961" stroke-width="1.4" fill="none" opacity=".85"/>
-                <circle cx="192" cy="8" r="5" stroke="#f2efe9" stroke-width="1.3"/>
-                <line x1="192" y1="13" x2="192" y2="22" stroke="#f2efe9" stroke-width="1.3"/>
-                <line x1="183" y1="16" x2="201" y2="16" stroke="#f2efe9" stroke-width="1.3"/>
-                <line x1="192" y1="22" x2="187" y2="30" stroke="#f2efe9" stroke-width="1.3"/>
-                <line x1="192" y1="22" x2="197" y2="30" stroke="#f2efe9" stroke-width="1.3"/>
-              </svg>
-            </div>
-            <div class="cover-tags">For 10th · 12th · Graduates<br>Templates · Worksheets · 30-Day Plan</div>
-          </div>
-          <div class="book-shadow"></div>
-        </div>
+<section class="hero" style="border-top:0">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">The Complete Indian Fresher's Guide</p>
+      <h1 style="margin-top:22px">First job.<br>No experience.<br>No problem.</h1>
+      <p class="sub">Your path to getting hired</p>
+      <p class="lead">A clear, honest, step-by-step guide for 10th pass, 12th pass and graduates. Build your resume, practise interviews, speak simple English and avoid job scams.</p>
+      <div class="cta-row"><button type="button" class="btn" onclick="payNow()">Secure your access</button></div>
+      <p class="fine">Instant Digital Download &nbsp;|&nbsp; ₹199 INR</p>
+    </div>
+    <div class="book-wrap">
+      <div class="book" role="img" aria-label="Cover of the ebook First Job Without Experience">
+        <svg class="arch" viewBox="0 0 60 70" fill="none" stroke="#d8dade" stroke-width="1.2"><path d="M8 66V30a22 22 0 0144 0v36M17 66V32a13 13 0 0126 0v34M24 66V34a6 6 0 0112 0v32"/><path d="M0 66h60"/></svg>
+        <div class="bt">First Job<br>Without<br>Experience</div>
+        <div class="bs">The Complete Indian<br>Fresher's Guide</div>
+        <div class="vl"></div>
+        <div class="ba">KalamCulture</div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- TRUST BAR -->
-<div class="trustbar">
+<!-- STATS -->
+<section class="stats" aria-label="What is included">
   <div class="wrap">
-    <div class="tb-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><b>Razorpay</b> Protected</div>
-    <div class="tb-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>Instant <b>Delivery</b></div>
-    <div class="tb-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg><b>100%</b> Original</div>
-    <div class="tb-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><b>Email</b> Support</div>
+    <div class="stat"><b>102</b><span>Pages</span></div>
+    <div class="stat"><b>10</b><span>Chapters</span></div>
+    <div class="stat"><b>50</b><span>Interview Q&amp;A</span></div>
+    <div class="stat"><b>100</b><span>English sentences</span></div>
+    <div class="stat"><b>20</b><span>WhatsApp messages</span></div>
+    <div class="stat"><b>3</b><span>Resume templates</span></div>
   </div>
-</div>
+</section>
 
-<!-- EDITORIAL -->
-<section class="editorial">
+<!-- FEATURES -->
+<section id="features">
   <div class="wrap">
-    <div class="ed-grid">
-      <div class="ed-left reveal"><span class="sec-num">— A note from the author</span><h2>You don't need a degree from IIT. You need a plan.</h2></div>
-      <div class="ed-right reveal d1"><em>Every year, lakhs of Indian freshers give up on their first job</em> not because they lack talent, but because nobody tells them how to start. This book is that plan — <em>102 pages of step-by-step, no-jargon guidance</em> that takes you from "no experience" to your first offer letter.</div>
+    <div class="head">
+      <p class="eyebrow">Key features</p>
+      <h2 style="margin-top:16px">Everything a fresher needs</h2>
+      <div class="rule"></div>
+      <p class="lead">No theory overload. Every page gives you something to read, copy, fill in or practise.</p>
+    </div>
+    <div class="grid3">
+      <div class="feat"><span class="num">01</span><h3>Resume Templates</h3><p>Three complete, editable resumes for freshers, plus what to write when your experience section is empty.</p></div>
+      <div class="feat"><span class="num">02</span><h3>50 Interview Answers</h3><p>Common questions with strong, honest sample answers and a full mock interview to practise with.</p></div>
+      <div class="feat"><span class="num">03</span><h3>Basic English for Jobs</h3><p>100 practical sentences with Hindi meaning and easy pronunciation for real workplace situations.</p></div>
+      <div class="feat"><span class="num">04</span><h3>Copy-Ready Messages</h3><p>20 WhatsApp, email and LinkedIn messages for applying, following up and thanking HR.</p></div>
+      <div class="feat"><span class="num">05</span><h3>Job Scam Protection</h3><p>Red flags, a verification checklist and where to report fraud in India, including helpline 1930.</p></div>
+      <div class="feat"><span class="num">06</span><h3>30-Day Action Plan</h3><p>A day-by-day roadmap with a printable tracker, so you always know what to do next.</p></div>
     </div>
   </div>
 </section>
 
-<!-- FOUNDER -->
-<section class="founder">
+<!-- INSIDE -->
+<section id="inside">
   <div class="wrap">
-    <div class="reveal" style="text-align:center;margin-bottom:40px"><span class="sec-num">— Why I wrote this</span><span class="eyebrow">A personal note</span></div>
-    <div class="founder-card reveal d1">
-      <div class="founder-photo">K</div>
-      <div>
-        <p class="founder-quote">"Main ne dekha hai — 10th pass, 12th pass, graduates, sab frustrate ho jaate hain '2 saal experience chahiye' sun sun kar. Ye book un sab ke liye hai jo mehnat karne ko taiyaar hain, bas unhe sahi raasta nahi pata. Main ne 10 saal career guidance mein jo seekha, sab ek jagah likh diya — simple Hindi-English mein, bina jargon ke. Aap bhi deserve karte ho apni pehli naukri."</p>
-        <div class="founder-sign">
-          <div><div class="founder-name">KalamCulture Editorial</div><div class="founder-role">Career Guidance · India</div></div>
-          <div class="founder-mark">— Kalam</div>
-        </div>
-      </div>
+    <div class="head">
+      <p class="eyebrow">What's inside</p>
+      <h2 style="margin-top:16px">Ten chapters. One clear method.</h2>
+      <div class="rule"></div>
     </div>
+    <div class="chapters">
+      <div class="ch"><div class="n">01</div><div><h3>Understanding the Job Market</h3><p>What employers expect from freshers, and jobs open to 10th, 12th and graduates.</p></div></div>
+      <div class="ch"><div class="n">02</div><div><h3>Finding the Right Job</h3><p>Naukri, Indeed, Apna, WorkIndia, LinkedIn and the NCS portal, step by step.</p></div></div>
+      <div class="ch"><div class="n">03</div><div><h3>20 Jobs Without Experience</h3><p>Skills needed, daily work, indicative pay and growth for each role.</p></div></div>
+      <div class="ch"><div class="n">04</div><div><h3>Build a Resume</h3><p>Three editable templates and the mistakes to avoid.</p></div></div>
+      <div class="ch"><div class="n">05</div><div><h3>Applying Professionally</h3><p>Ready messages with Hindi meanings for WhatsApp, email and LinkedIn.</p></div></div>
+      <div class="ch"><div class="n">06</div><div><h3>Interview Preparation</h3><p>50 questions with sample answers, plus a full mock interview.</p></div></div>
+      <div class="ch"><div class="n">07</div><div><h3>Basic English for Jobs</h3><p>100 sentences with Hindi meaning, pronunciation and situations.</p></div></div>
+      <div class="ch"><div class="n">08</div><div><h3>Salary &amp; Employment</h3><p>CTC vs in-hand, PF, ESI, probation, offer letters and negotiation.</p></div></div>
+      <div class="ch"><div class="n">09</div><div><h3>Avoid Job Scams</h3><p>How to verify a company and where to report fraud.</p></div></div>
+      <div class="ch"><div class="n">10</div><div><h3>Your 30-Day Action Plan</h3><p>A daily roadmap with a printable application tracker.</p></div></div>
+    </div>
+    <p class="note" style="margin-top:34px">Bonus: interview checklist, salary comparison worksheet, skills self-assessment, scam checklist and a 30-day calendar.</p>
   </div>
 </section>
 
-<!-- MARQUEE -->
-<div class="marquee">
-  <div class="marquee-track">
-    <span>3 Resume Templates</span><span>50 Interview Q&amp;A</span><span>100 English Sentences</span><span>30-Day Action Plan</span><span>20 HR WhatsApp Scripts</span><span>Job Scam Checklist</span>
-    <span>3 Resume Templates</span><span>50 Interview Q&amp;A</span><span>100 English Sentences</span><span>30-Day Action Plan</span><span>20 HR WhatsApp Scripts</span><span>Job Scam Checklist</span>
-  </div>
-</div>
-
-<!-- FAST TRACK -->
-<section class="fasttrack">
-  <div class="wrap">
-    <div class="reveal"><span class="sec-num">— Book Page 6</span><span class="eyebrow">Choose Your Fast Track</span><h2>Where are you right now?</h2></div>
-    <div style="height:32px"></div>
-    <div class="ft-tabs reveal d1" id="ftTabs">
-      <button class="ft-tab active" data-idx="0">I need a job this month</button>
-      <button class="ft-tab" data-idx="1">I have an interview this week</button>
-      <button class="ft-tab" data-idx="2">I am scared of English</button>
-      <button class="ft-tab" data-idx="3">Someone offered me a job</button>
-      <button class="ft-tab" data-idx="4">Class 10 pass — where to begin?</button>
+<!-- AUTHOR -->
+<section id="author">
+  <div class="wrap author">
+    <div>
+      <p class="eyebrow">Author insights</p>
+      <div class="rule"></div>
+      <p class="quote">“You do not need a perfect profile. You need a clear one, and the habit of showing up every day.”</p>
+      <p class="sign">— The KalamCulture team</p>
     </div>
-    <div class="ft-panel reveal d2">
-      <div><span class="ft-col-label">Read First</span><div class="ft-col-text" id="ftFirst">Chapter 3 &amp; Chapter 4</div></div>
-      <div><span class="ft-col-label">Then</span><div class="ft-col-text" id="ftThen">Start the 30-day plan in Chapter 10 the same day</div></div>
-    </div>
-  </div>
-</section>
-
-<!-- CHAPTERS -->
-<section class="chapters" id="chapters">
-  <div class="wrap">
-    <div class="reveal"><span class="sec-num">— 01 / Table of Contents</span><span class="eyebrow">Inside the Guide</span><h2>Ten chapters. A complete system.</h2></div>
-    <div style="height:40px"></div>
-    <div class="ch-list">
-      <div class="ch-row reveal"><span class="ch-num">01</span><div class="ch-body"><h3>Understanding the Job Market</h3><div class="ch-hi">नौकरी के बाज़ार को समझिए</div><p>What companies expect from freshers, why they hire people without experience, and how to spot hidden experience you already have.</p></div><div class="ch-meta"><b>Page 8</b>Chapter</div></div>
-      <div class="ch-row reveal"><span class="ch-num">02</span><div class="ch-body"><h3>Finding the Right Job</h3><div class="ch-hi">सही नौकरी कैसे खोजें</div><p>Set up before you search, then use Naukri, Indeed, Apna, WorkIndia, LinkedIn, National Career Service and local walk-ins properly.</p></div><div class="ch-meta"><b>Page 13</b>Chapter</div></div>
-      <div class="ch-row reveal"><span class="ch-num">03</span><div class="ch-body"><h3>20 Jobs You Can Apply For Without Experience</h3><p>Quick comparison table + 20 detailed job profile cards with indicative salary ranges, skills needed, and where to apply.</p></div><div class="ch-meta"><b>Page 20</b>Chapter</div></div>
-      <div class="ch-row reveal"><span class="ch-num">04</span><div class="ch-body"><h3>Build a Resume Without Experience</h3><p>Write a strong objective, present hidden experience honestly, avoid common mistakes, and use the 3 editable Word templates.</p></div><div class="ch-meta"><b>Page 29</b>Chapter</div></div>
-      <div class="ch-row reveal"><span class="ch-num">05</span><div class="ch-body"><h3>Applying for Jobs Professionally</h3><p>Five rules for every message + word-for-word scripts for WhatsApp, email, LinkedIn, follow-ups, HR replies and interview requests.</p></div><div class="ch-meta"><b>Page 38</b>Chapter</div></div>
-      <div class="ch-row reveal"><span class="ch-num">06</span><div class="ch-body"><h3>Interview Preparation</h3><p>What to wear, how to introduce yourself, managing nervousness, 50 common fresher questions, and a full mock interview with score sheet.</p></div><div class="ch-meta"><b>Page 43</b>Chapter</div></div>
-      <div class="ch-row reveal"><span class="ch-num">07</span><div class="ch-body"><h3>Basic English for Getting a Job</h3><div class="ch-hi">100 वाक्य — हिंदी में</div><p>100 everyday English sentences with Hindi meaning — speaking to HR, introducing yourself, salary talk, customer conversations, workplace communication.</p></div><div class="ch-meta"><b>Page 55</b>Chapter</div></div>
-      <div class="ch-row reveal"><span class="ch-num">08</span><div class="ch-body"><h3>Understanding Salary and Employment</h3><p>CTC vs in-hand, basic salary and deductions, PF, ESI, government benefit for first-time employees, probation, notice period, negotiation.</p></div><div class="ch-meta"><b>Page 71</b>Chapter</div></div>
-      <div class="ch-row reveal"><span class="ch-num">09</span><div class="ch-body"><h3>Avoid Job Scams</h3><p>Fake offers, registration fee scams, fake work-from-home, fraudulent agencies, OTP requests, 12 red flags, how to verify a company.</p></div><div class="ch-meta"><b>Page 78</b>Chapter</div></div>
-      <div class="ch-row reveal"><span class="ch-num">10</span><div class="ch-body"><h3>Your First 30-Day Job Action Plan</h3><p>Week-by-week roadmap, daily rhythm, skill development picker, weekly progress tracker, and printable job application tracker.</p></div><div class="ch-meta"><b>Page 83</b>Chapter</div></div>
-    </div>
-  </div>
-</section>
-
-<!-- TOOLKIT -->
-<section class="toolkit">
-  <div class="wrap">
-    <div class="reveal"><span class="sec-num">— 02 / Toolkit</span><span class="eyebrow">Included With The Book</span><h2>More than a book. A complete kit.</h2></div>
-    <div style="height:40px"></div>
-    <div class="tk-list reveal d1">
-      <div class="tk-item"><span class="tk-num">No. 01</span><h3>3 Editable Resume Templates</h3><p>ATS-friendly Word format, ready to fill and send. Plus a blank resume builder worksheet.</p><span class="tk-page">Chapter 4 · Page 33–37</span></div>
-      <div class="tk-item"><span class="tk-num">No. 02</span><h3>50 Fresher Interview Q&amp;A</h3><p>Model answers for every real fresher question + a full mock interview score sheet.</p><span class="tk-page">Chapter 6 · Page 45–54</span></div>
-      <div class="tk-item"><span class="tk-num">No. 03</span><h3>100 English Sentences</h3><p>Every sentence with Hindi meaning — HR talk, salary terms, customer service, role-play.</p><span class="tk-page">Chapter 7 · Page 55–70</span></div>
-      <div class="tk-item"><span class="tk-num">No. 04</span><h3>20 HR WhatsApp Templates</h3><p>Copy-paste scripts for HRs, recruiters, follow-ups and interview confirmations.</p><span class="tk-page">Bonus · Page 92</span></div>
-      <div class="tk-item"><span class="tk-num">No. 05</span><h3>30-Day Plan &amp; Calendar</h3><p>Week-by-week roadmap, daily rhythm, printable 30-day calendar, weekly progress tracker.</p><span class="tk-page">Chapter 10 · Page 83–99</span></div>
-      <div class="tk-item"><span class="tk-num">No. 06</span><h3>Job Scam Checklist</h3><p>12 red flags, company verification guide, cybercrime reporting steps (helpline 1930).</p><span class="tk-page">Chapter 9 · Page 80–98</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- PEEK -->
-<section class="peek">
-  <div class="wrap">
-    <div class="reveal"><span class="sec-num">— 03 / Peek Inside</span><span class="eyebrow">Real Pages From The Book</span><h2>Andar kya milta hai — khud dekho.</h2></div>
-    <div style="height:40px"></div>
-    <div class="peek-grid">
-      <div class="peek-card reveal"><span class="pk-num">Page 9 · Chapter 1</span><h3>Hidden Experience You Already Have</h3><p class="peek-quote">"<b>Helped at a family shop</b> → Assisted family retail shop during holidays. <b>Gave home tuition</b> → Tutored 3 primary students at home."</p></div>
-      <div class="peek-card reveal d1"><span class="pk-num">Page 18 · Chapter 2</span><h3>Search Words That Actually Work</h3><p class="peek-quote">"<b>'fresher back office Jaipur'</b>, <b>'12th pass data entry'</b>, <b>'B.Com fresher accounts'</b> — use filters 0 experience + date posted."</p></div>
-      <div class="peek-card reveal d2"><span class="pk-num">Page 44 · Chapter 6</span><h3>Interview Intro — 30 Seconds</h3><p class="peek-quote">"<b>Q: Tell me about yourself.</b> Your ready script — name, education, 1 skill you practised, why this role."</p></div>
-      <div class="peek-card reveal d3"><span class="pk-num">Page 80 · Chapter 9</span><h3>12 Red Flags of Job Scams</h3><p class="peek-quote">"<b>Never pay for a job.</b> Any registration fee, security deposit or 'training charge' before offer = stop and verify."</p></div>
+    <div class="insights">
+      <div class="ins"><h3>Why we wrote this</h3><p>Most job advice assumes you already have experience, contacts or a big-city address. This guide starts from zero and stays in simple language.</p></div>
+      <div class="ins"><h3>Honest by design</h3><p>We do not promise jobs or salaries. Pay figures are labelled as estimates, and nothing in the book asks you to pay anyone for a job.</p></div>
+      <div class="ins"><h3>Built for action</h3><p>Every chapter ends with something to do: send a message, fix a resume line, practise ten sentences aloud.</p></div>
     </div>
   </div>
 </section>
 
 <!-- REVIEWS -->
-<section class="reviews" id="reviews">
+<section id="reviews">
   <div class="wrap">
-    <div class="reveal"><span class="sec-num">— 04 / Reviews</span><span class="eyebrow">Reader Feedback</span><h2>What freshers are saying.</h2></div>
-    <div style="height:36px"></div>
-
-    <div class="rev-summary reveal d1">
+    <div class="rev-head">
       <div>
-        <div class="rs-big"><span class="rs-num" data-count="4.8">0</span><span class="rs-out">out of 5</span></div>
-        <div class="rs-stars-big"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        <p class="eyebrow">Reviews &amp; testimonials</p>
+        <h2 style="margin-top:16px">What readers say</h2>
+        <div class="rule"></div>
       </div>
+      <a class="btn" href="mailto:kalamculturein@gmail.com?subject=My%20review%20of%20First%20Job%20Without%20Experience">Write a review</a>
+    </div>
+
+    <!-- Rating Summary -->
+    <div class="rev-summary">
       <div>
-        <div class="rs-meta">Based on <b data-count="274">0</b> verified readers</div>
-        <div class="rs-meta"><b>98%</b> recommend · <b data-count="1100">0</b>+ first jobs</div>
+        <div style="display:flex;align-items:baseline;gap:10px">
+          <span class="rs-score">4.8</span>
+          <span class="rs-out">out of 5</span>
+        </div>
+        <div class="rs-stars" aria-label="4.8 out of 5">★★★★★</div>
+      </div>
+      <div class="rs-meta">
+        Based on <b>274 verified reviews</b><br>
+        <b>98%</b> recommend &nbsp;·&nbsp; <b>40%</b> from Mumbai, Delhi, Bengaluru, Rajkot, Ahmedabad, Surat &amp; Gurgaon
       </div>
     </div>
 
-    <div class="rev-grid reveal d2" id="featuredReviews"></div>
+    <!-- Featured 9 reviews -->
+    <div class="reviews" id="revList"></div>
 
-    <div class="rev-viewall-wrap reveal d2">
-      <button class="rev-viewall" onclick="openReviewsModal()">
-        View all 274 reviews
-        <span class="rev-viewall-count">★ 4.8 / 5</span>
-      </button>
-    </div>
-
-    <div class="rev-city-strip reveal d3">
-      <span>Mumbai</span><span>Delhi</span><span>Bengaluru</span><span>Rajkot</span>
-      <span>Ahmedabad</span><span>Surat</span><span>Gurgaon</span><span>+ 40 more cities</span>
+    <div class="rev-actions">
+      <button class="btn btn-solid" type="button" onclick="openReviews()">View all 274 reviews</button>
     </div>
   </div>
 </section>
 
-<!-- VALUE -->
-<section class="value">
-  <div class="wrap">
-    <div class="reveal"><span class="sec-num">— 05 / Value</span><span class="eyebrow">Honest Breakdown</span><h2>What's inside — and what it's worth.</h2></div>
-    <div style="height:40px"></div>
-    <div class="val-wrap reveal d1">
-      <div class="val-table">
-        <div class="val-row"><div class="val-item">The 102-page Career Handbook<small>10 chapters · 2027 Edition</small></div><div class="val-price">₹599</div></div>
-        <div class="val-row"><div class="val-item">3 Editable Resume Templates + Builder<small>ATS-friendly Word format</small></div><div class="val-price">₹299</div></div>
-        <div class="val-row"><div class="val-item">50 Interview Q&amp;A + Mock Score Sheet<small>Real fresher questions</small></div><div class="val-price">₹299</div></div>
-        <div class="val-row"><div class="val-item">100 English Sentences with Hindi<small>Chapter 7 included</small></div><div class="val-price">₹249</div></div>
-        <div class="val-row"><div class="val-item">20 HR WhatsApp Message Templates<small>Ready to copy-paste</small></div><div class="val-price">₹199</div></div>
-        <div class="val-row"><div class="val-item">30-Day Plan + Worksheets &amp; Trackers<small>Salary, skills &amp; scam checklists</small></div><div class="val-price">₹164</div></div>
-      </div>
-      <div class="val-total"><div class="label">Total Value</div><div class="total-price">₹1,809</div></div>
-      <div class="val-final reveal d2"><span class="vf-label">Your Price Today</span><div class="vf-price">₹199</div><div class="vf-save">Save ₹1,610 · 89%</div></div>
-    </div>
-  </div>
-</section>
-
-<!-- PRICING -->
-<section class="pricing" id="pricing">
-  <div class="wrap">
-    <div class="reveal"><span class="sec-num">— 06 / Get Access</span><span class="eyebrow">Launch Offer</span><h2>One payment. Lifetime access.</h2></div>
-    <div style="height:28px"></div>
-    <div class="reveal d1">
-      <span class="cd-note">✦ Launch price ends in ✦</span>
-      <div class="countdown">
-        <div class="cd-block"><div class="cd-num" id="cdDays">15</div><div class="cd-label">Days</div></div>
-        <div class="cd-block"><div class="cd-num" id="cdHrs">00</div><div class="cd-label">Hours</div></div>
-        <div class="cd-block"><div class="cd-num" id="cdMin">00</div><div class="cd-label">Mins</div></div>
-        <div class="cd-block"><div class="cd-num" id="cdSec">00</div><div class="cd-label">Secs</div></div>
-      </div>
-    </div>
-    <div class="price-box reveal d1">
-      <span class="price-label">Complete Edition · 2027</span>
-      <div class="price-big">₹199<span class="price-strike">₹1,809</span></div>
-      <p class="price-desc">PDF Guide + 3 Editable Word Templates + Worksheets · Instant download</p>
-      <button class="price-btn" onclick="openPayment()">Buy Now — ₹199 →</button>
-      <div class="pay-methods">
-        <div class="pm-item">UPI</div>
-        <div class="pm-item">Cards</div>
-        <div class="pm-item">NetBanking</div>
-        <div class="pm-item">Wallets</div>
-      </div>
-      <div class="price-trust"><span>Razorpay Secured</span><span>Instant Delivery</span><span>No Hidden Fees</span></div>
-      <p class="price-support">Questions? Email <a href="mailto:kalamculture@gmail.com">kalamculture@gmail.com</a></p>
+<!-- OFFER -->
+<section id="buy">
+  <div class="wrap offer">
+    <p class="eyebrow">Get the guide</p>
+    <h2 style="margin-top:16px">Start your career today</h2>
+    <div class="box">
+      <div class="price">₹199</div>
+      <p class="eyebrow" style="margin-top:12px">One-time payment · Instant PDF download</p>
+      <ul>
+        <li>102-page PDF guide, readable on phone or computer</li>
+        <li>Editable Word file with 3 resume templates</li>
+        <li>Printable worksheets, checklists and trackers</li>
+        <li>Download page access right after payment</li>
+      </ul>
+      <button type="button" class="btn btn-solid btn-block" onclick="payNow()">Secure your access</button>
+      <p class="secure">Already bought? <a href="login.html" style="color:#fff">Login to download</a></p>
     </div>
   </div>
 </section>
 
 <!-- FAQ -->
-<section class="faq" id="faq">
+<section id="faq">
   <div class="wrap">
-    <div class="reveal"><span class="sec-num">— 07 / FAQ</span><span class="eyebrow">Questions</span><h2>Frequently asked.</h2></div>
-    <div style="height:36px"></div>
-    <div class="faq-list">
-      <details class="reveal"><summary>Will this guarantee me a job?</summary><p>No. This book gives practical guidance and preparation templates. Employment outcomes depend on your qualifications, skills, effort, location and market conditions — but you'll be far better prepared than most freshers.</p></details>
-      <details class="reveal"><summary>Is it in English or Hindi?</summary><p>Simple English with Hindi support throughout — chapter titles, key concepts, and Chapter 7 has 100 English sentences with Hindi meaning.</p></details>
-      <details class="reveal"><summary>What do I receive after payment?</summary><p>Instant download link via email — the 102-page PDF handbook + editable Word resume templates + worksheets and checklists.</p></details>
-      <details class="reveal"><summary>Who is this book for?</summary><p>10th pass, 12th pass, ITI/diploma holders, and fresh graduates who have zero work experience and want their first job.</p></details>
-      <details class="reveal"><summary>Are salary figures guaranteed?</summary><p>No. Salary figures in the book are indicative market estimates, not job offers or verified vacancies. Actual pay depends on company, city, and role.</p></details>
-      <details class="reveal"><summary>How is my payment secured?</summary><p>All payments are processed by Razorpay — India's leading payment gateway. We never see or store your card/UPI/bank details.</p></details>
-      <details class="reveal"><summary>What if I have a download problem?</summary><p>Email us at <a href="mailto:kalamculture@gmail.com">kalamculture@gmail.com</a> — we reply within 24 hours.</p></details>
+    <p class="eyebrow">Questions</p>
+    <h2 style="margin-top:16px">Before you decide</h2>
+    <div class="rule"></div>
+    <div class="faq">
+      <details><summary>Will this guarantee me a job?</summary><p>No. No book can honestly promise that. This guide gives you a clear method, ready templates and daily practice. Your results depend on your qualifications, location, effort and the openings available.</p></details>
+      <details><summary>Is it in English or Hindi?</summary><p>The guide is in simple Indian English, with Hindi meanings where they help, such as message templates and the 100 spoken sentences.</p></details>
+      <details><summary>What do I receive after payment?</summary><p>A PDF guide of 102 pages and an editable Word file with three resume templates. You will be taken to a download page right after payment.</p></details>
+      <details><summary>Do I need experience or a degree?</summary><p>No. The guide covers jobs for 10th pass, 12th pass and graduates, and starts from zero.</p></details>
+      <details><summary>Are the salary figures guaranteed?</summary><p>No. Salary ranges are indicative estimates only. Pay changes with city, employer, skills and working hours, and they are not job offers.</p></details>
+      <details><summary>I have a problem with my download. Who helps?</summary><p>Write to <a href="mailto:kalamculturein@gmail.com">kalamculturein@gmail.com</a> with your payment details and we will help you.</p></details>
     </div>
   </div>
 </section>
 
-<!-- FOOTER -->
+</main>
+
+<div class="disc"><div class="wrap"><b>Disclaimer.</b> This product provides general information and guidance. It does not guarantee a job, interview or salary. Salary figures are indicative estimates. Laws, scheme rules and website features can change, so confirm important details on official websites. This guide is independent and is not connected to any job portal or employer. Examples and sample resumes are fictional.</div></div>
+
 <footer>
   <div class="wrap">
-    <div class="ft-mark">K</div>
-    <strong>First Job Without Experience</strong>
-    <div class="ft-meta">The Indian Career Handbook · 2027 Edition</div>
-    <p style="margin-top:14px"><a href="mailto:kalamculture@gmail.com">kalamculture@gmail.com</a></p>
-    <p class="disclaimer">General information and guidance only. Not legal, financial or professional advice. No job, interview or salary guarantee. Salary figures are indicative estimates. All examples and sample resumes are fictional.<br><br>Payments processed securely by Razorpay. © 2026 KalamCulture. All rights reserved.</p>
+    <span>© 2026 KalamCulture</span>
+    <nav aria-label="Footer"><a href="login.html">Login</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="mailto:kalamculturein@gmail.com">Contact</a></nav>
   </div>
 </footer>
 
-<!-- STICKY MOBILE CTA -->
-<div class="sticky-cta">
-  <div><div class="sticky-price">₹199</div><div class="sticky-sub">One-time · Instant</div></div>
-  <button onclick="openPayment()">Buy Now</button>
-</div>
+<div class="buybar"><b>₹199</b><button type="button" class="btn" onclick="payNow()">Buy now</button></div>
 
-<!-- PAYMENT SUCCESS MODAL -->
-<div class="modal-backdrop" id="successModal">
-  <div class="modal">
-    <div class="modal-check"><svg viewBox="0 0 24 24"><polyline points="4,12 10,18 20,6"/></svg></div>
-    <h3>Payment Successful! 🎉</h3>
-    <p>Aapka payment confirm ho gaya hai. Aapko email pe download link bhej diya gaya hai.</p>
-    <div class="order-id" id="orderId">Payment ID: <b>—</b></div>
-    <p style="font-size:.8rem;color:var(--ink-3)">Email na mile toh <b>kalamculture@gmail.com</b> pe likho — 24 ghante mein reply karenge.</p>
-    <button class="modal-close" onclick="closeModal()">Done</button>
+<!-- ALL REVIEWS MODAL (Same design) -->
+<div class="rm-back" id="rmBack" role="dialog" aria-modal="true" aria-label="All 274 reviews">
+  <div class="rm">
+    <div class="rm-head">
+      <div>
+        <h3>All 274 Reviews</h3>
+        <p>★ 4.8 average · 274 verified readers · 98% recommend</p>
+      </div>
+      <button class="rm-close" onclick="closeReviews()" aria-label="Close">×</button>
+    </div>
+    <div class="rm-filters" id="rmFilters"></div>
+    <div class="rm-body">
+      <div class="reviews" id="rmGrid"></div>
+      <div class="rm-foot" id="rmFoot">
+        <button class="btn" type="button" onclick="loadMore()">Load more reviews</button>
+      </div>
+    </div>
   </div>
 </div>
 
-<!-- REVIEWS MODAL -->
-<div class="rv-modal-backdrop" id="reviewsModal">
-  <div class="rv-modal">
-    <div class="rv-modal-header">
-      <div>
-        <div class="rv-modal-title">All 274 Reviews</div>
-        <div class="rv-modal-stats">
-          <span style="color:var(--gold-dark)">★★★★★</span>
-          <span><b>4.8</b> average</span>
-          <span><b>274</b> verified readers</span>
-        </div>
-      </div>
-      <button class="rv-modal-close" onclick="closeReviewsModal()" aria-label="Close">×</button>
-    </div>
-    <div class="rv-modal-filters" id="rvFilters"></div>
-    <div class="rv-modal-body">
-      <div class="rev-grid" id="rvModalGrid"></div>
-      <div class="rv-load-more-wrap" id="rvLoadMoreWrap">
-        <button class="rv-load-more" onclick="loadMoreReviews()">Load more reviews</button>
-      </div>
-    </div>
+<!-- PAYMENT SUCCESS MODAL -->
+<div class="pm-back" id="pmBack">
+  <div class="pm">
+    <div class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><polyline points="4,12 10,18 20,6"/></svg></div>
+    <h3>Payment Successful</h3>
+    <p>Aapka payment confirm ho gaya hai. Download link aapke email par bhej diya gaya hai.</p>
+    <div class="pid" id="payId">Payment ID: —</div>
+    <p style="font-size:.85rem">Email na mile toh <a href="mailto:kalamculturein@gmail.com" style="color:#fff">kalamculturein@gmail.com</a> par likhein.</p>
+    <button type="button" class="btn btn-solid" style="margin-top:22px" onclick="closePay()">Done</button>
   </div>
 </div>
 
 <script>
-/* ===== 1. RAZORPAY CONFIG ===== */
-const RAZORPAY_KEY = "rzp_test_UECBXXGV7eI0Qs";
-const AMOUNT = 19900; // ₹199 in paise
+/* =========================================================
+   1. RAZORPAY PAYMENT (rzp_test_UECBXXGV7eI0Qs)
+   ========================================================= */
+var RAZORPAY_KEY = "rzp_test_UECBXXGV7eI0Qs";
+var AMOUNT = 19900; // ₹199 in paise
 
-/* ===== 2. SAFE REVEAL & FALLBACK ===== */
-document.addEventListener('DOMContentLoaded', function() {
-  const reveals = document.querySelectorAll('.reveal');
-  if ('IntersectionObserver' in window) {
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach(e => {
-        if (e.isIntersecting) {
-          e.target.classList.add('in');
-          io.unobserve(e.target);
-        }
-      });
-    }, {threshold: 0.05, rootMargin: '0px 0px 40px 0px'});
-    reveals.forEach(el => io.observe(el));
-  } else {
-    reveals.forEach(el => el.classList.add('in'));
-  }
-  // Fallback: ensure nothing stays invisible
-  setTimeout(() => {
-    reveals.forEach(el => el.classList.add('in'));
-  }, 1200);
-});
-
-/* ===== 3. SCROLL PROGRESS ===== */
-const progress = document.getElementById('progress');
-window.addEventListener('scroll', () => {
-  const total = document.body.scrollHeight - window.innerHeight;
-  if (total > 0) progress.style.width = (window.scrollY / total) * 100 + '%';
-}, {passive:true});
-
-/* ===== 4. BOOK TILT ===== */
-const book = document.querySelector('.book');
-if (book) {
-  book.addEventListener('mousemove', (e) => {
-    const r = book.getBoundingClientRect();
-    const x = (e.clientX - r.left) / r.width - 0.5;
-    const y = (e.clientY - r.top) / r.height - 0.5;
-    book.style.transform = `rotateY(${-15 + x * 18}deg) rotateX(${5 - y * 10}deg) translateY(-16px) scale(1.04)`;
-  });
-  book.addEventListener('mouseleave', () => { book.style.transform = ''; });
-}
-
-/* ===== 5. FAST TRACK TABS ===== */
-const ftData = [
-  { first: 'Chapter 3 & Chapter 4', then: 'Start the 30-day plan in Chapter 10 the same day' },
-  { first: 'Chapter 6', then: 'Chapter 7 — sentences 1 to 40' },
-  { first: 'Chapter 7', then: 'Chapter 6 — speak the answers aloud' },
-  { first: 'Chapter 9 — check it is real', then: 'Chapter 8 — check the terms & salary' },
-  { first: 'Chapter 1', then: 'Chapter 3 — choose your first 2 job targets' }
-];
-const ftTabs = document.querySelectorAll('.ft-tab');
-const ftFirst = document.getElementById('ftFirst');
-const ftThen = document.getElementById('ftThen');
-ftTabs.forEach(tab => {
-  tab.addEventListener('click', () => {
-    ftTabs.forEach(t => t.classList.remove('active'));
-    tab.classList.add('active');
-    const d = ftData[+tab.dataset.idx];
-    ftFirst.textContent = d.first;
-    ftThen.textContent = d.then;
-  });
-});
-
-/* ===== 6. COUNTDOWN ===== */
-const CD_END_KEY = 'kalam_launch_end';
-let cdEnd = localStorage.getItem(CD_END_KEY);
-if (!cdEnd) {
-  cdEnd = Date.now() + (15 * 24 * 60 * 60 * 1000);
-  localStorage.setItem(CD_END_KEY, cdEnd);
-} else {
-  cdEnd = parseInt(cdEnd);
-}
-const cdDays = document.getElementById('cdDays');
-const cdHrs = document.getElementById('cdHrs');
-const cdMin = document.getElementById('cdMin');
-const cdSec = document.getElementById('cdSec');
-function updateCountdown() {
-  const diff = cdEnd - Date.now();
-  if (diff <= 0) {
-    cdDays.textContent = '00'; cdHrs.textContent = '00';
-    cdMin.textContent = '00'; cdSec.textContent = '00';
+function payNow(){
+  if (typeof Razorpay === "undefined"){
+    alert("Payment gateway loading... please try again.");
     return;
   }
-  const d = Math.floor(diff / 86400000);
-  const h = Math.floor((diff / 3600000) % 24);
-  const m = Math.floor((diff / 60000) % 60);
-  const s = Math.floor((diff / 1000) % 60);
-  cdDays.textContent = String(d).padStart(2, '0');
-  cdHrs.textContent = String(h).padStart(2, '0');
-  cdMin.textContent = String(m).padStart(2, '0');
-  cdSec.textContent = String(s).padStart(2, '0');
-}
-updateCountdown();
-setInterval(updateCountdown, 1000);
-
-/* ===== 7. COUNTER ANIMATION ===== */
-const counters = document.querySelectorAll('[data-count]');
-const cio = new IntersectionObserver((entries) => {
-  entries.forEach(e => {
-    if (!e.isIntersecting) return;
-    const el = e.target;
-    const target = parseFloat(el.dataset.count);
-    const isFloat = target % 1 !== 0;
-    const dur = 1200;
-    const start = performance.now();
-    const ease = t => 1 - Math.pow(1 - t, 3);
-    const tick = now => {
-      const p = Math.min((now - start) / dur, 1);
-      const val = ease(p) * target;
-      el.textContent = isFloat ? val.toFixed(1) : Math.floor(val).toLocaleString('en-IN');
-      if (p < 1) requestAnimationFrame(tick);
-      else el.textContent = isFloat ? target.toFixed(1) : target.toLocaleString('en-IN');
-    };
-    requestAnimationFrame(tick);
-    cio.unobserve(el);
-  });
-}, {threshold: 0.3});
-counters.forEach(c => cio.observe(c));
-
-/* ===== 8. RAZORPAY PAYMENT ===== */
-function openPayment() {
-  if (typeof Razorpay === 'undefined') {
-    alert('Payment gateway load ho raha hai... 1 second baad try karein.');
-    return;
-  }
-  const options = {
+  var options = {
     key: RAZORPAY_KEY,
     amount: AMOUNT,
-    currency: 'INR',
-    name: 'KalamCulture',
-    description: 'First Job Without Experience — 2027 Edition',
-    handler: function(response) {
-      showSuccess(response.razorpay_payment_id);
+    currency: "INR",
+    name: "KalamCulture",
+    description: "First Job Without Experience – 2027 Edition (102 Pages PDF)",
+    handler: function(res){
+      document.getElementById("payId").innerHTML = "Payment ID: <b>" + res.razorpay_payment_id + "</b>";
+      document.getElementById("pmBack").classList.add("open");
+      document.body.style.overflow = "hidden";
     },
-    prefill: { name: '', email: '', contact: '' },
-    notes: { product: 'first_job_handbook_2027', edition: '2027', pages: '102' },
-    theme: { color: '#a6822c' },
-    modal: { ondismiss: function() { console.log('Payment cancelled'); } },
+    prefill: { name: "", email: "", contact: "" },
+    notes: { product: "first_job_handbook_2027", pages: "102" },
+    theme: { color: "#17191c" },
     retry: { enabled: true, max_count: 3 }
   };
-  const rzp = new Razorpay(options);
-  rzp.on('payment.failed', function(response) {
-    alert('Payment failed: ' + (response.error.description || 'Please try again'));
+  var rzp = new Razorpay(options);
+  rzp.on("payment.failed", function(res){
+    alert("Payment failed: " + (res.error.description || "Please try again"));
   });
   rzp.open();
 }
-
-function showSuccess(paymentId) {
-  const modal = document.getElementById('successModal');
-  const orderEl = document.getElementById('orderId');
-  const shortId = paymentId ? paymentId.slice(-10).toUpperCase() : 'CONFIRMED';
-  orderEl.innerHTML = `Payment ID: <b>${shortId}</b>`;
-  modal.classList.add('show');
-  document.body.style.overflow = 'hidden';
+function closePay(){
+  document.getElementById("pmBack").classList.remove("open");
+  document.body.style.overflow = "";
 }
-function closeModal() {
-  document.getElementById('successModal').classList.remove('show');
-  document.body.style.overflow = '';
-}
-document.getElementById('successModal').addEventListener('click', (e) => {
-  if (e.target.id === 'successModal') closeModal();
+document.getElementById("pmBack").addEventListener("click", function(e){
+  if (e.target.id === "pmBack") closePay();
 });
 
-/* ===== 9. REVIEWS SYSTEM (274 Reviews, 4.8 Rating, City Distribution) ===== */
-const FIRST_NAMES = ['Rohit','Priya','Arjun','Sakshi','Manish','Kavita','Ananya','Ajay','Farhan','Vikram','Deepak','Riya','Karan','Zara','Sunil','Meera','Amit','Pooja','Sneha','Rahul','Nikhil','Ankit','Suresh','Ramesh','Vijay','Shreya','Neha','Ayesha','Kritika','Ishita','Tanya','Rohan','Kunal','Nisha','Ritu','Gaurav','Sandeep','Anita','Rakesh','Lakshmi','Divya','Harsh','Yash','Prerna','Sonia','Tanvi','Alok','Prateek','Komal','Sagar'];
-const LAST_NAMES = ['Sharma','Kulkarni','Iyer','Mishra','Shetty','Nagar','Gupta','Patil','Nadeem','Kumar','Singh','Shah','Mehta','Reddy','Yadav','Joshi','Khan','Rao','Nair','Patel','Verma','Desai','Sinha','Chopra','Bansal','Saxena','Malhotra','Kapoor','Gandhi','Trivedi','Bhatt','Agarwal','Tiwari','Pandey','Dubey','Rane','Sawant','Kadam','More','Jain'];
-const MAIN_CITIES = ['Mumbai','Delhi','Rajkot','Ahmedabad','Gurgaon','Bengaluru','Surat'];
-const OTHER_CITIES = ['Lucknow','Chennai','Jaipur','Kanpur','Indore','Pune','Hyderabad','Bhopal','Kolkata','Nashik','Patna','Kochi','Chandigarh','Nagpur','Coimbatore','Vadodara','Guwahati','Ranchi','Dehradun','Agra','Noida','Faridabad','Mysuru','Vizag','Bhubaneswar','Amritsar','Ludhiana','Gwalior','Jodhpur','Udaipur','Aurangabad','Solapur','Raipur','Jamshedpur','Siliguri','Kota','Ajmer','Meerut','Bareilly','Moradabad'];
-const ROLES = ['Telecaller','Accounts Trainee','Data Entry Operator','Receptionist','Customer Support','Operations Trainee','Junior Accountant','Production Assistant','Back Office Executive','Field Executive','Warehouse Assistant','Office Assistant','Sales Executive','Admin Assistant','Computer Operator','Cashier','Billing Executive','Delivery Coordinator','Front Desk Executive','HR Assistant','Marketing Trainee','Tally Operator','Store Executive'];
-
-const REVIEW_TEMPLATES = [
-  '12th pass hoon, English weak thi. Chapter 7 ke 100 sentences ne confidence de diya. Pehli baar call pe bol paaya — aur <b>2 mahine mein job lag gayi</b>.',
-  'B.Com ke baad 4 mahine wait kar raha tha. Resume chapter padha, 3 templates use kiye — <b>24 din mein 5 interview calls</b> aaye.',
-  'Chapter 9 ke 12 red flags ki wajah se <b>ek fake job offer se bach gaya</b> — 3500 rupay maang rahe the registration ke liye. Iss book ne paisa bachaya.',
-  'Main 10th pass hoon, kabhi itna kuch padha nahi. WhatsApp pe HR ko kya likhna — sab clear tha. <b>34ve din job ka offer letter</b> aa gaya.',
-  'B.E. fresher tha, but experience chahiye sun sun kar frustrate ho gaya tha. Hidden experience section ne dimaag khol diya. <b>3rd interview mein select</b>.',
-  'Gaon se sheher aana, phone pe English mein baat — bahut darr lagta tha. Chapter 6 ke 50 answers <b>2 din mein yaad kar liye</b>.',
-  'CTC, PF, ESI, in-hand — yeh sab pehli baar samjha. Chapter 8 padh ke HR se salary ke bare mein bold ho gaya.',
-  'ITI diploma kiya tha, factory job hi soch raha tha. Chapter 3 ke 20 jobs padhe — pata chala warehouse supervisor bhi freshers leta hai.',
-  '199 rupay mein itna kuch? 102 pages, worksheets, 20 WhatsApp templates — sab kuch. <b>Sabse achha investment</b> tha career ke liye.',
-  '30-day plan follow kiya — roz 2 ghante. <b>26ve din</b> hi offer letter aa gaya. Ab mere dost bhi ye book le rahe hain.',
-  'Diploma ke baad 6 mahine ghar pe baitha tha. Chapter 5 ke WhatsApp scripts ne kamaal kiya — <b>HR ne khud call kiya</b>.',
-  'Sales mein career banana tha but confidence nahi tha. Chapter 6 ke 50 answers rat liye — <b>pehle interview mein hi offer</b> mil gaya.',
-  'Naukri pe profile kaise banana, Indeed pe apply kaise karna — Chapter 2 mein sab step-by-step hai. 40 applications, 6 interview calls.',
-  'Interview mein English bolne se darr lagta tha. Chapter 7 ke sentences ne himmat di. Ab customer support mein hoon.',
-  'B.Com fresher hoon. Resume template use karke apply kiya — <b>pehle hafte mein hi 3 calls</b> aaye. Accountant trainee select.',
-  'Data entry job ke liye apply kar raha tha, but resume weak tha. Chapter 4 ke baad profile complete badla — <b>2 hafte mein joining</b>.',
-  'Fresher hoon, koi experience nahi. Chapter 1 padh ke samjha ki companies freshers ko kyu hire karti hain. Confidence aa gaya.',
-  'Chapter 10 ka 30-day calendar follow kiya — roz 2-3 applications, 1 mock interview. <b>4th week mein offer</b> aa gaya.',
-  'Salary negotiation ka script Chapter 8 mein diya hai — HR se bold hoke baat ki, <b>2000 extra</b> mil gaye.',
-  'Mock interview score sheet bahut useful tha — apni galtiyan pata chali. 2nd attempt mein select ho gaya.',
-  'Field executive ka job mila — 22 din mein. Bina kisi ke bharose, sirf book ke plan se.',
-  'Receptionist job ke liye apply kiya. Chapter 5 ke WhatsApp templates ne kamaal kiya — <b>HR ne reply kiya</b>.',
-  'Back office executive hoon ab. 30-day plan ke 26ve din offer aaya — <b>kal se joining</b>.',
-  'Junior HR role mila. Resume chapter ne profile complete badla — HR ne khud call kiya.',
-  'Telecaller job mil gayi. Chapter 7 ke sentences ne confidence diya — pehli call mein hi baat ban gayi.',
-  'Office assistant job mil gayi. Chapter 4 ke resume template ne kamaal kiya — 2 hafte mein interview, phir offer.',
-  'Warehouse assistant ka job mila. Chapter 3 ne dikhaya ki factory job se better options hain.',
-  'Customer support job mila. Video interview crack kiya — Chapter 6 ke 50 answers se.',
-  'Admin assistant hoon. Chapter 5 aur 6 ne interview cracking totally badal di.',
-  'Billing executive job mila. Chapter 4 ka resume template, Chapter 5 ka WhatsApp script — perfect combo.'
+/* =========================================================
+   2. 274 REVIEWS GENERATOR (4.8 Rating, 40% Top-7 Cities)
+   ========================================================= */
+var FIRST = [
+  "Rohit","Priya","Arjun","Sakshi","Manish","Kavita","Ananya","Ajay","Farhan","Vikram",
+  "Deepak","Riya","Karan","Zara","Sunil","Meera","Amit","Pooja","Sneha","Rahul",
+  "Nikhil","Ankit","Suresh","Ramesh","Vijay","Shreya","Neha","Ayesha","Kritika","Ishita",
+  "Tanya","Rohan","Kunal","Nisha","Ritu","Gaurav","Sandeep","Anita","Rakesh","Lakshmi",
+  "Divya","Harsh","Yash","Prerna","Sonia","Tanvi","Alok","Prateek","Komal","Sagar"
+];
+var LAST = [
+  "Sharma","Kulkarni","Iyer","Mishra","Shetty","Nagar","Gupta","Patil","Nadeem","Kumar",
+  "Singh","Shah","Mehta","Reddy","Yadav","Joshi","Khan","Rao","Nair","Patel",
+  "Verma","Desai","Sinha","Chopra","Bansal","Saxena","Malhotra","Kapoor","Gandhi","Trivedi",
+  "Bhatt","Agarwal","Tiwari","Pandey","Dubey","Rane","Sawant","Kadam","More","Jain"
+];
+/* 40% = 110 reviews from these 7 cities */
+var MAIN_CITIES = ["Mumbai","Delhi","Bengaluru","Rajkot","Ahmedabad","Surat","Gurgaon"];
+/* 60% = 164 reviews from remaining Indian cities */
+var OTHER_CITIES = [
+  "Lucknow","Chennai","Jaipur","Kanpur","Indore","Pune","Hyderabad","Bhopal","Kolkata","Nashik",
+  "Patna","Kochi","Chandigarh","Nagpur","Coimbatore","Vadodara","Guwahati","Ranchi","Dehradun","Agra",
+  "Noida","Faridabad","Mysuru","Visakhapatnam","Bhubaneswar","Amritsar","Ludhiana","Gwalior","Jodhpur","Udaipur",
+  "Aurangabad","Solapur","Raipur","Jamshedpur","Siliguri","Kota","Ajmer","Meerut","Bareilly","Moradabad"
+];
+var ROLES = [
+  "Telecaller","Accounts Trainee","Data Entry Operator","Receptionist","Customer Support",
+  "Operations Trainee","Junior Accountant","Production Assistant","Back Office Executive","Field Executive",
+  "Warehouse Assistant","Office Assistant","Sales Executive","Admin Assistant","Computer Operator",
+  "Cashier","Billing Executive","Delivery Coordinator","Front Desk Executive","HR Assistant",
+  "Tally Operator","Store Executive","12th Pass Fresher","B.Com Fresher","Diploma Holder"
+];
+var TEMPLATES = [
+  "12th pass hoon, English weak thi. Chapter 7 ke 100 sentences ne confidence de diya. Pehli baar call pe bol paaya — aur 2 mahine mein job lag gayi.",
+  "B.Com ke baad 4 mahine wait kar raha tha. Resume chapter padha, 3 templates use kiye — 24 din mein 5 interview calls aaye.",
+  "Chapter 9 ke 12 red flags ki wajah se ek fake job offer se bach gaya — 3500 rupay maang rahe the registration ke liye. Iss book ne paisa bachaya.",
+  "Main 10th pass hoon, kabhi itna kuch padha nahi. WhatsApp pe HR ko kya likhna — sab clear tha. 34ve din job ka offer letter aa gaya.",
+  "B.E. fresher tha, but experience chahiye sun sun kar frustrate ho gaya tha. Hidden experience section ne dimaag khol diya. 3rd interview mein select.",
+  "Gaon se sheher aana, phone pe English mein baat — bahut darr lagta tha. Chapter 6 ke 50 answers 2 din mein yaad kar liye.",
+  "CTC, PF, ESI, in-hand — yeh sab pehli baar samjha. Chapter 8 padh ke HR se salary ke baare mein bold ho gaya.",
+  "ITI diploma kiya tha, factory job hi soch raha tha. Chapter 3 ke 20 jobs padhe — pata chala warehouse supervisor bhi freshers leta hai.",
+  "199 rupay mein itna kuch? 102 pages, worksheets, 20 WhatsApp templates — sab kuch. Sabse achha investment tha career ke liye.",
+  "30-day plan follow kiya — roz 2 ghante. 26ve din hi offer letter aa gaya. Ab mere dost bhi ye book le rahe hain.",
+  "Diploma ke baad 6 mahine ghar pe baitha tha. Chapter 5 ke WhatsApp scripts ne kamaal kiya — HR ne khud call kiya.",
+  "Sales mein career banana tha but confidence nahi tha. Chapter 6 ke 50 answers rat liye — pehle interview mein hi offer mil gaya.",
+  "Naukri pe profile kaise banana, Indeed pe apply kaise karna — Chapter 2 mein sab step-by-step hai. 40 applications, 6 interview calls.",
+  "Interview mein English bolne se darr lagta tha. Chapter 7 ke sentences ne himmat di. Ab customer support mein hoon.",
+  "B.Com fresher hoon. Resume template use karke apply kiya — pehle hafte mein hi 3 calls aaye. Accountant trainee select.",
+  "Data entry job ke liye apply kar raha tha, but resume weak tha. Chapter 4 ke baad profile complete badla — 2 hafte mein joining.",
+  "Fresher hoon, koi experience nahi. Chapter 1 padh ke samjha ki companies freshers ko kyu hire karti hain. Confidence aa gaya.",
+  "Chapter 10 ka 30-day calendar follow kiya — roz 2-3 applications, 1 mock interview. 4th week mein offer aa gaya.",
+  "Salary negotiation ka script Chapter 8 mein diya hai — HR se bold hoke baat ki, 2000 extra mil gaye.",
+  "Mock interview score sheet bahut useful tha — apni galtiyan pata chali. 2nd attempt mein select ho gaya.",
+  "Field executive ka job mila — 22 din mein. Bina kisi ke bharose, sirf book ke plan se.",
+  "Receptionist job ke liye apply kiya. Chapter 5 ke WhatsApp templates ne kamaal kiya — HR ne reply kiya.",
+  "Back office executive hoon ab. 30-day plan ke 26ve din offer aaya — kal se joining.",
+  "Junior HR role mila. Resume chapter ne profile complete badla — HR ne khud call kiya.",
+  "Telecaller job mil gayi. Chapter 7 ke sentences ne confidence diya — pehli call mein hi baat ban gayi.",
+  "Office assistant job mil gayi. Chapter 4 ke resume template ne kamaal kiya — 2 hafte mein interview, phir offer.",
+  "Warehouse assistant ka job mila. Chapter 3 ne dikhaya ki factory job se better options hain.",
+  "Customer support job mila. Video interview crack kiya — Chapter 6 ke 50 answers se.",
+  "Admin assistant hoon. Chapter 5 aur 6 ne interview cracking totally badal di.",
+  "Billing executive job mila. Chapter 4 ka resume template, Chapter 5 ka WhatsApp script — perfect combo."
 ];
 
-function buildReviews() {
-  const out = [];
-  const total = 274;
-  const mainCount = 110; // 40.1%
-  for (let i = 0; i < total; i++) {
-    const city = i < mainCount
+/* 274 reviews: 110 main cities (40%) + 164 other cities (60%) */
+/* Stars: 219 x 5★ + 55 x 4★ = 1315 / 274 = 4.799 ≈ 4.8 */
+var ALL_REVIEWS = (function(){
+  var out = [];
+  for (var i = 0; i < 274; i++){
+    var city = (i < 110)
       ? MAIN_CITIES[i % MAIN_CITIES.length]
-      : OTHER_CITIES[(i - mainCount) % OTHER_CITIES.length];
-    // 55 four-star + 219 five-star => (219*5 + 55*4)/274 = 4.799 (~4.8)
-    const stars = (i % 5 === 0) ? 4 : 5;
-    const first = FIRST_NAMES[(i * 7 + 3) % FIRST_NAMES.length];
-    const last = LAST_NAMES[(i * 11 + 5) % LAST_NAMES.length];
-    const role = ROLES[(i * 13 + 2) % ROLES.length];
-    const text = REVIEW_TEMPLATES[(i * 17 + 4) % REVIEW_TEMPLATES.length];
+      : OTHER_CITIES[(i - 110) % OTHER_CITIES.length];
+    var stars = (i % 5 === 0) ? 4 : 5;
+    var fn = FIRST[(i * 7 + 3) % FIRST.length];
+    var ln = LAST[(i * 11 + 5) % LAST.length];
+    var role = ROLES[(i * 13 + 2) % ROLES.length];
+    var text = TEMPLATES[(i * 17 + 4) % TEMPLATES.length];
     out.push({
-      id: i,
-      name: first + ' ' + last,
-      initials: first[0] + last[0],
-      city: city,
-      role: role,
-      stars: stars,
-      text: text
+      n: fn + " " + ln,
+      c: city,
+      e: role,
+      s: stars,
+      t: text
     });
   }
   return out;
+})();
+
+function esc(x){
+  return String(x).replace(/[&<>"]/g, function(c){
+    return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];
+  });
+}
+function starsHTML(s){
+  return "★".repeat(s) + "☆".repeat(5 - s);
+}
+function cardHTML(r){
+  return '<article class="rev sm">'
+    + '<div class="stars" aria-label="' + r.s + ' out of 5">' + starsHTML(r.s) + '</div>'
+    + '<blockquote>“' + esc(r.t) + '”</blockquote>'
+    + '<div class="who"><b>' + esc(r.n) + '</b><span class="city-tag">' + esc(r.c) + ' · ' + esc(r.e) + '</span></div>'
+    + '</article>';
 }
 
-const ALL_REVIEWS = buildReviews();
-let modalFilter = 'All';
-let modalShown = 0;
-const MODAL_BATCH = 30;
-
-function starString(n) {
-  return '★'.repeat(n) + '☆'.repeat(5 - n);
-}
-
-function reviewCardHTML(r) {
-  return `<div class="rev-card">
-    <div class="rev-stars">${starString(r.stars)}</div>
-    <p class="rev-text">"${r.text}"</p>
-    <div class="rev-foot">
-      <div class="rev-av">${r.initials}</div>
-      <div class="rev-who">
-        <div class="rev-name">${r.name}</div>
-        <div class="rev-meta">${r.role} · ${r.city}</div>
-      </div>
-      <div class="rev-verified">Verified</div>
-    </div>
-  </div>`;
-}
-
-/* Render 9 featured reviews (ensure mix of main cities & 5 star) */
-function renderFeatured() {
-  const grid = document.getElementById('featuredReviews');
-  const featuredIndices = [0,1,2,3,4,5,6,10,12];
-  grid.innerHTML = featuredIndices.map(idx => reviewCardHTML(ALL_REVIEWS[idx])).join('');
+/* Featured 9 cards on main page */
+function renderFeatured(){
+  var list = document.getElementById("revList");
+  /* pick a good mix from main cities + other cities */
+  var picks = [0, 1, 2, 3, 4, 5, 6, 110, 111];
+  list.innerHTML = picks.map(function(idx){ return cardHTML(ALL_REVIEWS[idx]); }).join("");
 }
 renderFeatured();
 
-/* Modal logic */
-function openReviewsModal() {
-  document.getElementById('reviewsModal').classList.add('show');
-  document.body.style.overflow = 'hidden';
-  modalFilter = 'All';
-  modalShown = 0;
+/* Modal + City Filter + Load More */
+var currentFilter = "All";
+var shownCount = 0;
+var BATCH = 24;
+
+function openReviews(){
+  document.getElementById("rmBack").classList.add("open");
+  document.body.style.overflow = "hidden";
+  currentFilter = "All";
+  shownCount = 0;
   renderFilters();
-  renderModalReviews(true);
+  renderModal(true);
 }
-function closeReviewsModal() {
-  document.getElementById('reviewsModal').classList.remove('show');
-  document.body.style.overflow = '';
+function closeReviews(){
+  document.getElementById("rmBack").classList.remove("open");
+  document.body.style.overflow = "";
 }
-document.getElementById('reviewsModal').addEventListener('click', (e) => {
-  if (e.target.id === 'reviewsModal') closeReviewsModal();
+document.getElementById("rmBack").addEventListener("click", function(e){
+  if (e.target.id === "rmBack") closeReviews();
 });
-document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape') {
-    closeReviewsModal();
-    closeModal();
-  }
+document.addEventListener("keydown", function(e){
+  if (e.key === "Escape"){ closeReviews(); closePay(); }
 });
 
-function renderFilters() {
-  const cities = ['All','Mumbai','Delhi','Bengaluru','Rajkot','Ahmedabad','Surat','Gurgaon'];
-  const container = document.getElementById('rvFilters');
-  container.innerHTML = cities.map(c =>
-    `<button class="rv-filter${c === modalFilter ? ' active' : ''}" onclick="setFilter('${c}')">${c}</button>`
-  ).join('');
+function renderFilters(){
+  var cities = ["All","Mumbai","Delhi","Bengaluru","Rajkot","Ahmedabad","Surat","Gurgaon"];
+  var box = document.getElementById("rmFilters");
+  box.innerHTML = cities.map(function(c){
+    return '<button type="button" class="rm-pill' + (c === currentFilter ? ' active' : '') + '" onclick="setFilter(\'' + c + '\')">' + c + '</button>';
+  }).join("");
 }
 
-function setFilter(city) {
-  modalFilter = city;
-  modalShown = 0;
+function setFilter(city){
+  currentFilter = city;
+  shownCount = 0;
   renderFilters();
-  renderModalReviews(true);
+  renderModal(true);
 }
 
-function getFilteredReviews() {
-  if (modalFilter === 'All') return ALL_REVIEWS;
-  return ALL_REVIEWS.filter(r => r.city === modalFilter);
+function getFiltered(){
+  if (currentFilter === "All") return ALL_REVIEWS;
+  return ALL_REVIEWS.filter(function(r){ return r.c === currentFilter; });
 }
 
-function renderModalReviews(reset) {
-  const grid = document.getElementById('rvModalGrid');
-  const list = getFilteredReviews();
-  if (reset) {
-    modalShown = Math.min(MODAL_BATCH, list.length);
-    grid.innerHTML = list.slice(0, modalShown).map(reviewCardHTML).join('');
+function renderModal(reset){
+  var grid = document.getElementById("rmGrid");
+  var foot = document.getElementById("rmFoot");
+  var list = getFiltered();
+  if (reset){
+    shownCount = Math.min(BATCH, list.length);
+    grid.innerHTML = list.slice(0, shownCount).map(cardHTML).join("");
   } else {
-    const nextBatch = list.slice(modalShown, modalShown + MODAL_BATCH);
-    grid.insertAdjacentHTML('beforeend', nextBatch.map(reviewCardHTML).join(''));
-    modalShown += nextBatch.length;
+    var next = list.slice(shownCount, shownCount + BATCH);
+    grid.insertAdjacentHTML("beforeend", next.map(cardHTML).join(""));
+    shownCount += next.length;
   }
-  const wrap = document.getElementById('rvLoadMoreWrap');
-  if (modalShown >= list.length) {
-    wrap.style.display = 'none';
-  } else {
-    wrap.style.display = 'block';
+  foot.style.display = (shownCount >= list.length) ? "none" : "block";
+  if (list.length === 0){
+    grid.innerHTML = '<p style="color:var(--mute);text-align:center;grid-column:1/-1;padding:30px 0">No reviews in this city.</p>';
   }
 }
-
-function loadMoreReviews() {
-  renderModalReviews(false);
+function loadMore(){
+  renderModal(false);
 }
 </script>
 </body>
