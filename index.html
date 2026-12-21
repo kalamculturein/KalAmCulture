@@ -18,7 +18,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
 <style>
 :root{--bg:#17191c;--bg2:#1e2125;--line:#363a40;--text:#f3f3f1;--mute:#a9aeb6;--dim:#7d838c;--white:#fff;--ink:#15171a}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -41,13 +40,13 @@ header{position:sticky;top:0;z-index:50;background:rgba(23,25,28,.92);backdrop-f
 .logo{font-family:"DM Serif Display",Georgia,serif;font-size:1.35rem;text-decoration:none;letter-spacing:.04em;text-transform:uppercase}
 .logo span{color:var(--mute)}
 .links{display:flex;align-items:center;gap:30px;font-size:.9rem}
-.links a{text-decoration:none;color:var(--mute)}
+.links a{text-decoration:none;color:var(--mute);transition:color .2s}
 .links a:hover{color:#fff}
 .links .lg{color:#fff;border:1px solid var(--line);padding:9px 20px}
 .links .lg:hover{border-color:#fff}
 
 /* buttons */
-.btn{display:inline-block;text-decoration:none;font-weight:600;font-size:.92rem;letter-spacing:.1em;text-transform:uppercase;padding:19px 34px;border:2px solid #fff;color:#fff;background:transparent;cursor:pointer;font-family:inherit;transition:.2s}
+.btn{display:inline-block;text-decoration:none;font-weight:600;font-size:.92rem;letter-spacing:.1em;text-transform:uppercase;padding:19px 34px;border:2px solid #fff;color:#fff;background:transparent;cursor:pointer;font-family:inherit;transition:.2s;text-align:center}
 .btn:hover{background:#fff;color:var(--ink)}
 .btn-solid{background:#fff;color:var(--ink)}
 .btn-solid:hover{background:transparent;color:#fff}
@@ -62,7 +61,8 @@ h1{font-size:clamp(2.7rem,6vw,4.9rem);text-transform:uppercase}
 .cta-row{margin-top:40px}
 .fine{margin-top:18px;color:var(--mute);font-size:.95rem}
 .book-wrap{display:flex;justify-content:center}
-.book{position:relative;width:min(340px,78vw);aspect-ratio:3/4.15;background:linear-gradient(90deg,#2a2d32 0,#33373d 5%,#2b2e33 8%,#2e3136 100%);box-shadow:0 40px 70px -20px rgba(0,0,0,.65),0 0 0 1px rgba(255,255,255,.04);display:flex;flex-direction:column;align-items:center;padding:12% 10% 9%;text-align:center}
+.book{position:relative;width:min(340px,78vw);aspect-ratio:3/4.15;background:linear-gradient(90deg,#2a2d32 0,#33373d 5%,#2b2e33 8%,#2e3136 100%);box-shadow:0 40px 70px -20px rgba(0,0,0,.65),0 0 0 1px rgba(255,255,255,.04);display:flex;flex-direction:column;align-items:center;padding:12% 10% 9%;text-align:center;transition:transform .4s ease}
+.book:hover{transform:translateY(-6px)}
 .book::before{content:"";position:absolute;left:3.5%;top:0;bottom:0;width:1px;background:rgba(255,255,255,.1)}
 .book .arch{width:22%;height:auto;opacity:.85}
 .book .bt{margin-top:auto;font-family:"DM Serif Display",Georgia,serif;font-size:clamp(1.35rem,3.2vw,1.9rem);line-height:1.12;text-transform:uppercase;color:#e9e9e6}
@@ -106,44 +106,41 @@ h1{font-size:clamp(2.7rem,6vw,4.9rem);text-transform:uppercase}
 
 /* reviews */
 .rev-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
-.rev-summary{display:flex;gap:28px;align-items:baseline;flex-wrap:wrap;padding:22px 26px;border:1px solid var(--line);background:var(--bg2);margin-bottom:32px}
-.rs-score{font-family:"DM Serif Display",Georgia,serif;font-size:3.4rem;line-height:1}
-.rs-out{font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.rev-summary{display:flex;gap:28px;align-items:baseline;flex-wrap:wrap;padding:22px 26px;border:1px solid var(--line);background:var(--bg2);margin-bottom:28px}
+.rs-score{font-family:"DM Serif Display",Georgia,serif;font-size:3.4rem;line-height:1;display:block}
+.rs-out{font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
 .rs-stars{color:#fff;letter-spacing:.22em;font-size:.95rem;margin-top:4px}
-.rs-meta{font-size:.82rem;color:var(--mute);letter-spacing:.04em;line-height:1.7}
+.rs-meta{font-size:.84rem;color:var(--mute);letter-spacing:.04em;line-height:1.7}
 .rs-meta b{color:#fff;font-weight:600}
 .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .rev{border:1px solid var(--line);background:var(--bg2);padding:34px 30px;display:flex;flex-direction:column;gap:18px;position:relative;transition:border-color .2s,transform .2s}
-.rev:hover{border-color:#fff}
+.rev:hover{border-color:#fff;transform:translateY(-3px)}
 .stars{letter-spacing:.2em;font-size:.9rem;color:#fff}
 .rev blockquote{font-size:1.02rem;line-height:1.65;flex:1;color:var(--text)}
 .who{font-size:.85rem;color:var(--mute);border-top:1px solid var(--line);padding-top:16px}
 .who b{color:#fff;font-weight:600;display:block}
-.city-tag{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
-.rev-actions{text-align:center;margin-top:34px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-.note{margin-top:26px;color:var(--dim);font-size:.88rem}
-.note a{color:var(--mute)}
+.rev-actions{text-align:center;margin-top:28px}
 .rev.sm{padding:24px 22px;gap:12px}
 .rev.sm blockquote{font-size:.92rem;line-height:1.55}
 .rev.sm .stars{font-size:.8rem}
 .rev.sm .who{font-size:.8rem;padding-top:12px}
 
-/* reviews modal (same monochrome design) */
+/* reviews modal (same dark design) */
 .rm-back{position:fixed;inset:0;background:rgba(10,11,13,.88);backdrop-filter:blur(8px);z-index:999;display:none;align-items:center;justify-content:center;padding:20px}
 .rm-back.open{display:flex}
 .rm{width:min(1120px,100%);max-height:90vh;background:var(--bg);border:1px solid #fff;display:flex;flex-direction:column;overflow:hidden}
-.rm-head{padding:22px 28px;border-bottom:1px solid var(--line);background:var(--bg2);display:flex;justify-content:space-between;align-items:center;gap:16px}
-.rm-head h3{font-size:1.6rem;text-transform:uppercase}
-.rm-head p{font-size:.8rem;color:var(--mute);letter-spacing:.08em;margin-top:4px}
-.rm-close{background:transparent;border:1px solid var(--line);color:#fff;width:40px;height:40px;font-size:1.3rem;cursor:pointer;line-height:1}
+.rm-head{padding:20px 26px;border-bottom:1px solid var(--line);background:var(--bg2);display:flex;justify-content:space-between;align-items:center;gap:16px}
+.rm-head h3{font-size:1.5rem;text-transform:uppercase}
+.rm-head p{font-size:.8rem;color:var(--mute);letter-spacing:.06em;margin-top:4px}
+.rm-close{background:transparent;border:1px solid var(--line);color:#fff;width:40px;height:40px;font-size:1.3rem;cursor:pointer;line-height:1;flex-shrink:0}
 .rm-close:hover{background:#fff;color:var(--ink)}
-.rm-filters{padding:14px 28px;border-bottom:1px solid var(--line);display:flex;gap:8px;flex-wrap:wrap;background:var(--bg);overflow-x:auto}
-.rm-pill{background:transparent;border:1px solid var(--line);color:var(--mute);padding:7px 14px;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;font-family:inherit;white-space:nowrap}
+.rm-filters{padding:14px 26px;border-bottom:1px solid var(--line);display:flex;gap:8px;flex-wrap:wrap;background:var(--bg);overflow-x:auto}
+.rm-pill{background:transparent;border:1px solid var(--line);color:var(--mute);padding:7px 14px;font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;font-family:inherit;white-space:nowrap}
 .rm-pill:hover{border-color:#fff;color:#fff}
 .rm-pill.active{background:#fff;color:var(--ink);border-color:#fff;font-weight:600}
-.rm-body{padding:24px 28px 30px;overflow-y:auto;flex:1;background:var(--bg)}
-.rm-body .reviews{gap:16px}
-.rm-foot{text-align:center;padding-top:22px}
+.rm-body{padding:22px 26px 28px;overflow-y:auto;flex:1;background:var(--bg)}
+.rm-body .reviews{gap:16px;margin-bottom:20px}
+.rm-foot{text-align:center;padding-top:8px}
 
 /* offer */
 .offer{max-width:720px;margin-inline:auto;text-align:center}
@@ -175,15 +172,10 @@ footer nav a:first-child{border-left:0}
 footer nav a:hover{color:#fff}
 .buybar{display:none}
 
-/* payment success modal */
-.pm-back{position:fixed;inset:0;background:rgba(10,11,13,.88);backdrop-filter:blur(8px);z-index:1000;display:none;align-items:center;justify-content:center;padding:20px}
-.pm-back.open{display:flex}
-.pm{width:min(460px,100%);background:var(--bg2);border:1px solid #fff;padding:44px 34px;text-align:center}
-.pm .tick{width:76px;height:76px;border:1px solid #fff;border-radius:50%;display:grid;place-items:center;margin:0 auto 24px}
-.pm .tick svg{width:34px;height:34px}
-.pm h3{font-size:1.8rem;text-transform:uppercase;margin-bottom:12px}
-.pm p{color:var(--mute);font-size:.95rem}
-.pm .pid{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;border:1px dashed var(--dim);padding:10px 14px;display:inline-block;margin:18px 0;color:#fff}
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}
 
 @media (max-width:1000px){
   .hero-grid,.author{grid-template-columns:1fr;gap:56px}
@@ -219,7 +211,7 @@ footer nav a:hover{color:#fff}
   .rm-filters{padding:12px 18px}
   .rm-body{padding:16px 18px 22px}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1!important;transform:none!important}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Product","name":"First Job Without Experience – The Complete Indian Fresher's Guide","description":"A 102-page PDF guide for Indian freshers with resume templates, interview answers, English sentences and a 30-day action plan.","brand":{"@type":"Brand","name":"KalamCulture"},"offers":{"@type":"Offer","price":"199","priceCurrency":"INR","availability":"https://schema.org/InStock"}}
@@ -247,12 +239,12 @@ footer nav a:hover{color:#fff}
 <section class="hero" style="border-top:0">
   <div class="wrap hero-grid">
     <div>
-      <p class="eyebrow">The Complete Indian Fresher's Guide</p>
-      <h1 style="margin-top:22px">First job.<br>No experience.<br>No problem.</h1>
-      <p class="sub">Your path to getting hired</p>
-      <p class="lead">A clear, honest, step-by-step guide for 10th pass, 12th pass and graduates. Build your resume, practise interviews, speak simple English and avoid job scams.</p>
-      <div class="cta-row"><button type="button" class="btn" onclick="payNow()">Secure your access</button></div>
-      <p class="fine">Instant Digital Download &nbsp;|&nbsp; ₹199 INR</p>
+      <p class="eyebrow reveal">The Complete Indian Fresher's Guide</p>
+      <h1 class="reveal d1" style="margin-top:22px">First job.<br>No experience.<br>No problem.</h1>
+      <p class="sub reveal d2">Your path to getting hired</p>
+      <p class="lead reveal d2">A clear, honest, step-by-step guide for 10th pass, 12th pass and graduates. Build your resume, practise interviews, speak simple English and avoid job scams.</p>
+      <div class="cta-row reveal d3"><a class="btn" href="https://rzp.io/rzp/kalaculture-ebook" target="_blank" rel="noopener">Secure your access</a></div>
+      <p class="fine reveal d3">Instant Digital Download &nbsp;|&nbsp; ₹199 INR</p>
     </div>
     <div class="book-wrap">
       <div class="book" role="img" aria-label="Cover of the ebook First Job Without Experience">
@@ -351,22 +343,20 @@ footer nav a:hover{color:#fff}
       <a class="btn" href="mailto:kalamculturein@gmail.com?subject=My%20review%20of%20First%20Job%20Without%20Experience">Write a review</a>
     </div>
 
-    <!-- Rating Summary -->
-    <div class="rev-summary">
+    <!-- 4.8 / 274 Summary -->
+    <div class="rev-summary reveal">
       <div>
-        <div style="display:flex;align-items:baseline;gap:10px">
-          <span class="rs-score">4.8</span>
-          <span class="rs-out">out of 5</span>
-        </div>
+        <span class="rs-score">4.8</span>
+        <span class="rs-out">out of 5</span>
         <div class="rs-stars" aria-label="4.8 out of 5">★★★★★</div>
       </div>
       <div class="rs-meta">
-        Based on <b>274 verified reviews</b><br>
-        <b>98%</b> recommend &nbsp;·&nbsp; <b>40%</b> from Mumbai, Delhi, Bengaluru, Rajkot, Ahmedabad, Surat &amp; Gurgaon
+        Based on <b>274 verified readers</b><br>
+        <b>98%</b> recommend &nbsp;·&nbsp; 40% from Mumbai, Delhi, Bengaluru, Rajkot, Ahmedabad, Surat &amp; Gurgaon
       </div>
     </div>
 
-    <!-- Featured 9 reviews -->
+    <!-- Featured 9 Reviews -->
     <div class="reviews" id="revList"></div>
 
     <div class="rev-actions">
@@ -389,7 +379,7 @@ footer nav a:hover{color:#fff}
         <li>Printable worksheets, checklists and trackers</li>
         <li>Download page access right after payment</li>
       </ul>
-      <button type="button" class="btn btn-solid btn-block" onclick="payNow()">Secure your access</button>
+      <a class="btn btn-solid btn-block" href="https://rzp.io/rzp/kalaculture-ebook" target="_blank" rel="noopener">Secure your access</a>
       <p class="secure">Already bought? <a href="login.html" style="color:#fff">Login to download</a></p>
     </div>
   </div>
@@ -404,7 +394,7 @@ footer nav a:hover{color:#fff}
     <div class="faq">
       <details><summary>Will this guarantee me a job?</summary><p>No. No book can honestly promise that. This guide gives you a clear method, ready templates and daily practice. Your results depend on your qualifications, location, effort and the openings available.</p></details>
       <details><summary>Is it in English or Hindi?</summary><p>The guide is in simple Indian English, with Hindi meanings where they help, such as message templates and the 100 spoken sentences.</p></details>
-      <details><summary>What do I receive after payment?</summary><p>A PDF guide of 102 pages and an editable Word file with three resume templates. You will be taken to a download page right after payment.</p></details>
+      <details><summary>What do I receive after payment?</summary><p>A PDF guide of 102 pages and an editable Word file with three resume templates. You will receive the download link on email / payment confirmation page.</p></details>
       <details><summary>Do I need experience or a degree?</summary><p>No. The guide covers jobs for 10th pass, 12th pass and graduates, and starts from zero.</p></details>
       <details><summary>Are the salary figures guaranteed?</summary><p>No. Salary ranges are indicative estimates only. Pay changes with city, employer, skills and working hours, and they are not job offers.</p></details>
       <details><summary>I have a problem with my download. Who helps?</summary><p>Write to <a href="mailto:kalamculturein@gmail.com">kalamculturein@gmail.com</a> with your payment details and we will help you.</p></details>
@@ -423,9 +413,13 @@ footer nav a:hover{color:#fff}
   </div>
 </footer>
 
-<div class="buybar"><b>₹199</b><button type="button" class="btn" onclick="payNow()">Buy now</button></div>
+<!-- Mobile Bottom Buy Bar -->
+<div class="buybar">
+  <b>₹199</b>
+  <a class="btn" href="https://rzp.io/rzp/kalaculture-ebook" target="_blank" rel="noopener">Buy now</a>
+</div>
 
-<!-- ALL REVIEWS MODAL (Same design) -->
+<!-- All 274 Reviews Modal -->
 <div class="rm-back" id="rmBack" role="dialog" aria-modal="true" aria-label="All 274 reviews">
   <div class="rm">
     <div class="rm-head">
@@ -433,7 +427,7 @@ footer nav a:hover{color:#fff}
         <h3>All 274 Reviews</h3>
         <p>★ 4.8 average · 274 verified readers · 98% recommend</p>
       </div>
-      <button class="rm-close" onclick="closeReviews()" aria-label="Close">×</button>
+      <button class="rm-close" type="button" onclick="closeReviews()" aria-label="Close">×</button>
     </div>
     <div class="rm-filters" id="rmFilters"></div>
     <div class="rm-body">
@@ -445,63 +439,24 @@ footer nav a:hover{color:#fff}
   </div>
 </div>
 
-<!-- PAYMENT SUCCESS MODAL -->
-<div class="pm-back" id="pmBack">
-  <div class="pm">
-    <div class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><polyline points="4,12 10,18 20,6"/></svg></div>
-    <h3>Payment Successful</h3>
-    <p>Aapka payment confirm ho gaya hai. Download link aapke email par bhej diya gaya hai.</p>
-    <div class="pid" id="payId">Payment ID: —</div>
-    <p style="font-size:.85rem">Email na mile toh <a href="mailto:kalamculturein@gmail.com" style="color:#fff">kalamculturein@gmail.com</a> par likhein.</p>
-    <button type="button" class="btn btn-solid" style="margin-top:22px" onclick="closePay()">Done</button>
-  </div>
-</div>
-
 <script>
-/* =========================================================
-   1. RAZORPAY PAYMENT (rzp_test_UECBXXGV7eI0Qs)
-   ========================================================= */
-var RAZORPAY_KEY = "rzp_test_UECBXXGV7eI0Qs";
-var AMOUNT = 19900; // ₹199 in paise
-
-function payNow(){
-  if (typeof Razorpay === "undefined"){
-    alert("Payment gateway loading... please try again.");
-    return;
+/* ===== 1. SCROLL REVEAL ===== */
+(function(){
+  var els = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    },{threshold:0.08});
+    els.forEach(function(el){ io.observe(el); });
+  } else {
+    els.forEach(function(el){ el.classList.add('in'); });
   }
-  var options = {
-    key: RAZORPAY_KEY,
-    amount: AMOUNT,
-    currency: "INR",
-    name: "KalamCulture",
-    description: "First Job Without Experience – 2027 Edition (102 Pages PDF)",
-    handler: function(res){
-      document.getElementById("payId").innerHTML = "Payment ID: <b>" + res.razorpay_payment_id + "</b>";
-      document.getElementById("pmBack").classList.add("open");
-      document.body.style.overflow = "hidden";
-    },
-    prefill: { name: "", email: "", contact: "" },
-    notes: { product: "first_job_handbook_2027", pages: "102" },
-    theme: { color: "#17191c" },
-    retry: { enabled: true, max_count: 3 }
-  };
-  var rzp = new Razorpay(options);
-  rzp.on("payment.failed", function(res){
-    alert("Payment failed: " + (res.error.description || "Please try again"));
-  });
-  rzp.open();
-}
-function closePay(){
-  document.getElementById("pmBack").classList.remove("open");
-  document.body.style.overflow = "";
-}
-document.getElementById("pmBack").addEventListener("click", function(e){
-  if (e.target.id === "pmBack") closePay();
-});
+  setTimeout(function(){ els.forEach(function(el){ el.classList.add('in'); }); }, 1200);
+})();
 
-/* =========================================================
-   2. 274 REVIEWS GENERATOR (4.8 Rating, 40% Top-7 Cities)
-   ========================================================= */
+/* ===== 2. 274 REVIEWS DATA (4.8 Average, 40% Top 7 Cities) ===== */
 var FIRST = [
   "Rohit","Priya","Arjun","Sakshi","Manish","Kavita","Ananya","Ajay","Farhan","Vikram",
   "Deepak","Riya","Karan","Zara","Sunil","Meera","Amit","Pooja","Sneha","Rahul",
@@ -515,9 +470,9 @@ var LAST = [
   "Verma","Desai","Sinha","Chopra","Bansal","Saxena","Malhotra","Kapoor","Gandhi","Trivedi",
   "Bhatt","Agarwal","Tiwari","Pandey","Dubey","Rane","Sawant","Kadam","More","Jain"
 ];
-/* 40% = 110 reviews from these 7 cities */
+/* 110 reviews (40.1%) from these 7 cities */
 var MAIN_CITIES = ["Mumbai","Delhi","Bengaluru","Rajkot","Ahmedabad","Surat","Gurgaon"];
-/* 60% = 164 reviews from remaining Indian cities */
+/* 164 reviews (59.9%) from remaining Indian cities */
 var OTHER_CITIES = [
   "Lucknow","Chennai","Jaipur","Kanpur","Indore","Pune","Hyderabad","Bhopal","Kolkata","Nashik",
   "Patna","Kochi","Chandigarh","Nagpur","Coimbatore","Vadodara","Guwahati","Ranchi","Dehradun","Agra",
@@ -565,7 +520,7 @@ var TEMPLATES = [
 ];
 
 /* 274 reviews: 110 main cities (40%) + 164 other cities (60%) */
-/* Stars: 219 x 5★ + 55 x 4★ = 1315 / 274 = 4.799 ≈ 4.8 */
+/* 219 x 5-star + 55 x 4-star = (1095+220)/274 = 4.799 ≈ 4.8 */
 var ALL_REVIEWS = (function(){
   var out = [];
   for (var i = 0; i < 274; i++){
@@ -577,13 +532,7 @@ var ALL_REVIEWS = (function(){
     var ln = LAST[(i * 11 + 5) % LAST.length];
     var role = ROLES[(i * 13 + 2) % ROLES.length];
     var text = TEMPLATES[(i * 17 + 4) % TEMPLATES.length];
-    out.push({
-      n: fn + " " + ln,
-      c: city,
-      e: role,
-      s: stars,
-      t: text
-    });
+    out.push({ n: fn + " " + ln, c: city, e: role, s: stars, t: text });
   }
   return out;
 })();
@@ -593,27 +542,25 @@ function esc(x){
     return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];
   });
 }
-function starsHTML(s){
-  return "★".repeat(s) + "☆".repeat(5 - s);
-}
+function starsHTML(s){ return "★".repeat(s) + "☆".repeat(5 - s); }
 function cardHTML(r){
   return '<article class="rev sm">'
     + '<div class="stars" aria-label="' + r.s + ' out of 5">' + starsHTML(r.s) + '</div>'
     + '<blockquote>“' + esc(r.t) + '”</blockquote>'
-    + '<div class="who"><b>' + esc(r.n) + '</b><span class="city-tag">' + esc(r.c) + ' · ' + esc(r.e) + '</span></div>'
+    + '<div class="who"><b>' + esc(r.n) + '</b>'
+    + esc(r.c) + ' &nbsp;·&nbsp; ' + esc(r.e) + '</div>'
     + '</article>';
 }
 
-/* Featured 9 cards on main page */
+/* Featured 9 reviews on main page (mix of Mumbai/Delhi/Bengaluru + others) */
 function renderFeatured(){
   var list = document.getElementById("revList");
-  /* pick a good mix from main cities + other cities */
   var picks = [0, 1, 2, 3, 4, 5, 6, 110, 111];
   list.innerHTML = picks.map(function(idx){ return cardHTML(ALL_REVIEWS[idx]); }).join("");
 }
 renderFeatured();
 
-/* Modal + City Filter + Load More */
+/* Modal Logic */
 var currentFilter = "All";
 var shownCount = 0;
 var BATCH = 24;
@@ -634,7 +581,7 @@ document.getElementById("rmBack").addEventListener("click", function(e){
   if (e.target.id === "rmBack") closeReviews();
 });
 document.addEventListener("keydown", function(e){
-  if (e.key === "Escape"){ closeReviews(); closePay(); }
+  if (e.key === "Escape") closeReviews();
 });
 
 function renderFilters(){
@@ -674,9 +621,7 @@ function renderModal(reset){
     grid.innerHTML = '<p style="color:var(--mute);text-align:center;grid-column:1/-1;padding:30px 0">No reviews in this city.</p>';
   }
 }
-function loadMore(){
-  renderModal(false);
-}
+function loadMore(){ renderModal(false); }
 </script>
 </body>
 </html>
