@@ -379,7 +379,7 @@ footer nav a:hover{color:#fff}
         <li>Printable worksheets, checklists and trackers</li>
         <li>Download page access right after payment</li>
       </ul>
-      <a class="btn btn-solid btn-block" href="https://rzp.io/rzp/kalaculture-ebook" target="_blank" rel="noopener">Secure your access</a>
+      <a class="btn btn-solid btn-block" href="https://rzp.io/rzp/kalamculture-ebook" target="_blank" rel="noopener">Secure your access</a>
       <p class="secure">Already bought? <a href="login.html" style="color:#fff">Login to download</a></p>
     </div>
   </div>
@@ -416,7 +416,7 @@ footer nav a:hover{color:#fff}
 <!-- Mobile Bottom Buy Bar -->
 <div class="buybar">
   <b>₹199</b>
-  <a class="btn" href="https://rzp.io/rzp/kalaculture-ebook" target="_blank" rel="noopener">Buy now</a>
+  <a class="btn" href="https://rzp.io/rzp/kalamculture-ebook" target="_blank" rel="noopener">Buy now</a>
 </div>
 
 <!-- All 274 Reviews Modal -->
@@ -470,9 +470,7 @@ var LAST = [
   "Verma","Desai","Sinha","Chopra","Bansal","Saxena","Malhotra","Kapoor","Gandhi","Trivedi",
   "Bhatt","Agarwal","Tiwari","Pandey","Dubey","Rane","Sawant","Kadam","More","Jain"
 ];
-/* 110 reviews (40.1%) from these 7 cities */
 var MAIN_CITIES = ["Mumbai","Delhi","Bengaluru","Rajkot","Ahmedabad","Surat","Gurgaon"];
-/* 164 reviews (59.9%) from remaining Indian cities */
 var OTHER_CITIES = [
   "Lucknow","Chennai","Jaipur","Kanpur","Indore","Pune","Hyderabad","Bhopal","Kolkata","Nashik",
   "Patna","Kochi","Chandigarh","Nagpur","Coimbatore","Vadodara","Guwahati","Ranchi","Dehradun","Agra",
@@ -519,8 +517,6 @@ var TEMPLATES = [
   "Billing executive job mila. Chapter 4 ka resume template, Chapter 5 ka WhatsApp script — perfect combo."
 ];
 
-/* 274 reviews: 110 main cities (40%) + 164 other cities (60%) */
-/* 219 x 5-star + 55 x 4-star = (1095+220)/274 = 4.799 ≈ 4.8 */
 var ALL_REVIEWS = (function(){
   var out = [];
   for (var i = 0; i < 274; i++){
@@ -552,7 +548,6 @@ function cardHTML(r){
     + '</article>';
 }
 
-/* Featured 9 reviews on main page (mix of Mumbai/Delhi/Bengaluru + others) */
 function renderFeatured(){
   var list = document.getElementById("revList");
   var picks = [0, 1, 2, 3, 4, 5, 6, 110, 111];
@@ -560,7 +555,6 @@ function renderFeatured(){
 }
 renderFeatured();
 
-/* Modal Logic */
 var currentFilter = "All";
 var shownCount = 0;
 var BATCH = 24;
