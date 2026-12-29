@@ -4,17 +4,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <meta name="theme-color" content="#0a0c0f">
-<title>Hindi → English Audio Course — KalamCulture</title>
+<title>Hindi → English — 30 Sessions × 30 Min | KalamCulture</title>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0a0c0f;--bg2:#12151a;--card:#161a20;--card2:#1c2128;--line:#262b33;--text:#f0ede8;--mute:#9a9fa8;--dim:#656b75;--gold:#c9a96a;--gold2:#e4c47c;--green:#4ade80;--red:#ef4444;--blue:#60a5fa}
+:root{--bg:#0a0c0f;--bg2:#12151a;--card:#161a20;--card2:#1c2128;--line:#262b33;--text:#f0ede8;--mute:#9a9fa8;--dim:#656b75;--gold:#c9a96a;--gold2:#e4c47c;--green:#4ade80;--red:#ef4444;--blue:#60a5fa;--purple:#a78bfa}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{background:var(--bg);color:var(--text);font-family:Inter,'Noto Sans Devanagari',system-ui,sans-serif;font-size:16px;line-height:1.6;overflow-x:hidden;min-height:100vh;background-image:radial-gradient(ellipse 80% 50% at 50% -10%,rgba(201,169,106,.08),transparent 60%);background-attachment:fixed}
 a{color:inherit;text-decoration:none}
 button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
 .wrap{width:min(920px,100% - 28px);margin:0 auto}
-header{position:sticky;top:0;z-index:50;background:rgba(10,12,15,.88);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:50;background:rgba(10,12,15,.9);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:58px;gap:14px}
 .logo{font-family:'DM Serif Display',Georgia,serif;font-size:1.25rem;letter-spacing:.03em;text-transform:uppercase}
 .logo span{color:var(--mute)}
@@ -26,22 +26,21 @@ header{position:sticky;top:0;z-index:50;background:rgba(10,12,15,.88);backdrop-f
 @keyframes blink{50%{opacity:.35}}
 .hero h1{font-family:'DM Serif Display',Georgia,serif;font-size:clamp(2rem,5.5vw,3rem);font-weight:400;line-height:1.12;letter-spacing:-.01em;margin-bottom:12px}
 .hero h1 em{font-style:italic;color:var(--gold2)}
-.hero p{color:var(--mute);font-size:.96rem;max-width:560px;margin:0 auto;line-height:1.65}
+.hero p{color:var(--mute);font-size:.96rem;max-width:600px;margin:0 auto;line-height:1.65}
 .hero p b{color:var(--text)}
 .voice-bar{background:var(--card);border:1px solid var(--line);padding:14px 18px;margin-bottom:20px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
 .voice-bar .lbl{font-family:'JetBrains Mono',monospace;font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:600}
-.voice-bar select{background:var(--bg);border:1px solid var(--line);color:var(--text);padding:8px 12px;font-family:inherit;font-size:.8rem;border-radius:2px;max-width:220px;cursor:pointer}
+.voice-bar select{background:var(--bg);border:1px solid var(--line);color:var(--text);padding:8px 12px;font-family:inherit;font-size:.8rem;border-radius:2px;max-width:240px;cursor:pointer}
 .voice-bar select:focus{outline:none;border-color:var(--gold)}
 .test-btn{background:var(--gold);color:#0a0c0f;padding:9px 16px;font-family:'JetBrains Mono',monospace;font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;border-radius:2px}
 .test-btn:hover{background:var(--gold2)}
 .voice-status{font-family:'JetBrains Mono',monospace;font-size:.62rem;color:var(--mute);letter-spacing:.06em;margin-left:auto}
 .voice-status b{color:var(--green)}
 .voice-status.warn{color:#fbbf24}
-.voice-status.warn b{color:#fbbf24}
 .section-head{display:flex;align-items:baseline;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:24px 0 18px;padding-bottom:14px;border-bottom:1px solid var(--line)}
 .section-head h2{font-family:'DM Serif Display',Georgia,serif;font-size:1.4rem;font-weight:400;color:var(--text)}
 .section-head .count{font-family:'JetBrains Mono',monospace;font-size:.66rem;color:var(--mute);letter-spacing:.15em;text-transform:uppercase}
-.sessions{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px;margin-bottom:40px}
+.sessions{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin-bottom:40px}
 .sess{background:var(--card);border:1px solid var(--line);padding:14px 16px;cursor:pointer;transition:.25s;position:relative}
 .sess:hover{border-color:var(--gold);transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.35)}
 .sess.current{border-color:var(--gold);background:rgba(201,169,106,.05)}
@@ -49,8 +48,9 @@ header{position:sticky;top:0;z-index:50;background:rgba(10,12,15,.88);backdrop-f
 @keyframes pulsePlay{50%{opacity:.4}}
 .sess.done::after{content:"✓";position:absolute;top:10px;right:12px;color:var(--green);font-size:.9rem;font-weight:700}
 .sess-num{font-family:'JetBrains Mono',monospace;font-size:.58rem;letter-spacing:.18em;color:var(--gold);text-transform:uppercase;font-weight:600;margin-bottom:6px;display:block}
-.sess-title{font-family:'DM Serif Display',Georgia,serif;font-size:1rem;color:var(--text);line-height:1.25;margin-bottom:4px}
+.sess-title{font-family:'DM Serif Display',Georgia,serif;font-size:.98rem;color:var(--text);line-height:1.25;margin-bottom:4px}
 .sess-meta{font-family:'JetBrains Mono',monospace;font-size:.58rem;color:var(--dim);letter-spacing:.06em}
+.sess-phonics{font-family:'JetBrains Mono',monospace;font-size:.55rem;color:var(--purple);letter-spacing:.1em;margin-top:4px;display:block}
 .player{background:var(--card);border:1px solid var(--line);margin-bottom:36px;overflow:hidden;display:none}
 .player.active{display:block}
 .player-head{padding:18px 22px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;background:var(--card2)}
@@ -63,7 +63,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(10,12,15,.88);backdrop-f
 .player-timer .s.target{color:var(--gold)}
 .player-prog{height:2px;background:var(--bg);position:relative}
 .player-prog .fill{height:100%;background:linear-gradient(90deg,var(--gold),var(--gold2));width:0%;transition:width .3s ease;box-shadow:0 0 8px rgba(201,169,106,.5)}
-.now{padding:34px 24px 28px;min-height:310px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden}
+.now{padding:34px 24px 28px;min-height:340px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden}
 .now::before{content:"";position:absolute;top:50%;left:50%;width:380px;height:380px;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(201,169,106,.08),transparent 55%);opacity:0;transition:opacity .5s;pointer-events:none}
 .now.playing::before{opacity:1}
 .state-tag{font-family:'JetBrains Mono',monospace;font-size:.62rem;letter-spacing:.22em;color:var(--gold);text-transform:uppercase;font-weight:700;margin-bottom:16px;padding:5px 14px;border:1px solid rgba(201,169,106,.3);border-radius:100px;background:rgba(201,169,106,.04);position:relative;z-index:1}
@@ -80,6 +80,12 @@ header{position:sticky;top:0;z-index:50;background:rgba(10,12,15,.88);backdrop-f
 .tip-box.show{display:block}
 .tip-box .lbl{font-family:'JetBrains Mono',monospace;font-size:.56rem;letter-spacing:.18em;color:var(--gold);text-transform:uppercase;font-weight:600;margin-bottom:5px;display:block}
 .tip-box .tip-text{font-family:'Noto Sans Devanagari',serif;font-size:.88rem;color:var(--text);line-height:1.55}
+.phonics-box{margin-top:12px;padding:16px 20px;background:rgba(167,139,250,.06);border-left:2px solid var(--purple);max-width:540px;width:100%;text-align:left;position:relative;z-index:1;display:none}
+.phonics-box.show{display:block}
+.phonics-box .lbl{font-family:'JetBrains Mono',monospace;font-size:.56rem;letter-spacing:.18em;color:var(--purple);text-transform:uppercase;font-weight:600;margin-bottom:8px;display:block}
+.phonics-box .ph-word{font-family:'DM Serif Display',Georgia,serif;font-size:1.5rem;color:var(--text);margin-bottom:4px}
+.phonics-box .ph-say{font-family:'JetBrains Mono',monospace;font-size:.85rem;color:var(--purple);margin-bottom:4px}
+.phonics-box .ph-hi{font-family:'Noto Sans Devanagari',serif;font-size:.9rem;color:var(--mute)}
 .think-timer{display:none;margin-top:16px;flex-direction:column;align-items:center;gap:8px;position:relative;z-index:1}
 .think-timer.show{display:flex}
 .think-timer .num{font-family:'JetBrains Mono',monospace;font-size:2rem;font-weight:700;color:var(--gold);line-height:1;font-variant-numeric:tabular-nums}
@@ -110,11 +116,10 @@ header{position:sticky;top:0;z-index:50;background:rgba(10,12,15,.88);backdrop-f
 .completed p{color:var(--mute);font-size:.92rem;margin-bottom:16px}
 .footnote{padding:28px 0 40px;text-align:center;font-family:'JetBrains Mono',monospace;font-size:.64rem;color:var(--dim);letter-spacing:.06em;line-height:1.85}
 .footnote a{color:var(--mute);border-bottom:1px solid var(--line)}
-@media(max-width:640px){.wrap{width:calc(100% - 20px)}.hero{padding:36px 0 26px}.hero h1{font-size:1.75rem}.hi-prompt{font-size:1.35rem}.en-reveal{font-size:1.5rem}.sessions{grid-template-columns:1fr 1fr}.now{padding:26px 18px 24px;min-height:280px}.ctrl{padding:9px 13px;font-size:.64rem}.player-head{padding:14px 16px}.player-title h3{font-size:1.05rem}.player-timer .t{font-size:1.15rem}.waveform{height:32px;gap:3px}.waveform span{width:2px}.think-timer .num{font-size:1.6rem}.think-timer .bar{width:160px}.voice-bar{padding:12px 14px;gap:8px}.voice-status{width:100%;margin-left:0;text-align:center}}
+@media(max-width:640px){.wrap{width:calc(100% - 20px)}.hero{padding:36px 0 26px}.hero h1{font-size:1.7rem}.hi-prompt{font-size:1.35rem}.en-reveal{font-size:1.5rem}.sessions{grid-template-columns:1fr 1fr}.now{padding:26px 18px 24px;min-height:280px}.ctrl{padding:9px 13px;font-size:.64rem}.player-head{padding:14px 16px}.player-title h3{font-size:1.05rem}.player-timer .t{font-size:1.15rem}.waveform{height:32px;gap:3px}.waveform span{width:2px}.think-timer .num{font-size:1.6rem}.think-timer .bar{width:160px}.voice-bar{padding:12px 14px;gap:8px}.voice-status{width:100%;margin-left:0;text-align:center}}
 </style>
 </head>
 <body>
-
 <header>
   <div class="wrap nav">
     <a class="logo" href="index.html">Kalam<span>Culture</span></a>
@@ -124,9 +129,9 @@ header{position:sticky;top:0;z-index:50;background:rgba(10,12,15,.88);backdrop-f
 
 <section class="hero">
   <div class="wrap">
-    <div class="tag">Pimsleur-Style · 30 Sessions</div>
+    <div class="tag">30 Sessions · 30 Min Each · Pimsleur-Style</div>
     <h1>Hindi → English<br><em>सुनकर सीखिए</em></h1>
-    <p>Har session ~25–30 minute — <b>Hindi narrator samjhayega, pause dega, English answer milega, phir recall karega</b>. Spaced repetition, real human voice, background play.</p>
+    <p>Har session <b>30 minute</b> — Hindi narrator samjhayega, pause dega, English answer milega, phir <b>spaced repetition</b> se yaad karayega. Silent letters (psychology, knife) alag se sikhaye jayenge. Background play + Prev/Next + Lock screen controls.</p>
   </div>
 </section>
 
@@ -152,7 +157,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(10,12,15,.88);backdrop-f
       </div>
       <div class="player-timer">
         <div class="t" id="timer">00:00</div>
-        <span class="s target">of 30:00</span>
+        <span class="s target" id="timerTarget">of 30:00</span>
       </div>
     </div>
     <div class="player-prog"><div class="fill" id="progFill"></div></div>
@@ -169,6 +174,12 @@ header{position:sticky;top:0;z-index:50;background:rgba(10,12,15,.88);backdrop-f
       <div class="tip-box" id="tipBox">
         <span class="lbl">💡 Yaad rakhne ki trick</span>
         <div class="tip-text" id="tipText"></div>
+      </div>
+      <div class="phonics-box" id="phonicsBox">
+        <span class="lbl">🔤 Silent Letter</span>
+        <div class="ph-word" id="phWord"></div>
+        <div class="ph-say" id="phSay"></div>
+        <div class="ph-hi" id="phHi"></div>
       </div>
       <div class="think-timer" id="thinkTimer">
         <div class="num" id="thinkNum">5</div>
@@ -198,204 +209,305 @@ header{position:sticky;top:0;z-index:50;background:rgba(10,12,15,.88);backdrop-f
   </div>
 
   <div class="footnote">
-    <p>Voice: browser built-in TTS — Chrome/Edge me best.<br>
+    <p>Voice: Google TTS (neural, human-like) + SpeechSynthesis fallback.<br>
     Background me chalane ke liye screen on rakhein (mobile Chrome limitation).<br>
     <a href="index.html">← Back to Home</a></p>
   </div>
 </div>
 
+<audio id="audioEl" preload="auto"></audio>
+
 <script>
-/* ============================================================
-   30 SESSIONS — Compact data
+/* ================================================================
+   SESSIONS DATA — 30 sessions × 6 phrases
    Format: [hi, en, pron, example, exampleHi, tip]
-   ============================================================ */
+   Phonics: {s:"K", rule:"...", words:[[word, say, hi],...]}
+   ================================================================ */
 var SESSIONS = [
-{id:1,t:"Greetings",ph:[
-["नमस्ते","Hello","हेलो","Hello, how are you?","नमस्ते, आप कैसे हैं?","Hello = हेलो, same sound"],
+{i:1,t:"Greetings",ph:[
+["नमस्ते","Hello","हेलो","Hello, how are you?","नमस्ते, आप कैसे हैं?","Hello = हेलो"],
 ["सुप्रभात","Good morning","गुड मॉर्निंग","Good morning sir.","सुप्रभात सर।","Good(अच्छा)+Morning(सुबह)"],
-["धन्यवाद","Thank you","थैंक यू","Thank you for your help.","मदद के लिए धन्यवाद।","Thank(धन्य)+You(आप)"],
-["कृपया","Please","प्लीज़","Please help me.","कृपया मदद कीजिए।","English me सबसे polite शब्द"]
+["धन्यवाद","Thank you","थैंक यू","Thank you for your help.","मदद के लिए धन्यवाद।","Thank+You = आपका धन्यवाद"],
+["माफ़ कीजिए","Sorry","सॉरी","Sorry, I am late.","माफ़ कीजिए, देर हो गई।","Sorry = माफ़ी"],
+["कृपया","Please","प्लीज़","Please help me.","कृपया मदद कीजिए।","Polite शब्द"],
+["आप कैसे हैं?","How are you?","हाउ आर यू?","How are you, sir?","आप कैसे हैं, सर?","How+Are+You = कैसे हो"]
 ]},
-{id:2,t:"Introduction",ph:[
+{i:2,t:"Introduction",ph:[
 ["मेरा नाम ... है","My name is ...","माय नेम इज़ ...","My name is Rahul.","मेरा नाम राहुल है।","My(मेरा)+Name(नाम)+Is(है)"],
-["मैं भारत से हूँ","I am from India","आई एम फ्रॉम इंडिया","I am from India.","मैं भारत से हूँ।","I am(मैं हूँ)+From(से)"],
+["मैं भारत से हूँ","I am from India","आई एम फ्रॉम इंडिया","I am from India.","मैं भारत से हूँ।","I am+From = से हूँ"],
 ["मैं छात्र हूँ","I am a student","आई एम अ स्टूडेंट","I am a student.","मैं छात्र हूँ।","Student = छात्र"],
-["मैं फ्रेशर हूँ","I am a fresher","आई एम अ फ्रेशर","I am a fresher.","मैं फ्रेशर हूँ।","Fresher = बिना अनुभव"]
+["मैं काम करता हूँ","I work","आई वर्क","I work in a company.","मैं कंपनी में काम करता हूँ।","Work = काम"],
+["आपका नाम क्या है?","What is your name?","व्हाट इज़ योर नेम?","What is your name?","आपका नाम क्या है?","What+Your+Name"],
+["आपसे मिलकर अच्छा लगा","Nice to meet you","नाइस टू मीट यू","Nice to meet you.","आपसे मिलकर अच्छा लगा।","Nice(अच्छा)+Meet(मिलना)"]
 ]},
-{id:3,t:"Yes / No",ph:[
+{i:3,t:"Yes / No / Okay",ph:[
 ["हाँ","Yes","यस","Yes, I understand.","हाँ, मैं समझता हूँ।","Yes = यस"],
 ["नहीं","No","नो","No, thank you.","नहीं, धन्यवाद।","No = नो"],
 ["ठीक है","Okay","ओके","Okay, let's start.","ठीक है, शुरू करते हैं।","Okay = ओके"],
-["मुझे समझ नहीं आया","I don't understand","आई डोंट अंडरस्टैंड","I don't understand.","मुझे समझ नहीं आया।","Don't(नहीं)+Understand(समझना)"]
+["कोई बात नहीं","No problem","नो प्रॉब्लम","No problem at all.","कोई बात नहीं।","No+Problem = नो प्रॉब्लम"],
+["बिल्कुल","Absolutely","ऐब्सोल्यूटली","Yes, absolutely.","हाँ, बिल्कुल।","बिल्कुल = Absolutely"],
+["मुझे समझ नहीं आया","I don't understand","आई डोंट अंडरस्टैंड","I don't understand.","मुझे समझ नहीं आया।","Don't+Understand"]
 ]},
-{id:4,t:"Numbers",ph:[
+{i:4,t:"Numbers + Silent K",ph:[
 ["एक","One","वन","One day.","एक दिन।","One = वन"],
 ["दो","Two","टू","Two rupees.","दो रुपये।","Two = टू"],
 ["पाँच","Five","फ़ाइव","Five people.","पाँच लोग।","Five = फ़ाइव"],
-["दस","Ten","टेन","Ten minutes.","दस मिनट।","Ten = टेन"]
-]},
-{id:5,t:"Colors",ph:[
+["दस","Ten","टेन","Ten minutes.","दस मिनट।","Ten = टेन"],
+["सौ","Hundred","हंड्रेड","Hundred rupees.","सौ रुपये।","Hundred = हंड्रेड"],
+["हज़ार","Thousand","थाउज़ेंड","Thousand rupees.","हज़ार रुपये।","Thousand = थाउज़ेंड"]
+],phonic:{s:"K",rule:"K silent hota hai jab N se pehle aaye",words:[
+["knife","नाइफ़ (K silent)","चाकू"],
+["know","नो (K silent)","जानना"],
+["knee","नी (K silent)","घुटना"]
+]}},
+{i:5,t:"Colors",ph:[
 ["लाल","Red","रेड","The shirt is red.","शर्ट लाल है।","Red = रेड"],
 ["नीला","Blue","ब्लू","The sky is blue.","आसमान नीला है।","Blue = ब्लू"],
 ["हरा","Green","ग्रीन","The tree is green.","पेड़ हरा है।","Green = ग्रीन"],
-["पीला","Yellow","येलो","The flower is yellow.","फूल पीला है।","Yellow = येलो"]
+["पीला","Yellow","येलो","The flower is yellow.","फूल पीला है।","Yellow = येलो"],
+["काला","Black","ब्लैक","The cat is black.","बिल्ली काली है।","Black = ब्लैक"],
+["सफ़ेद","White","व्हाइट","The car is white.","गाड़ी सफ़ेद है।","White = व्हाइट"]
 ]},
-{id:6,t:"Family",ph:[
+{i:6,t:"Family",ph:[
 ["माँ","Mother","मदर","My mother is a teacher.","मेरी माँ शिक्षिका हैं।","Mother = मदर"],
 ["पिता","Father","फ़ादर","My father works in a bank.","मेरे पिता बैंक में काम करते हैं।","Father = फ़ादर"],
 ["भाई","Brother","ब्रदर","My brother is a student.","मेरा भाई छात्र है।","Brother = ब्रदर"],
-["बहन","Sister","सिस्टर","My sister is a nurse.","मेरी बहन नर्स है।","Sister = सिस्टर"]
+["बहन","Sister","सिस्टर","My sister is a nurse.","मेरी बहन नर्स है।","Sister = सिस्टर"],
+["दादा","Grandfather","ग्रैंडफ़ादर","My grandfather is old.","मेरे दादा बुज़ुर्ग हैं।","Grand+Father"],
+["दादी","Grandmother","ग्रैंडमदर","My grandmother cooks food.","मेरी दादी खाना बनाती हैं।","Grand+Mother"]
 ]},
-{id:7,t:"Food & Water",ph:[
+{i:7,t:"Food & Water",ph:[
 ["पानी","Water","वॉटर","I want water.","मुझे पानी चाहिए।","Water = वॉटर"],
 ["चाय","Tea","टी","I want tea.","मुझे चाय चाहिए।","Tea = टी (चाय नहीं)"],
 ["खाना","Food","फ़ूड","The food is good.","खाना अच्छा है।","Food = फ़ूड"],
-["भूख","Hunger","हंगर","I am hungry.","मुझे भूख लगी है।","Hungry = हंगरी"]
+["दूध","Milk","मिल्क","I drink milk.","मैं दूध पीता हूँ।","Milk = मिल्क"],
+["रोटी","Roti / Bread","रोटी / ब्रेड","I eat roti.","मैं रोटी खाता हूँ।","Bread = ब्रेड"],
+["मुझे ... चाहिए","I want ...","आई वॉन्ट ...","I want tea.","मुझे चाय चाहिए।","Want = चाहना"]
 ]},
-{id:8,t:"Home & Things",ph:[
-["घर","House","हाउस","My house is small.","मेरा घर छोटा है।","House = हाउस"],
-["कमरा","Room","रूम","This room is clean.","यह कमरा साफ़ है।","Room = रूम"],
-["कुर्सी","Chair","चेयर","Please sit on the chair.","कृपया कुर्सी पर बैठिए।","Chair = चेयर"],
-["किताब","Book","बुक","This book is good.","यह किताब अच्छी है।","Book = बुक"]
+{i:8,t:"Time + Silent H",ph:[
+["आज","Today","टुडे","Today is Monday.","आज सोमवार है।","Today = टुडे"],
+["कल","Tomorrow","टुमॉरो","Tomorrow is Tuesday.","कल मंगलवार है।","Tomorrow = टुमॉरो"],
+["सुबह","Morning","मॉर्निंग","Good morning.","सुप्रभात।","Morning = मॉर्निंग"],
+["शाम","Evening","ईवनिंग","Good evening.","शुभ संध्या।","Evening = ईवनिंग"],
+["रात","Night","नाइट","Good night.","शुभ रात्रि।","Night = नाइट"],
+["कितने बजे?","What time?","व्हाट टाइम?","What time is it?","कितने बजे हैं?","Time = टाइम"]
+],phonic:{s:"H",rule:"H silent hota hai kuch words me — jaise hour, honest",words:[
+["hour","आवर (H silent)","घंटा"],
+["honest","ऑनेस्ट (H silent)","ईमानदार"],
+["honor","ऑनर (H silent)","सम्मान"]
+]}},
+{i:9,t:"Days",ph:[
+["सोमवार","Monday","मंडे","Today is Monday.","आज सोमवार है।","Monday = मंडे"],
+["मंगलवार","Tuesday","ट्यूज़डे","Tomorrow is Tuesday.","कल मंगलवार है।","Tuesday = ट्यूज़डे"],
+["बुधवार","Wednesday","वेन्सडे","Wednesday is a holiday.","बुधवार छुट्टी है।","Wednesday = वेन्सडे"],
+["गुरुवार","Thursday","थर्सडे","Thursday is busy.","गुरुवार व्यस्त है।","Thursday = थर्सडे"],
+["शुक्रवार","Friday","फ़्राइडे","Friday is fun.","शुक्रवार मज़ेदार है।","Friday = फ़्राइडे"],
+["हर दिन","Every day","एवरी डे","I study every day.","मैं रोज़ पढ़ता हूँ।","Every+Day = रोज़"]
 ]},
-{id:9,t:"I Want / I Need",ph:[
-["मुझे ... चाहिए","I want ...","आई वॉन्ट ...","I want water.","मुझे पानी चाहिए।","Want = चाहना"],
-["मुझे ... की ज़रूरत है","I need ...","आई नीड ...","I need a job.","मुझे नौकरी की ज़रूरत है।","Need = ज़रूरत"],
-["मेरे पास ... है","I have ...","आई हैव ...","I have a book.","मेरे पास किताब है।","Have = पास होना"],
-["मुझे ... पसंद है","I like ...","आई लाइक ...","I like tea.","मुझे चाय पसंद है।","Like = पसंद"]
-]},
-{id:10,t:"Market & Money",ph:[
-["कितना?","How much?","हाउ मच?","How much is this?","यह कितने का है?","How+Much = कितना"],
-["महंगा","Expensive","एक्सपेंसिव","This is very expensive.","यह बहुत महंगा है।","Expensive = महंगा"],
-["सस्ता","Cheap","चीप","This is cheap.","यह सस्ता है।","Cheap = चीप"],
-["पैसा","Money","मनी","I have no money.","मेरे पास पैसा नहीं है।","Money = मनी"]
-]},
-{id:11,t:"Verbs (Do)",ph:[
+{i:10,t:"Basic Verbs",ph:[
 ["जाना","To go","टू गो","I go to office.","मैं ऑफिस जाता हूँ।","Go = गो"],
 ["आना","To come","टू कम","Come here.","यहाँ आओ।","Come = कम"],
 ["खाना","To eat","टू ईट","I eat food.","मैं खाना खाता हूँ।","Eat = ईट"],
-["पीना","To drink","टू ड्रिंक","I drink water.","मैं पानी पीता हूँ।","Drink = ड्रिंक"]
+["पीना","To drink","टू ड्रिंक","I drink water.","मैं पानी पीता हूँ।","Drink = ड्रिंक"],
+["सोना","To sleep","टू स्लीप","I sleep at night.","मैं रात को सोता हूँ।","Sleep = स्लीप"],
+["पढ़ना","To read","टू रीड","I read books.","मैं किताबें पढ़ता हूँ।","Read = रीड"]
 ]},
-{id:12,t:"More Verbs",ph:[
+{i:11,t:"More Verbs",ph:[
+["लिखना","To write","टू राइट","I write a letter.","मैं चिट्ठी लिखता हूँ।","Write = राइट"],
 ["बोलना","To speak","टू स्पीक","I speak Hindi.","मैं हिंदी बोलता हूँ।","Speak = स्पीक"],
 ["सुनना","To listen","टू लिसन","Listen carefully.","ध्यान से सुनो।","Listen = लिसन"],
 ["देखना","To see","टू सी","See you tomorrow.","कल मिलते हैं।","See = सी"],
+["समझना","To understand","टू अंडरस्टैंड","I understand.","मैं समझता हूँ।","Under+Stand = नीचे तक पकड़ = समझ"],
 ["सीखना","To learn","टू लर्न","I want to learn English.","मैं English सीखना चाहता हूँ।","Learn = लर्न"]
 ]},
-{id:13,t:"Question Words",ph:[
-["क्या?","What?","व्हाट?","What is this?","यह क्या है?","What = व्हाट"],
-["कौन?","Who?","हू?","Who is that man?","वह आदमी कौन है?","Who = हू"],
-["कहाँ?","Where?","व्हेयर?","Where is the station?","स्टेशन कहाँ है?","Where = व्हेयर"],
-["कैसे?","How?","हाउ?","How are you?","आप कैसे हैं?","How = हाउ"]
-]},
-{id:14,t:"Common Phrases",ph:[
-["क्या हुआ?","What happened?","व्हाट हैपन्ड?","What happened?","क्या हुआ?","Happened = हैपन्ड"],
-["कितने बजे?","What time?","व्हाट टाइम?","What time is it?","कितने बजे हैं?","Time = टाइम"],
-["मुझे नहीं पता","I don't know","आई डोंट नो","I don't know.","मुझे नहीं पता।","Know = नो"],
-["एक मिनट","One minute","वन मिनट","One minute, please.","एक मिनट, कृपया।","One+Minute = एक मिनट"]
-]},
-{id:15,t:"Directions",ph:[
-["बाएँ","Left","लेफ़्ट","Turn left.","बाएँ मुड़िए।","Left = लेफ़्ट"],
-["दाएँ","Right","राइट","Turn right.","दाएँ मुड़िए।","Right = राइट"],
-["सीधे","Straight","स्ट्रेट","Go straight.","सीधे जाइए।","Straight = स्ट्रेट"],
-["पास","Near","नियर","It is near.","यह पास है।","Near = नियर"]
-]},
-{id:16,t:"Places",ph:[
-["बाज़ार","Market","मार्केट","I go to the market.","मैं बाज़ार जाता हूँ।","Market = मार्केट"],
-["बैंक","Bank","बैंक","Where is the bank?","बैंक कहाँ है?","Bank = बैंक"],
-["अस्पताल","Hospital","हॉस्पिटल","Take me to the hospital.","मुझे अस्पताल ले चलिए।","Hospital = हॉस्पिटल"],
-["स्कूल","School","स्कूल","My school is near.","मेरा स्कूल पास है।","School = स्कूल"]
-]},
-{id:17,t:"Travel",ph:[
+{i:12,t:"Travel + Silent W",ph:[
 ["टिकट","Ticket","टिकट","One ticket, please.","एक टिकट दीजिए।","Ticket = टिकट"],
 ["बस","Bus","बस","This is my bus.","यह मेरी बस है।","Bus = बस"],
 ["ट्रेन","Train","ट्रेन","The train is late.","ट्रेन देर से है।","Train = ट्रेन"],
-["किराया","Fare","फ़ेयर","What is the fare?","किराया कितना है?","Fare = फ़ेयर"]
+["किराया","Fare","फ़ेयर","What is the fare?","किराया कितना है?","Fare = फ़ेयर"],
+["मुझे ... जाना है","I want to go to ...","आई वॉन्ट टू गो टू ...","I want to go to Delhi.","मुझे दिल्ली जाना है।","Want+To+Go"],
+["यहाँ रोकिए","Stop here","स्टॉप हियर","Stop here, please.","यहाँ रोकिए, कृपया।","Stop+Here"]
+],phonic:{s:"W",rule:"W silent hota hai WR se shuru hone wale words me",words:[
+["write","राइट (W silent)","लिखना"],
+["wrong","रॉन्ग (W silent)","गलत"],
+["wrist","रिस्ट (W silent)","कलाई"]
+]}},
+{i:13,t:"Directions",ph:[
+["बाएँ","Left","लेफ़्ट","Turn left.","बाएँ मुड़िए।","Left = लेफ़्ट"],
+["दाएँ","Right","राइट","Turn right.","दाएँ मुड़िए।","Right = राइट"],
+["सीधे","Straight","स्ट्रेट","Go straight.","सीधे जाइए।","Straight = स्ट्रेट"],
+["पास","Near","नियर","It is near.","यह पास है।","Near = नियर"],
+["दूर","Far","फ़ार","It is far.","यह दूर है।","Far = फ़ार"],
+["स्टेशन कहाँ है?","Where is the station?","व्हेयर इज़ द स्टेशन?","Where is the station?","स्टेशन कहाँ है?","Where+Is+Station"]
 ]},
-{id:18,t:"Time",ph:[
-["आज","Today","टुडे","Today is Monday.","आज सोमवार है।","Today = टुडे"],
-["कल (आगे)","Tomorrow","टुमॉरो","Tomorrow is Tuesday.","कल मंगलवार है।","Tomorrow = टुमॉरो"],
-["सुबह","Morning","मॉर्निंग","Good morning.","सुप्रभात।","Morning = मॉर्निंग"],
-["रात","Night","नाइट","Good night.","शुभ रात्रि।","Night = नाइट"]
+{i:14,t:"Places",ph:[
+["बाज़ार","Market","मार्केट","I go to the market.","मैं बाज़ार जाता हूँ।","Market = मार्केट"],
+["बैंक","Bank","बैंक","Where is the bank?","बैंक कहाँ है?","Bank = बैंक"],
+["अस्पताल","Hospital","हॉस्पिटल","Take me to hospital.","मुझे अस्पताल ले चलिए।","Hospital = हॉस्पिटल"],
+["स्कूल","School","स्कूल","My school is near.","मेरा स्कूल पास है।","School = स्कूल"],
+["दुकान","Shop","शॉप","This shop is small.","यह दुकान छोटी है।","Shop = शॉप"],
+["घर","Home","होम","I am going home.","मैं घर जा रहा हूँ।","Home = होम"]
 ]},
-{id:19,t:"Job Basics",ph:[
-["नौकरी","Job","जॉब","I need a job.","मुझे नौकरी चाहिए।","Job = जॉब"],
-["काम","Work","वर्क","I have a lot of work.","मेरे पास बहुत काम है।","Work = वर्क"],
-["ऑफिस","Office","ऑफिस","I go to office.","मैं ऑफिस जाता हूँ।","Office = ऑफिस"],
-["सैलरी","Salary","सैलरी","What is the salary?","सैलरी कितनी है?","Salary = सैलरी"]
-]},
-{id:20,t:"Interview Start",ph:[
-["गुड मॉर्निंग सर","Good morning sir","गुड मॉर्निंग सर","Good morning sir, please have a seat.","गुड मॉर्निंग सर, कृपया बैठिए।","Greeting = अभिवादन"],
-["क्या मैं अंदर आ सकता हूँ?","May I come in?","मे आई कम इन?","May I come in, sir?","क्या मैं अंदर आ सकता हूँ, सर?","May I = क्या मैं सकता हूँ"],
-["कृपया बैठिए","Please have a seat","प्लीज़ हैव अ सीट","Please have a seat.","कृपया बैठिए।","Seat = कुर्सी"],
-["मैं अपने बारे में बताता हूँ","Let me tell you about myself","लेट मी टेल यू अबाउट माईसेल्फ़","Let me tell you about myself.","मैं अपने बारे में बताता हूँ।","Let me = मुझे करने दो"]
-]},
-{id:21,t:"Interview Answers",ph:[
-["मैं जल्दी सीख सकता हूँ","I can learn quickly","आई कैन लर्न क्विकली","I can learn quickly.","मैं जल्दी सीख सकता हूँ।","Quickly = जल्दी"],
-["मैं मेहनती हूँ","I am hardworking","आई एम हार्डवर्किंग","I am hardworking and honest.","मैं मेहनती और ईमानदार हूँ।","Hard+Working = मेहनती"],
-["मैं ईमानदार हूँ","I am honest","आई एम ऑनेस्ट","I am honest.","मैं ईमानदार हूँ।","Honest = ईमानदार"],
-["मैं तुरंत जॉइन कर सकता हूँ","I can join immediately","आई कैन जॉइन इमीडिएटली","I can join immediately.","मैं तुरंत जॉइन कर सकता हूँ।","Join = जुड़ना"]
-]},
-{id:22,t:"Phone & Email",ph:[
-["हैलो, मैं ... बोल रहा हूँ","Hello, I am ... speaking","हेलो, आई एम ... स्पीकिंग","Hello, I am Rahul speaking.","हैलो, मैं राहुल बोल रहा हूँ।","Speaking = बोल रहा हूँ"],
-["क्या मैं HR से बात कर सकता हूँ?","Can I speak to HR?","कैन आई स्पीक टू HR?","Can I speak to HR?","क्या मैं HR से बात कर सकता हूँ?","Speak to = से बात करना"],
-["कृपया वापस कॉल करें","Please call back","प्लीज़ कॉल बैक","Please call back later.","कृपया बाद में वापस कॉल करें।","Call+Back = वापस कॉल"],
-["मैं आपका इंतज़ार करूँगा","I will wait for your reply","आई विल वेट फ़ॉर योर रिप्लाई","I will wait for your reply.","मैं आपके जवाब का इंतज़ार करूँगा।","Reply = जवाब"]
-]},
-{id:23,t:"Office Talk",ph:[
-["मैंने काम पूरा किया","I completed the work","आई कम्पलीटेड द वर्क","I completed the work.","मैंने काम पूरा कर लिया।","Completed = पूरा किया"],
-["कृपया जाँच करें","Please check","प्लीज़ चेक","Please check and confirm.","कृपया जाँच कर पुष्टि करें।","Check = जाँचना"],
-["कृपया पुष्टि करें","Please confirm","प्लीज़ कन्फ़र्म","Please confirm the time.","कृपया समय की पुष्टि करें।","Confirm = पुष्टि करना"],
-["आपका दिन शुभ हो","Have a nice day","हैव अ नाइस डे","Have a nice day!","आपका दिन शुभ हो!","Nice+Day = अच्छा दिन"]
-]},
-{id:24,t:"Appointments",ph:[
-["मीटिंग कितने बजे है?","What time is the meeting?","व्हाट टाइम इज़ द मीटिंग?","What time is the meeting?","मीटिंग कितने बजे है?","Meeting = मीटिंग"],
-["कल सुबह 10 बजे","10 AM tomorrow","टेन ए एम टुमॉरो","The meeting is at 10 AM tomorrow.","मीटिंग कल सुबह 10 बजे है।","AM = सुबह"],
-["देर हो गई","I am late","आई एम लेट","Sorry, I am late.","माफ़ कीजिए, मुझे देर हो गई।","Late = देर"],
-["फिर मिलेंगे","See you again","सी यू अगेन","See you again tomorrow.","कल फिर मिलेंगे।","See+You+Again = फिर मिलेंगे"]
-]},
-{id:25,t:"Skills",ph:[
-["कौशल","Skill","स्किल","I have good skills.","मेरे पास अच्छे कौशल हैं।","Skill = स्किल"],
-["अनुभव","Experience","एक्सपीरियंस","I have no experience.","मेरे पास अनुभव नहीं है।","Experience = अनुभव"],
-["शिक्षा","Education","एजुकेशन","My education is B.Com.","मेरी शिक्षा B.Com है।","Education = पढ़ाई"],
-["डिग्री","Degree","डिग्री","I have a B.Com degree.","मेरे पास B.Com की डिग्री है।","Degree = उपाधि"]
-]},
-{id:26,t:"Requests",ph:[
-["कृपया मेरी मदद कीजिए","Please help me","प्लीज़ हेल्प मी","Please help me, sir.","कृपया मेरी मदद कीजिए, सर।","Help = मदद"],
-["क्या आप ... कर सकते हैं?","Can you ...?","कैन यू ...?","Can you help me?","क्या आप मेरी मदद कर सकते हैं?","Can+You = क्या आप कर सकते हैं"],
-["कृपया ... भेजिए","Please send ...","प्लीज़ सेंड ...","Please send the file.","कृपया फ़ाइल भेजिए।","Send = भेजना"],
-["आपका बहुत आभारी हूँ","I am very grateful","आई एम वेरी ग्रेटफ़ुल","I am very grateful for your help.","आपकी मदद के लिए बहुत आभारी हूँ।","Grateful = आभारी"]
-]},
-{id:27,t:"Responses",ph:[
-["हाँ, बिल्कुल","Yes, absolutely","यस, ऐब्सोल्यूटली","Yes, absolutely.","हाँ, बिल्कुल।","Absolutely = बिल्कुल"],
-["नहीं, धन्यवाद","No, thank you","नो, थैंक यू","No, thank you.","नहीं, धन्यवाद।","Politely मना करना"],
-["शायद","Maybe","मेबी","Maybe tomorrow.","शायद कल।","Maybe = शायद"],
-["हो जाएगा","It will be done","इट विल बी डन","Don't worry, it will be done.","चिंता मत करो, हो जाएगा।","Will be done = हो जाएगा"]
-]},
-{id:28,t:"Understanding",ph:[
-["कृपया धीरे बोलिए","Please speak slowly","प्लीज़ स्पीक स्लोली","Please speak slowly.","कृपया धीरे बोलिए।","Slowly = धीरे"],
-["कृपया दोहराइए","Please repeat","प्लीज़ रिपीट","Please repeat, sir.","कृपया दोहराइए, सर।","Repeat = दोहराना"],
-["मुझे समझ आ गया","I understood","आई अंडरस्टूड","I understood, thank you.","मुझे समझ आ गया, धन्यवाद।","Understood = समझ गया"],
-["क्या आप हिंदी बोलते हैं?","Do you speak Hindi?","डू यू स्पीक हिंदी?","Do you speak Hindi?","क्या आप हिंदी बोलते हैं?","Do you speak = क्या बोलते हैं"]
-]},
-{id:29,t:"Final Interview",ph:[
-["कृपया मुझे मौका दीजिए","Please give me a chance","प्लीज़ गिव मी अ चांस","Please give me a chance, sir.","कृपया मुझे मौका दीजिए, सर।","Chance = मौका"],
-["क्या मेरा इंटरव्यू तय हो गया है?","Is my interview scheduled?","इज़ माय इंटरव्यू शेड्यूल्ड?","Is my interview scheduled?","क्या मेरा इंटरव्यू तय हो गया है?","Scheduled = तय हुआ"],
-["मैं आपके जवाब का इंतज़ार करूँगा","I look forward to your reply","आई लुक फ़ॉरवर्ड टू योर रिप्लाई","I look forward to your reply.","मैं आपके जवाब का इंतज़ार करूँगा।","Look forward to = इंतज़ार"],
-["आपके समय के लिए धन्यवाद","Thank you for your time","थैंक यू फ़ॉर योर टाइम","Thank you for your time, sir.","आपके समय के लिए धन्यवाद, सर।","Time = समय"]
-]},
-{id:30,t:"Daily Practice",ph:[
-["मैं हर दिन अभ्यास करता हूँ","I practice every day","आई प्रैक्टिस एवरी डे","I practice every day.","मैं हर दिन अभ्यास करता हूँ।","Every day = रोज़"],
-["मैं English सीख रहा हूँ","I am learning English","आई एम लर्निंग इंग्लिश","I am learning English.","मैं English सीख रहा हूँ।","Learning = सीख रहा हूँ"],
-["मुझे English बोलनी आती है","I can speak English","आई कैन स्पीक इंग्लिश","Now I can speak English.","अब मुझे English बोलनी आती है।","Can speak = बोल सकता हूँ"],
-["धन्यवाद, मैं आगे बढ़ूँगा","Thank you, I will move forward","थैंक यू, आई विल मूव फ़ॉरवर्ड","Thank you, I will move forward.","धन्यवाद, मैं आगे बढ़ूँगा।","Move forward = आगे बढ़ना"]
+{i:15,t:"Question Words",ph:[
+["क्या?","What?","व्हाट?","What is this?","यह क्या है?","What = व्हाट"],
+["कौन?","Who?","हू?","Who is that man?","वह आदमी कौन है?","Who = हू"],
+["कहाँ?","Where?","व्हेयर?","Where is the station?","स्टेशन कहाँ है?","Where = व्हेयर"],
+["कब?","When?","व्हेन?","When will you come?","तुम कब आओगे?","When = व्हेन"],
+["कैसे?","How?","हाउ?","How are you?","आप कैसे हैं?","How = हाउ"],
+["क्यों?","Why?","व्हाय?","Why are you late?","तुम देर से क्यों आए?","Why = व्हाय"]
 ]}
+,{i:16,t:"Stranger Talk 1 — Directions + Silent L",ph:[
+["माफ़ कीजिए","Excuse me","एक्सक्यूज़ मी","Excuse me, sir.","माफ़ कीजिए, सर।","Excuse+Me = सुनिए"],
+["क्या आप मेरी मदद कर सकते हैं?","Can you help me?","कैन यू हेल्प मी?","Can you help me, please?","क्या आप मेरी मदद कर सकते हैं?","Can+You+Help+Me"],
+["मैं खो गया हूँ","I am lost","आई एम लॉस्ट","I am lost, please help.","मैं खो गया हूँ, मदद कीजिए।","Lost = खो गया"],
+["क्या यह पास है?","Is it near?","इज़ इट नियर?","Is it near here?","क्या यह यहाँ पास है?","Is+It+Near = क्या पास है"],
+["कितनी दूर है?","How far is it?","हाउ फ़ार इज़ इट?","How far is the market?","बाज़ार कितनी दूर है?","How+Far = कितनी दूर"],
+["स्टेशन कहाँ है?","Where is the station?","व्हेयर इज़ द स्टेशन?","Where is the station, please?","स्टेशन कहाँ है, कृपया?","Where+Is+Station"]
+],phonic:{s:"L",rule:"L silent hota hai walk, talk, half jaise words me",words:[
+["walk","वॉक (L silent)","चलना"],
+["talk","टॉक (L silent)","बात करना"],
+["half","हाफ़ (L silent)","आधा"]
+]}},
+{i:17,t:"Stranger Talk 2 — Asking Help",ph:[
+["कृपया मेरी मदद कीजिए","Please help me","प्लीज़ हेल्प मी","Please help me, sir.","कृपया मेरी मदद कीजिए, सर।","Help = मदद"],
+["मुझे ... चाहिए","I need ...","आई नीड ...","I need help.","मुझे मदद चाहिए।","Need = ज़रूरत"],
+["क्या आप ... जानते हैं?","Do you know ...?","डू यू नो ...?","Do you know this place?","क्या आप यह जगह जानते हैं?","Know = जानना"],
+["मैं समझा नहीं","I didn't understand","आई डिडन्ट अंडरस्टैंड","Sorry, I didn't understand.","माफ़ कीजिए, मैं समझा नहीं।","Didn't = नहीं (past)"],
+["कृपया धीरे बोलिए","Please speak slowly","प्लीज़ स्पीक स्लोली","Please speak slowly.","कृपया धीरे बोलिए।","Slowly = धीरे"],
+["कृपया दोहराइए","Please repeat","प्लीज़ रिपीट","Please repeat, sir.","कृपया दोहराइए, सर।","Repeat = दोहराना"]
+]},
+{i:18,t:"Stranger Talk 3 — Small Talk",ph:[
+["आपका नाम क्या है?","What is your name?","व्हाट इज़ योर नेम?","What is your name, sir?","आपका नाम क्या है, सर?","What+Your+Name"],
+["आप कहाँ से हैं?","Where are you from?","व्हेयर आर यू फ्रॉम?","Where are you from?","आप कहाँ से हैं?","Where+From = कहाँ से"],
+["आप क्या करते हैं?","What do you do?","व्हाट डू यू डू?","What do you do, sir?","आप क्या करते हैं, सर?","What+Do+You+Do = क्या काम"],
+["मैं ... से हूँ","I am from ...","आई एम फ्रॉम ...","I am from Mumbai.","मैं मुंबई से हूँ।","From = से"],
+["आपसे मिलकर अच्छा लगा","Nice to meet you","नाइस टू मीट यू","Nice to meet you.","आपसे मिलकर अच्छा लगा।","Nice+Meet"],
+["फिर मिलेंगे","See you again","सी यू अगेन","See you again.","फिर मिलेंगे।","See+Again"]
+]},
+{i:19,t:"Friends Talk 1 — Casual Greetings",ph:[
+["क्या हाल है?","What's up?","व्हाट्स अप?","Hey, what's up?","अरे, क्या हाल है?","What's+Up = क्या चल रहा है"],
+["सब ठीक?","All good?","ऑल गुड?","All good, brother?","सब ठीक, भाई?","All+Good = सब ठीक"],
+["क्या चल रहा है?","What's going on?","व्हाट्स गोइंग ऑन?","Hey, what's going on?","अरे, क्या चल रहा है?","Going+On"],
+["लंबे समय बाद!","Long time no see!","लॉन्ग टाइम नो सी!","Long time no see!","बहुत दिनों बाद मिले!"],"Long+Time = बहुत दिन"],
+["क्या हुआ?","What happened?","व्हाट हैपन्ड?","What happened, bro?","क्या हुआ, भाई?","Happened = हुआ"],
+["बहुत बढ़िया","Very good","वेरी गुड","Very good, friend!","बहुत बढ़िया, दोस्त!"],"Very+Good = बहुत अच्छा"]
+]},
+{i:20,t:"Friends 2 — Plans + Silent T",ph:[
+["क्या हम ... चलें?","Shall we go to ...?","शैल वी गो टू ...?","Shall we go to a movie?","क्या हम मूवी चलें?","Shall+We = क्या हम चलें"],
+["कब मिलेंगे?","When shall we meet?","व्हेन शैल वी मीट?","When shall we meet?","कब मिलेंगे?","When+Meet = कब मिलें"],
+["कल मिलते हैं","See you tomorrow","सी यू टुमॉरो","See you tomorrow, friend.","कल मिलते हैं, दोस्त।","See+Tomorrow"],
+["मैं आ जाऊँगा","I will come","आई विल कम","I will come at 5.","मैं 5 बजे आ जाऊँगा।","Will+Come"],
+["चलो चलते हैं","Let's go","लेट्स गो","Let's go to the market.","चलो बाज़ार चलते हैं।","Let's+Go"],
+["क्या तुम आ सकते हो?","Can you come?","कैन यू कम?","Can you come tomorrow?","क्या तुम कल आ सकते हो?","Can+You+Come"]
+],phonic:{s:"T",rule:"T silent hota hai listen, castle, often me",words:[
+["listen","लिसन (T silent)","सुनना"],
+["castle","कैसल (T silent)","महल"],
+["often","ऑफ़न (T silent)","अक्सर"]
+]}},
+{i:21,t:"Friends 3 — Sharing News",ph:[
+["मुझे नौकरी मिल गई","I got a job","आई गॉट अ जॉब","I got a job!","मुझे नौकरी मिल गई!","Got+Job = नौकरी मिली"],
+["बहुत बढ़िया!","Very good!","वेरी गुड!","Very good, congrats!","बहुत बढ़िया, बधाई!"],"Very+Good"],
+["बधाई हो!","Congratulations!","कन्ग्रैचुलेशंस!","Congratulations on your job!","नौकरी पर बधाई हो!","Congrats = बधाई"],
+["क्या बात है!","What a thing!","व्हाट अ थिंग!","What a thing, bro!","क्या बात है, भाई!"],"What+A+Thing"],
+["सच में?","Really?","रियली?","Really? That's great.","सच में? बहुत बढ़िया।","Really = सच में"],
+["मुझे बहुत खुशी हुई","I am very happy","आई एम वेरी हैप्पी","I am very happy for you.","मुझे तुम्हारे लिए बहुत खुशी हुई।","Happy = खुश"]
+]},
+{i:22,t:"Phone Conversation",ph:[
+["हैलो, मैं ... बोल रहा हूँ","Hello, I am ... speaking","हेलो, आई एम ... स्पीकिंग","Hello, I am Rahul speaking.","हैलो, मैं राहुल बोल रहा हूँ।","Speaking = बोल रहा हूँ"],
+["क्या मैं ... से बात कर सकता हूँ?","Can I speak to ...?","कैन आई स्पीक टू ...?","Can I speak to HR?","क्या मैं HR से बात कर सकता हूँ?","Speak+To"],
+["एक मिनट रुकिए","Wait a minute","वेट अ मिनट","Wait a minute, please.","एक मिनट रुकिए, कृपया।","Wait+Minute"],
+["मैं बाद में कॉल करूँगा","I will call later","आई विल कॉल लेटर","I will call later, sir.","मैं बाद में कॉल करूँगा, सर।","Call+Later"],
+["कृपया वापस कॉल करें","Please call back","प्लीज़ कॉल बैक","Please call back.","कृपया वापस कॉल करें।","Call+Back"],
+["संख्या गलत है","Wrong number","रॉन्ग नंबर","Sorry, wrong number.","माफ़ कीजिए, संख्या गलत है।","Wrong+Number"]
+]},
+{i:23,t:"Email Basics",ph:[
+["ईमेल भेज दीजिए","Please send an email","प्लीज़ सेंड एन ईमेल","Please send an email.","ईमेल भेज दीजिए।","Send+Email"],
+["मैंने ईमेल भेज दिया","I sent the email","आई सेंट द ईमेल","I sent the email.","मैंने ईमेल भेज दिया।","Sent = भेजा (past)"],
+["क्या आपको मिला?","Did you receive it?","डिड यू रिसीव इट?","Did you receive it?","क्या आपको मिला?","Receive = प्राप्त"],
+["कृपया जवाब दें","Please reply","प्लीज़ रिप्लाई","Please reply soon.","कृपया जल्दी जवाब दें।","Reply = जवाब"],
+["मैं इंतज़ार करूँगा","I will wait","आई विल वेट","I will wait for reply.","मैं जवाब का इंतज़ार करूँगा।","Wait = इंतज़ार"],
+["धन्यवाद","Thank you","थैंक यू","Thank you for email.","ईमेल के लिए धन्यवाद।","Thank+You"]
+]},
+{i:24,t:"Interview Intro + Silent P",ph:[
+["गुड मॉर्निंग सर","Good morning sir","गुड मॉर्निंग सर","Good morning sir, please sit.","गुड मॉर्निंग सर, बैठिए।","Greeting"],
+["मैं इंटरव्यू के लिए आया हूँ","I came for the interview","आई केम फ़ॉर द इंटरव्यू","I came for the interview.","मैं इंटरव्यू के लिए आया हूँ।","Came+For+Interview"],
+["क्या मैं अंदर आ सकता हूँ?","May I come in?","मे आई कम इन?","May I come in, sir?","क्या मैं अंदर आ सकता हूँ, सर?","May+I+Come+In"],
+["मैं अपने बारे में बताता हूँ","Let me tell about myself","लेट मी टेल अबाउट माईसेल्फ़","Let me tell about myself.","मैं अपने बारे में बताता हूँ।","Let+Me+Tell"],
+["मुझे ... में दिलचस्पी है","I am interested in ...","आई एम इंटरेस्टेड इन ...","I am interested in this job.","मुझे इस नौकरी में दिलचस्पी है।","Interested+In"],
+["कृपया बैठिए","Please sit","प्लीज़ सिट","Please sit down.","कृपया बैठिए।","Sit = बैठना"]
+],phonic:{s:"P",rule:"P silent hota hai psychology, pneumonia, receipt me",words:[
+["psychology","साइकोलॉजी (P silent)","मनोविज्ञान"],
+["pneumonia","न्यूमोनिया (P silent)","निमोनिया"],
+["receipt","रिसीट (P silent)","रसीद"]
+]}},
+{i:25,t:"Interview Answers",ph:[
+["मैं जल्दी सीख सकता हूँ","I can learn quickly","आई कैन लर्न क्विकली","I can learn quickly.","मैं जल्दी सीख सकता हूँ।","Learn+Quickly"],
+["मैं मेहनती हूँ","I am hardworking","आई एम हार्डवर्किंग","I am hardworking and honest.","मैं मेहनती और ईमानदार हूँ।","Hard+Working"],
+["मैं ईमानदार हूँ","I am honest","आई एम ऑनेस्ट","I am honest.","मैं ईमानदार हूँ।","Honest = ईमानदार"],
+["मैं टीम में काम कर सकता हूँ","I can work in a team","आई कैन वर्क इन अ टीम","I can work in a team.","मैं टीम में काम कर सकता हूँ।","Work+In+Team"],
+["मैं तुरंत जॉइन कर सकता हूँ","I can join immediately","आई कैन जॉइन इमीडिएटली","I can join immediately.","मैं तुरंत जॉइन कर सकता हूँ।","Join+Immediately"],
+["धन्यवाद सर","Thank you sir","थैंक यू सर","Thank you sir, have a nice day.","धन्यवाद सर, आपका दिन शुभ हो।","Thank+You+Sir"]
+]},
+{i:26,t:"Interview Questions",ph:[
+["क्या मेरा इंटरव्यू तय है?","Is my interview scheduled?","इज़ माय इंटरव्यू शेड्यूल्ड?","Is my interview scheduled?","क्या मेरा इंटरव्यू तय है?","Scheduled = तय"],
+["सैलरी कितनी होगी?","What will be the salary?","व्हाट विल बी द सैलरी?","What will be the salary?","सैलरी कितनी होगी?","Salary = वेतन"],
+["काम क्या होगा?","What will be the work?","व्हाट विल बी द वर्क?","What will be the work?","काम क्या होगा?","Work = काम"],
+["ट्रेनिंग मिलेगी?","Will I get training?","विल आई गेट ट्रेनिंग?","Will I get training?","ट्रेनिंग मिलेगी?","Training = प्रशिक्षण"],
+["कब जॉइन करूँ?","When should I join?","व्हेन शुड आई जॉइन?","When should I join?","कब जॉइन करूँ?","Join = जुड़ना"],
+["कोई सवाल?","Any questions?","एनी क्वेश्चन्स?","Any questions for us?","क्या कोई सवाल है?","Questions = सवाल"]
+]},
+{i:27,t:"Office Communication",ph:[
+["मैंने काम पूरा किया","I completed the work","आई कम्पलीटेड द वर्क","I completed the work.","मैंने काम पूरा किया।","Completed = पूरा"],
+["मैं इस पर काम कर रहा हूँ","I am working on it","आई एम वर्किंग ऑन इट","I am working on it.","मैं इस पर काम कर रहा हूँ।","Working+On"],
+["कृपया जाँच करें","Please check","प्लीज़ चेक","Please check and confirm.","कृपया जाँच कर पुष्टि करें।","Check = जाँच"],
+["कृपया पुष्टि करें","Please confirm","प्लीज़ कन्फ़र्म","Please confirm the time.","कृपया समय की पुष्टि करें।","Confirm = पुष्टि"],
+["मैं शाम तक भेज दूँगा","I will send by evening","आई विल सेंड बाय ईवनिंग","I will send by evening.","मैं शाम तक भेज दूँगा।","Send+By+Evening"],
+["आपका दिन शुभ हो","Have a nice day","हैव अ नाइस डे","Have a nice day!","आपका दिन शुभ हो!","Have+Nice+Day"]
+]},
+{i:28,t:"Daily Use + Silent S",ph:[
+["यह कितने का है?","How much is this?","हाउ मच इज़ दिस?","How much is this shirt?","यह शर्ट कितने की है?","How+Much"],
+["थोड़ा कम कीजिए","Please reduce a little","प्लीज़ रिड्यूस अ लिटिल","Please reduce a little.","थोड़ा कम कीजिए।","Reduce = कम"],
+["मुझे यह पसंद है","I like this","आई लाइक दिस","I like this shirt.","मुझे यह शर्ट पसंद है।","Like = पसंद"],
+["क्या यह ... है?","Is this ...?","इज़ दिस ...?","Is this cotton?","क्या यह कॉटन है?","Is+This"],
+["पैसे कहाँ दूँ?","Where to pay?","व्हेयर टू पे?","Where to pay, please?","पैसे कहाँ दूँ, कृपया?","Where+Pay"],
+["रसीद दीजिए","Please give receipt","प्लीज़ गिव रिसीट","Please give receipt.","रसीद दीजिए।","Receipt = रसीद"]
+],phonic:{s:"S",rule:"S silent hota hai island, aisle, debris me",words:[
+["island","आइलैंड (S silent)","द्वीप"],
+["aisle","आइल (S silent)","गलियारा"],
+["debris","डेब्री (S silent)","मलबा"]
+]}},
+{i:29,t:"Emergency & Help",ph:[
+["मदद!","Help!","हेल्प!","Help! Please help me.","मदद! कृपया मदद कीजिए।","Help = मदद"],
+["पुलिस को बुलाओ","Call the police","कॉल द पुलिस","Call the police, please.","पुलिस को बुलाओ, कृपया।","Police = पुलिस"],
+["डॉक्टर बुलाओ","Call a doctor","कॉल अ डॉक्टर","Call a doctor now.","अभी डॉक्टर बुलाओ।","Doctor = डॉक्टर"],
+["मुझे चोट लगी है","I am injured","आई एम इन्जर्ड","I am injured, help me.","मुझे चोट लगी है, मदद कीजिए।","Injured = घायल"],
+["मैं बीमार हूँ","I am sick","आई एम सिक","I am sick, need doctor.","मैं बीमार हूँ, डॉक्टर चाहिए।","Sick = बीमार"],
+["जल्दी करो!","Hurry up!","हरी अप!","Hurry up, please!","जल्दी करो, कृपया!","Hurry = जल्दी"]
+]},
+{i:30,t:"Review + Silent B + Confidence",ph:[
+["मैं English बोल सकता हूँ","I can speak English","आई कैन स्पीक इंग्लिश","Now I can speak English.","अब मैं English बोल सकता हूँ।","Can+Speak"],
+["मुझे आत्मविश्वास है","I am confident","आई एम कॉन्फ़िडेंट","I am confident now.","मुझे अब आत्मविश्वास है।","Confident = आत्मविश्वासी"],
+["मैं हर दिन अभ्यास करता हूँ","I practice every day","आई प्रैक्टिस एवरी डे","I practice every day.","मैं हर दिन अभ्यास करता हूँ।","Every+Day"],
+["मैं कोशिश करता रहूँगा","I will keep trying","आई विल कीप ट्राइंग","I will keep trying.","मैं कोशिश करता रहूँगा।","Keep+Trying"],
+["आपका बहुत आभारी हूँ","I am very grateful","आई एम वेरी ग्रेटफ़ुल","I am very grateful for your help.","आपकी मदद के लिए बहुत आभारी हूँ।","Grateful = आभारी"],
+["धन्यवाद, मैं आगे बढ़ूँगा","Thank you, I will move forward","थैंक यू, आई विल मूव फ़ॉरवर्ड","Thank you, I will move forward.","धन्यवाद, मैं आगे बढ़ूँगा।","Move+Forward"]
+],phonic:{s:"B",rule:"B silent hota hai debt, doubt, comb me",words:[
+["debt","डेट (B silent)","कर्ज़"],
+["doubt","डाउट (B silent)","संदेह"],
+["comb","कोम (B silent)","कंघी"]
+]}}
 ];
-
-/* ============================================================
-   STATE
-   ============================================================ */
+/* ================================================================
+   ENGINE — voice, timeline, player, controls
+   ================================================================ */
 var audioEl = document.getElementById('audioEl');
+var useGoogleTTS = true;
+var googleFails = 0;
+
+/* ---- Voice cache ---- */
+var voiceCache = { en: null, hi: null };
+
+/* ---- State ---- */
 var currentSession = null;
 var timeline = [];
 var tlIdx = 0;
@@ -405,415 +517,693 @@ var abortPlayer = false;
 var timerInterval = null;
 var elapsedSec = 0;
 var startTime = 0;
-var completedSessions = loadCompleted();
-var voiceCache = {en:null,hi:null};
-var wakeLock = null;
+var completedSessions = {};
 var silenceAudio = null;
+var wakeLock = null;
 
-/* DOM */
-var sessionList=document.getElementById('sessionList'),doneCount=document.getElementById('doneCount'),player=document.getElementById('player'),playerLbl=document.getElementById('playerLbl'),playerTitle=document.getElementById('playerTitle'),timer=document.getElementById('timer'),progFill=document.getElementById('progFill'),nowCard=document.getElementById('nowCard'),stateTag=document.getElementById('stateTag'),hiPrompt=document.getElementById('hiPrompt'),enReveal=document.getElementById('enReveal'),pronHint=document.getElementById('pronHint'),exampleBox=document.getElementById('exampleBox'),enEx=document.getElementById('enEx'),hiEx=document.getElementById('hiEx'),tipBox=document.getElementById('tipBox'),tipText=document.getElementById('tipText'),thinkTimer=document.getElementById('thinkTimer'),thinkNum=document.getElementById('thinkNum'),thinkBarFill=document.getElementById('thinkBarFill'),waveform=document.getElementById('waveform'),completedBox=document.getElementById('completedBox'),doneNum=document.getElementById('doneNum'),playBtn=document.getElementById('playBtn'),voiceSelect=document.getElementById('voiceSelect'),testBtn=document.getElementById('testBtn'),voiceStatus=document.getElementById('voiceStatus'),prevSessBtn=document.getElementById('prevSessBtn'),nextSessBtn=document.getElementById('nextSessBtn'),sessionLabel=document.getElementById('sessionLabel');
+/* ---- DOM ---- */
+var sessionList = document.getElementById('sessionList');
+var doneCount = document.getElementById('doneCount');
+var player = document.getElementById('player');
+var playerLbl = document.getElementById('playerLbl');
+var playerTitle = document.getElementById('playerTitle');
+var timer = document.getElementById('timer');
+var progFill = document.getElementById('progFill');
+var nowCard = document.getElementById('nowCard');
+var stateTag = document.getElementById('stateTag');
+var hiPrompt = document.getElementById('hiPrompt');
+var enReveal = document.getElementById('enReveal');
+var pronHint = document.getElementById('pronHint');
+var exampleBox = document.getElementById('exampleBox');
+var enEx = document.getElementById('enEx');
+var hiEx = document.getElementById('hiEx');
+var tipBox = document.getElementById('tipBox');
+var tipText = document.getElementById('tipText');
+var phonicsBox = document.getElementById('phonicsBox');
+var phWord = document.getElementById('phWord');
+var phSay = document.getElementById('phSay');
+var phHi = document.getElementById('phHi');
+var thinkTimer = document.getElementById('thinkTimer');
+var thinkNum = document.getElementById('thinkNum');
+var thinkBarFill = document.getElementById('thinkBarFill');
+var waveform = document.getElementById('waveform');
+var completedBox = document.getElementById('completedBox');
+var doneNum = document.getElementById('doneNum');
+var playBtn = document.getElementById('playBtn');
+var voiceSelect = document.getElementById('voiceSelect');
+var testBtn = document.getElementById('testBtn');
+var voiceStatus = document.getElementById('voiceStatus');
+var prevSessBtn = document.getElementById('prevSessBtn');
+var nextSessBtn = document.getElementById('nextSessBtn');
+var sessionLabel = document.getElementById('sessionLabel');
 
-/* ============================================================
-   VOICES
-   ============================================================ */
-function loadVoices(){
-  return new Promise(res=>{
-    if(!('speechSynthesis' in window)){voiceStatus.className='voice-status warn';voiceStatus.innerHTML='⚠️ No speech synthesis';return res([]);}
-    var v=speechSynthesis.getVoices();
-    if(v.length){return res(v);}
-    var done=false;
-    speechSynthesis.onvoiceschanged=()=>{if(!done){done=true;res(speechSynthesis.getVoices());}};
-    setTimeout(()=>{if(!done)res(speechSynthesis.getVoices());},2500);
+/* ---- Load completed ---- */
+function loadCompleted() {
+  try { return JSON.parse(localStorage.getItem('kc_eng30_done') || '{}'); }
+  catch(e) { return {}; }
+}
+function saveCompleted() {
+  try { localStorage.setItem('kc_eng30_done', JSON.stringify(completedSessions)); }
+  catch(e) {}
+}
+completedSessions = loadCompleted();
+
+/* ---- Voice loading ---- */
+function loadVoices() {
+  return new Promise(function(resolve) {
+    if (!('speechSynthesis' in window)) return resolve([]);
+    var v = speechSynthesis.getVoices();
+    if (v.length) return resolve(v);
+    var done = false;
+    speechSynthesis.onvoiceschanged = function() {
+      if (!done) { done = true; resolve(speechSynthesis.getVoices()); }
+    };
+    setTimeout(function() { if (!done) resolve(speechSynthesis.getVoices()); }, 2500);
   });
 }
-function pickVoice(lang,voices){
-  if(!voices.length)return null;
-  if(lang==='en'){
-    return voices.find(v=>v.name==='Google US English')||voices.find(v=>v.name.includes('Google')&&v.lang.startsWith('en'))||voices.find(v=>v.lang==='en-IN')||voices.find(v=>v.lang.startsWith('en'));
-  }else{
-    return voices.find(v=>v.name==='Google हिन्दी')||voices.find(v=>v.name.includes('Google')&&v.lang.startsWith('hi'))||voices.find(v=>v.lang==='hi-IN')||voices.find(v=>v.lang.startsWith('hi'))||voices.find(v=>v.name.includes('Google'));
+
+function pickVoice(lang, voices) {
+  if (!voices.length) return null;
+  if (lang === 'en') {
+    return voices.find(function(v){ return v.name === 'Google US English'; })
+        || voices.find(function(v){ return v.name === 'Google UK English Female'; })
+        || voices.find(function(v){ return v.name.indexOf('Google') !== -1 && v.lang.indexOf('en') === 0; })
+        || voices.find(function(v){ return v.lang === 'en-IN'; })
+        || voices.find(function(v){ return v.lang.indexOf('en') === 0; });
+  } else {
+    return voices.find(function(v){ return v.name === 'Google हिन्दी'; })
+        || voices.find(function(v){ return v.name.indexOf('Google') !== -1 && v.lang.indexOf('hi') === 0; })
+        || voices.find(function(v){ return v.lang === 'hi-IN'; })
+        || voices.find(function(v){ return v.lang.indexOf('hi') === 0; });
   }
 }
-function populateVoiceSelect(voices){
-  if(!voices.length){voiceSelect.innerHTML='<option>No voices</option>';return;}
-  var en=voices.filter(v=>/^en/i.test(v.lang)),hi=voices.filter(v=>/^hi/i.test(v.lang));
-  var html='<optgroup label="English">';
-  en.forEach(v=>{html+=`<option value="en::${v.name}">${v.name}</option>`;});
-  html+='</optgroup>';
-  if(hi.length){html+='<optgroup label="Hindi">';hi.forEach(v=>{html+=`<option value="hi::${v.name}">${v.name}</option>`;});html+='</optgroup>';}
-  voiceSelect.innerHTML=html;
-}
-function setVoiceFromSelect(){
-  var val=voiceSelect.value;if(!val||!val.includes('::'))return;
-  var parts=val.split('::');var lang=parts[0],name=parts[1];
-  var v=speechSynthesis.getVoices().find(x=>x.name===name);
-  if(v){voiceCache[lang]=v;voiceStatus.className='voice-status';voiceStatus.innerHTML=`✅ <b>${v.name}</b>`;}
-}
-voiceSelect.addEventListener('change',setVoiceFromSelect);
 
-/* ============================================================
-   SPEAK
-   ============================================================ */
-function speak(text,lang){
-  return new Promise(res=>{
-    if(!('speechSynthesis' in window))return res();
-    if(speechSynthesis.paused)speechSynthesis.resume();
+function populateVoiceSelect(voices) {
+  if (!voices.length) {
+    voiceSelect.innerHTML = '<option>No voices</option>';
+    return;
+  }
+  var en = voices.filter(function(v){ return /^en/i.test(v.lang); });
+  var hi = voices.filter(function(v){ return /^hi/i.test(v.lang); });
+  var html = '<optgroup label="English">';
+  en.forEach(function(v) {
+    html += '<option value="en::' + v.name + '">' + v.name + ' (' + v.lang + ')</option>';
+  });
+  html += '</optgroup>';
+  if (hi.length) {
+    html += '<optgroup label="Hindi">';
+    hi.forEach(function(v) {
+      html += '<option value="hi::' + v.name + '">' + v.name + ' (' + v.lang + ')</option>';
+    });
+    html += '</optgroup>';
+  }
+  voiceSelect.innerHTML = html;
+}
+
+function setVoiceFromSelect() {
+  var val = voiceSelect.value;
+  if (!val || val.indexOf('::') === -1) return;
+  var parts = val.split('::');
+  var lang = parts[0], name = parts[1];
+  var voices = speechSynthesis.getVoices();
+  var v = voices.find(function(x){ return x.name === name; });
+  if (v) {
+    voiceCache[lang] = v;
+    voiceStatus.className = 'voice-status';
+    voiceStatus.innerHTML = '✅ <b>' + v.name + '</b>';
+  }
+}
+voiceSelect.addEventListener('change', setVoiceFromSelect);
+
+/* ---- Google TTS ---- */
+function speakGoogle(text, lang) {
+  return new Promise(function(resolve, reject) {
+    var url = 'https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=' + lang + '&q=' + encodeURIComponent(text);
+    audioEl.src = url;
+    var settled = false;
+    function cleanup() {
+      audioEl.removeEventListener('ended', onEnd);
+      audioEl.removeEventListener('error', onErr);
+    }
+    function finish(ok) {
+      if (settled) return;
+      settled = true;
+      cleanup();
+      if (ok) resolve(); else reject(new Error('TTS failed'));
+    }
+    function onEnd() { finish(true); }
+    function onErr() { finish(false); }
+    audioEl.addEventListener('ended', onEnd);
+    audioEl.addEventListener('error', onErr);
+    var playPromise = audioEl.play();
+    if (playPromise && playPromise.catch) {
+      playPromise.catch(function(){ finish(false); });
+    }
+    setTimeout(function(){ finish(true); }, Math.max(8000, text.length * 350));
+  });
+}
+
+/* ---- Browser TTS fallback ---- */
+function speakBrowser(text, lang) {
+  return new Promise(function(resolve) {
+    if (!('speechSynthesis' in window)) return resolve();
     speechSynthesis.cancel();
-    var u=new SpeechSynthesisUtterance(text);
-    var v=voiceCache[lang]||pickVoice(lang,speechSynthesis.getVoices());
-    if(v){u.voice=v;u.lang=v.lang;}else{u.lang=lang==='hi'?'hi-IN':'en-IN';}
-    u.rate=lang==='hi'?0.88:0.92;u.pitch=1;u.volume=1;
-    var done=false;var finish=()=>{if(!done){done=true;res();}};
-    u.onend=finish;u.onerror=finish;
-    setTimeout(finish,Math.max(8000,text.length*280));
-    try{speechSynthesis.speak(u);}catch(e){finish();}
+    var u = new SpeechSynthesisUtterance(text);
+    var v = voiceCache[lang] || pickVoice(lang, speechSynthesis.getVoices());
+    if (v) { u.voice = v; u.lang = v.lang; }
+    else { u.lang = lang === 'hi' ? 'hi-IN' : 'en-IN'; }
+    u.rate = lang === 'hi' ? 0.9 : 0.92;
+    u.pitch = 1;
+    u.volume = 1;
+    var done = false;
+    function finish() { if (!done) { done = true; resolve(); } }
+    u.onend = finish;
+    u.onerror = finish;
+    setTimeout(finish, Math.max(8000, text.length * 300));
+    try { speechSynthesis.speak(u); } catch(e) { finish(); }
   });
 }
 
-/* ============================================================
-   KEEP-ALIVE (silence + wake lock)
-   ============================================================ */
-function createSilenceWav(){
-  var sr=8000,dur=1,n=sr*dur,buf=new ArrayBuffer(44+n*2),view=new DataView(buf);
-  var ws=(o,s)=>{for(var i=0;i<s.length;i++)view.setUint8(o+i,s.charCodeAt(i));};
-  ws(0,'RIFF');view.setUint32(4,36+n*2,true);ws(8,'WAVE');ws(12,'fmt ');view.setUint32(16,16,true);view.setUint16(20,1,true);view.setUint16(22,1,true);view.setUint32(24,sr,true);view.setUint32(28,sr*2,true);view.setUint16(32,2,true);view.setUint16(34,16,true);ws(36,'data');view.setUint32(40,n*2,true);
-  return new Blob([buf],{type:'audio/wav'});
-}
-function startKeepAlive(){
-  if(!silenceAudio){var url=URL.createObjectURL(createSilenceWav());silenceAudio=new Audio(url);silenceAudio.loop=true;silenceAudio.volume=0.001;}
-  silenceAudio.play().catch(()=>{});
-  if('wakeLock' in navigator){navigator.wakeLock.request('screen').then(l=>{wakeLock=l;}).catch(()=>{});}
-}
-function stopKeepAlive(){
-  if(silenceAudio)silenceAudio.pause();
-  if(wakeLock){wakeLock.release().catch(()=>{});wakeLock=null;}
+/* ---- Master speak ---- */
+function speak(text, lang) {
+  if (useGoogleTTS && googleFails < 3) {
+    return speakGoogle(text, lang).then(function() {
+      googleFails = 0;
+    }).catch(function() {
+      googleFails++;
+      if (googleFails >= 3) {
+        voiceStatus.className = 'voice-status warn';
+        voiceStatus.innerHTML = '⚠️ Google TTS failed — using browser voice';
+      }
+      return speakBrowser(text, lang);
+    });
+  }
+  return speakBrowser(text, lang);
 }
 
-/* ============================================================
-   MEDIA SESSION
-   ============================================================ */
-if('mediaSession' in navigator){
-  navigator.mediaSession.metadata=new MediaMetadata({title:'Hindi → English Audio',artist:'KalamCulture',album:'30 Sessions'});
-  navigator.mediaSession.setActionHandler('play',()=>{if(!isPlaying)togglePlay();});
-  navigator.mediaSession.setActionHandler('pause',()=>{if(isPlaying&&!isPaused)togglePlay();});
-  navigator.mediaSession.setActionHandler('previoustrack',()=>prevSession());
-  navigator.mediaSession.setActionHandler('nexttrack',()=>nextSession());
+/* ---- Keep-alive (background) ---- */
+function createSilenceWav() {
+  var sr = 8000, dur = 1, n = sr * dur;
+  var buf = new ArrayBuffer(44 + n * 2);
+  var view = new DataView(buf);
+  function ws(o, s) { for (var i = 0; i < s.length; i++) view.setUint8(o + i, s.charCodeAt(i)); }
+  ws(0, 'RIFF'); view.setUint32(4, 36 + n * 2, true); ws(8, 'WAVE');
+  ws(12, 'fmt '); view.setUint32(16, 16, true); view.setUint16(20, 1, true);
+  view.setUint16(22, 1, true); view.setUint32(24, sr, true); view.setUint32(28, sr * 2, true);
+  view.setUint16(32, 2, true); view.setUint16(34, 16, true);
+  ws(36, 'data'); view.setUint32(40, n * 2, true);
+  return new Blob([buf], { type: 'audio/wav' });
+}
+function startKeepAlive() {
+  if (!silenceAudio) {
+    var url = URL.createObjectURL(createSilenceWav());
+    silenceAudio = new Audio(url);
+    silenceAudio.loop = true;
+    silenceAudio.volume = 0.001;
+  }
+  silenceAudio.play().catch(function(){});
+  if ('wakeLock' in navigator) {
+    navigator.wakeLock.request('screen').then(function(l){ wakeLock = l; }).catch(function(){});
+  }
+}
+function stopKeepAlive() {
+  if (silenceAudio) silenceAudio.pause();
+  if (wakeLock) { wakeLock.release().catch(function(){}); wakeLock = null; }
 }
 
-/* ============================================================
-   PROGRESS
-   ============================================================ */
-function loadCompleted(){try{return JSON.parse(localStorage.getItem('kc_eng_done')||'{}');}catch(e){return {};}}
-function saveCompleted(){try{localStorage.setItem('kc_eng_done',JSON.stringify(completedSessions));}catch(e){}}
+/* ---- Media Session (lock screen) ---- */
+if ('mediaSession' in navigator) {
+  navigator.mediaSession.metadata = new MediaMetadata({
+    title: 'Hindi → English Audio',
+    artist: 'KalamCulture',
+    album: '30 Sessions'
+  });
+  navigator.mediaSession.setActionHandler('play', function() { if (!isPlaying) togglePlay(); });
+  navigator.mediaSession.setActionHandler('pause', function() { if (isPlaying && !isPaused) togglePlay(); });
+  navigator.mediaSession.setActionHandler('previoustrack', function() { prevSession(); });
+  navigator.mediaSession.setActionHandler('nexttrack', function() { nextSession(); });
+}
 
-/* ============================================================
-   RENDER SESSIONS
-   ============================================================ */
-function renderSessions(){
-  sessionList.innerHTML=SESSIONS.map(s=>{
-    var done=completedSessions[s.id];
-    var cls='sess'+(done?' done':'')+(currentSession&&currentSession.id===s.id?' current':'');
-    return `<div class="${cls}" onclick="selectSession(${s.id})">
-      <span class="sess-num">SESSION ${String(s.id).padStart(2,'0')}</span>
-      <div class="sess-title">${s.t}</div>
-      <div class="sess-meta">${s.ph.length} phrases · 25-30 min</div>
-    </div>`;
+/* ---- Render sessions ---- */
+function renderSessions() {
+  sessionList.innerHTML = SESSIONS.map(function(s) {
+    var done = completedSessions[s.i];
+    var cls = 'sess' + (done ? ' done' : '') + (currentSession && currentSession.i === s.i ? ' current' : '');
+    var phonicTag = s.phonic ? '<span class="sess-phonics">🔤 Silent ' + s.phonic.s + '</span>' : '';
+    return '<div class="' + cls + '" onclick="selectSession(' + s.i + ')">' +
+      '<span class="sess-num">SESSION ' + String(s.i).padStart(2, '0') + '</span>' +
+      '<div class="sess-title">' + s.t + '</div>' +
+      '<div class="sess-meta">' + s.ph.length + ' phrases · 30 min</div>' +
+      phonicTag +
+    '</div>';
   }).join('');
-  doneCount.textContent=Object.keys(completedSessions).length+' / 30 done';
+  doneCount.textContent = Object.keys(completedSessions).length + ' / 30 done';
 }
 
-/* ============================================================
-   TIMELINE BUILDER — Long Pimsleur-style
-   ============================================================ */
-function P(p,i){return {hi:p[0],en:p[1],pron:p[2],ex:p[3],exHi:p[4],tip:p[5],idx:i};}
+/* ---- Timeline builder ---- */
+function buildTimeline(session) {
+  var tl = [];
+  var phrases = session.ph.map(function(p, i) {
+    return { hi: p[0], en: p[1], pron: p[2], ex: p[3], exHi: p[4], tip: p[5], idx: i };
+  });
+  var prevSession = session.i > 1 ? SESSIONS.find(function(s){ return s.i === session.i - 1; }) : null;
 
-function buildTimeline(session){
-  var tl=[];
-  var phrases=session.ph.map((p,i)=>P(p,i));
-  var prevSession=session.id>1?SESSIONS.find(s=>s.id===session.id-1):null;
+  /* 1. Welcome */
+  tl.push({
+    type: 'hi',
+    text: 'Session ' + session.i + ' mein aapka swagat hai. Aaj hum seekhenge — ' + session.t + '. Suniye dhyan se, aur jo bolein usko dohraiye.',
+    showHi: 'Session ' + session.i + ' · ' + session.t,
+    state: 'स्वागत'
+  });
 
-  // 1. WELCOME
-  tl.push({type:'hi',text:`Session ${session.id} mein aapka swagat hai. Aaj hum seekhenge — ${session.t}. Suniye dhyan se, aur jo bolein usko dohraiye.`,showHi:`Session ${session.id} · ${session.t}`,state:'स्वागत'});
-
-  // 2. WARM-UP from previous session
-  if(prevSession){
-    tl.push({type:'hi',text:'Pehle pichhle session ke kuch vaakya yaad karte hain.',showHi:'पिछले session की याद',state:'वार्म-अप'});
-    prevSession.ph.slice(0,2).forEach(p=>{
-      tl.push({type:'hi',text:`Kahiye — ${p[0]}`,showHi:p[0],state:'पूछो',noTip:true});
-      tl.push({type:'pause',seconds:5,prompt:'अब बोलिए...'});
-      tl.push({type:'en',text:p[1],showEn:p[1],pron:p[2],state:'सही जवाब',noExample:true});
-      tl.push({type:'gap',ms:500});
+  /* 2. Warmup from prev session */
+  if (prevSession) {
+    tl.push({ type: 'hi', text: 'Pehle pichhle session ke kuch vaakya yaad karte hain.', showHi: 'पिछले session की याद', state: 'वार्म-अप' });
+    prevSession.ph.slice(0, 2).forEach(function(p) {
+      tl.push({ type: 'hi', text: 'Kahiye — ' + p[0], showHi: p[0], state: 'पूछो', noTip: true });
+      tl.push({ type: 'pause', seconds: 5, prompt: 'अब बोलिए...' });
+      tl.push({ type: 'en', text: p[1], showEn: p[1], pron: p[2], state: 'सही जवाब', noExample: true });
+      tl.push({ type: 'gap', ms: 500 });
     });
   }
 
-  // 3. TEACH each phrase
-  phrases.forEach(p=>{
-    // Intro
-    tl.push({type:'hi',text:`Kahiye — ${p.hi}. English mein kya hoga?`,showHi:p.hi,state:'सीखिए',tip:p.tip});
-    tl.push({type:'pause',seconds:6,prompt:'सोचिए...'});
-    tl.push({type:'en',text:p.en,showEn:p.en,pron:p.pron,state:'English'});
-    tl.push({type:'gap',ms:400});
-    // Repeat
-    tl.push({type:'hi',text:`Phir se kahiye — ${p.hi}`,showHi:p.hi,state:'दोहराइए'});
-    tl.push({type:'pause',seconds:5,prompt:'फिर से बोलिए...'});
-    tl.push({type:'en',text:p.en,showEn:p.en,pron:p.pron,state:'English'});
-    tl.push({type:'gap',ms:400});
-    // Example
-    tl.push({type:'en',text:p.ex,showEn:p.en,showExample:p.ex,showExampleHi:p.exHi,state:'उदाहरण'});
-    tl.push({type:'gap',ms:400});
-    tl.push({type:'hi',text:p.exHi,showHi:p.exHi,state:'हिंदी अर्थ',noTip:true});
-    tl.push({type:'gap',ms:500});
-  });
-
-  // 4. RECALL ROUND 1 (order)
-  tl.push({type:'hi',text:'Ab saare vaakya dobara yaad karte hain. Har ek ke baad pause milega — aap bolein.',showHi:'रिकॉल राउंड 1',state:'रिकॉल'});
-  phrases.forEach(p=>{
-    tl.push({type:'hi',text:p.hi,showHi:p.hi,state:'याद करो',noTip:true});
-    tl.push({type:'pause',seconds:6,prompt:'English में बोलिए...'});
-    tl.push({type:'en',text:p.en,showEn:p.en,pron:p.pron,state:'जवाब',noExample:true});
-    tl.push({type:'gap',ms:400});
-  });
-
-  // 5-8. RECALL ROUNDS 2-5 (shuffled)
-  for(var r=2;r<=5;r++){
-    tl.push({type:'hi',text:`Round ${r} — order badal gaya hai. Dhyan se.`,showHi:`रिकॉल राउंड ${r}`,state:'रिकॉल'});
-    var sh=[...phrases].sort(()=>Math.random()-0.5);
-    sh.forEach(p=>{
-      tl.push({type:'hi',text:p.hi,showHi:p.hi,state:'याद करो',noTip:true});
-      tl.push({type:'pause',seconds:5,prompt:'English में...'});
-      tl.push({type:'en',text:p.en,showEn:p.en,pron:p.pron,state:'जवाब',noExample:true});
-      tl.push({type:'gap',ms:300});
+  /* 3. Phonics section (if exists) */
+  if (session.phonic) {
+    var ph = session.phonic;
+    tl.push({
+      type: 'hi',
+      text: 'Aaj ek naya phonics rule seekhenge. Silent letter ' + ph.s + '. ' + ph.rule,
+      showHi: 'Silent ' + ph.s + ' — Phonics',
+      state: 'Phonics'
+    });
+    ph.words.forEach(function(w) {
+      tl.push({ type: 'phonics', word: w[0], say: w[1], hi: w[2], silent: ph.s, state: 'Silent ' + ph.s });
+      tl.push({ type: 'gap', ms: 400 });
+      tl.push({ type: 'en', text: w[0], showEn: w[1], pron: 'Silent ' + ph.s, state: 'उच्चारण' });
+      tl.push({ type: 'pause', seconds: 5, prompt: 'अब दोहराइए...' });
+      tl.push({ type: 'en', text: w[0], showEn: w[1], pron: 'Silent ' + ph.s, state: 'फिर से' });
+      tl.push({ type: 'gap', ms: 500 });
     });
   }
 
-  // 9. OUTRO
-  tl.push({type:'hi',text:`Bahut badhiya! Aapne Session ${session.id} complete kar liya. Kal agla session kijiye. Dhanyavaad.`,showHi:'Session Complete!',state:'समाप्त'});
+  /* 4. Teach each phrase */
+  phrases.forEach(function(p) {
+    tl.push({
+      type: 'hi',
+      text: 'Kahiye — ' + p.hi + '. English mein kya hoga?',
+      showHi: p.hi,
+      state: 'सीखिए',
+      tip: p.tip
+    });
+    tl.push({ type: 'pause', seconds: 7, prompt: 'सोचिए...' });
+    tl.push({ type: 'en', text: p.en, showEn: p.en, pron: p.pron, state: 'English' });
+    tl.push({ type: 'gap', ms: 400 });
+    tl.push({ type: 'hi', text: 'Phir se kahiye — ' + p.hi, showHi: p.hi, state: 'दोहराइए' });
+    tl.push({ type: 'pause', seconds: 6, prompt: 'फिर से बोलिए...' });
+    tl.push({ type: 'en', text: p.en, showEn: p.en, pron: p.pron, state: 'English' });
+    tl.push({ type: 'gap', ms: 400 });
+    tl.push({
+      type: 'en',
+      text: p.ex,
+      showEn: p.en,
+      showExample: p.ex,
+      showExampleHi: p.exHi,
+      state: 'उदाहरण'
+    });
+    tl.push({ type: 'gap', ms: 400 });
+    tl.push({ type: 'hi', text: p.exHi, showHi: p.exHi, state: 'हिंदी अर्थ', noTip: true });
+    tl.push({ type: 'gap', ms: 500 });
+  });
+
+  /* 5-28. Recall rounds (24 total — enough for ~30 min) */
+  var totalRounds = session.phonic ? 22 : 24;
+  for (var r = 1; r <= totalRounds; r++) {
+    var roundLabel = r === 1 ? 'पहला राउंड' : 'राउंड ' + r;
+    if (r <= 3) {
+      /* Rounds 1-3: order */
+      tl.push({ type: 'hi', text: 'Ab saare vaakya dobara. ' + roundLabel + '.', showHi: roundLabel, state: 'रिकॉल' });
+      phrases.forEach(function(p) {
+        tl.push({ type: 'hi', text: p.hi, showHi: p.hi, state: 'याद करो', noTip: true });
+        tl.push({ type: 'pause', seconds: 5, prompt: 'English में बोलिए...' });
+        tl.push({ type: 'en', text: p.en, showEn: p.en, pron: p.pron, state: 'जवाब', noExample: true });
+        tl.push({ type: 'gap', ms: 300 });
+      });
+    } else if (r <= 8) {
+      /* Rounds 4-8: shuffled */
+      tl.push({ type: 'hi', text: roundLabel + ' — order badla hai.', showHi: roundLabel, state: 'रिकॉल' });
+      var sh = phrases.slice().sort(function() { return Math.random() - 0.5; });
+      sh.forEach(function(p) {
+        tl.push({ type: 'hi', text: p.hi, showHi: p.hi, state: 'याद करो', noTip: true });
+        tl.push({ type: 'pause', seconds: 5, prompt: 'English में...' });
+        tl.push({ type: 'en', text: p.en, showEn: p.en, pron: p.pron, state: 'जवाब', noExample: true });
+        tl.push({ type: 'gap', ms: 300 });
+      });
+    } else if (r <= 14) {
+      /* Rounds 9-14: reverse order */
+      tl.push({ type: 'hi', text: roundLabel + ' — ulta order.', showHi: roundLabel, state: 'रिकॉल' });
+      var rev = phrases.slice().reverse();
+      rev.forEach(function(p) {
+        tl.push({ type: 'hi', text: p.hi, showHi: p.hi, state: 'याद करो', noTip: true });
+        tl.push({ type: 'pause', seconds: 5, prompt: 'English में...' });
+        tl.push({ type: 'en', text: p.en, showEn: p.en, pron: p.pron, state: 'जवाब', noExample: true });
+        tl.push({ type: 'gap', ms: 300 });
+      });
+    } else if (r <= 20) {
+      /* Rounds 15-20: shuffled + prev session mix */
+      tl.push({ type: 'hi', text: roundLabel + ' — pichhle se bhi mix.', showHi: roundLabel, state: 'रिकॉल' });
+      var pool = phrases.slice();
+      if (prevSession) {
+        prevSession.ph.slice(0, 2).forEach(function(p) {
+          pool.push({ hi: p[0], en: p[1], pron: p[2], ex: p[3], exHi: p[4], tip: p[5] });
+        });
+      }
+      var mixed = pool.sort(function() { return Math.random() - 0.5; });
+      mixed.forEach(function(p) {
+        tl.push({ type: 'hi', text: p.hi, showHi: p.hi, state: 'याद करो', noTip: true });
+        tl.push({ type: 'pause', seconds: 5, prompt: 'English में...' });
+        tl.push({ type: 'en', text: p.en, showEn: p.en, pron: p.pron, state: 'जवाब', noExample: true });
+        tl.push({ type: 'gap', ms: 300 });
+      });
+    } else {
+      /* Rounds 21-24: final reinforcement */
+      tl.push({ type: 'hi', text: roundLabel + ' — aakhiri practice.', showHi: roundLabel, state: 'रिकॉल' });
+      var fin = phrases.slice().sort(function() { return Math.random() - 0.5; });
+      fin.forEach(function(p) {
+        tl.push({ type: 'hi', text: p.hi, showHi: p.hi, state: 'याद करो', noTip: true });
+        tl.push({ type: 'pause', seconds: 6, prompt: 'English में...' });
+        tl.push({ type: 'en', text: p.en, showEn: p.en, pron: p.pron, state: 'जवाब', noExample: true });
+        tl.push({ type: 'gap', ms: 300 });
+      });
+    }
+  }
+
+  /* Outro */
+  tl.push({
+    type: 'hi',
+    text: 'Bahut badhiya! Aapne Session ' + session.i + ' complete kar liya. Kal agla session kijiye. Dhanyavaad.',
+    showHi: 'Session Complete!',
+    state: 'समाप्त'
+  });
 
   return tl;
 }
 
-/* ============================================================
-   PLAYER ENGINE
-   ============================================================ */
-async function runPlayer(){
-  while(tlIdx<timeline.length){
-    if(abortPlayer)break;
-    if(!isPlaying){await sleep(100);continue;}
-    if(isPaused){await sleep(100);continue;}
-    var a=timeline[tlIdx];
-    progFill.style.width=((tlIdx/timeline.length)*100)+'%';
+/* ---- Player engine ---- */
+function sleep(ms) { return new Promise(function(r){ setTimeout(r, ms); }); }
 
-    if(a.type==='hi'){
-      nowCard.className='now playing';
-      stateTag.textContent=a.state||'सुनिए';
-      hiPrompt.textContent=a.showHi||'';
-      enReveal.style.display='none';
-      pronHint.style.display='none';
-      if(a.tip){tipBox.classList.add('show');tipText.textContent=a.tip;}else{tipBox.classList.remove('show');}
+async function runPlayer() {
+  while (tlIdx < timeline.length) {
+    if (abortPlayer) break;
+    if (!isPlaying) { await sleep(80); continue; }
+    if (isPaused) { await sleep(80); continue; }
+    var a = timeline[tlIdx];
+    progFill.style.width = ((tlIdx / timeline.length) * 100) + '%';
+
+    if (a.type === 'hi') {
+      nowCard.className = 'now playing';
+      stateTag.textContent = a.state || 'सुनिए';
+      hiPrompt.textContent = a.showHi || '';
+      enReveal.style.display = 'none';
+      pronHint.style.display = 'none';
+      phonicsBox.classList.remove('show');
+      if (a.tip) {
+        tipBox.classList.add('show');
+        tipText.textContent = a.tip;
+      } else {
+        tipBox.classList.remove('show');
+      }
       exampleBox.classList.remove('show');
       waveform.classList.add('active');
-      await speak(a.text,'hi');
+      await speak(a.text, 'hi');
       waveform.classList.remove('active');
-    }else if(a.type==='en'){
-      nowCard.className='now playing';
-      stateTag.textContent=a.state||'English';
-      enReveal.style.display='block';
-      enReveal.textContent=a.showEn||a.text;
-      if(a.pron){pronHint.style.display='block';pronHint.innerHTML='उच्चारण: <b>'+a.pron+'</b>';}else{pronHint.style.display='none';}
-      if(a.showExample){exampleBox.classList.add('show');enEx.textContent=a.showExample;hiEx.textContent=a.showExampleHi||'';}else{exampleBox.classList.remove('show');}
+    } else if (a.type === 'en') {
+      nowCard.className = 'now playing';
+      stateTag.textContent = a.state || 'English';
+      enReveal.style.display = 'block';
+      enReveal.textContent = a.showEn || a.text;
+      if (a.pron) {
+        pronHint.style.display = 'block';
+        pronHint.innerHTML = 'उच्चारण: <b>' + a.pron + '</b>';
+      } else {
+        pronHint.style.display = 'none';
+      }
+      if (a.showExample) {
+        exampleBox.classList.add('show');
+        enEx.textContent = a.showExample;
+        hiEx.textContent = a.showExampleHi || '';
+      } else {
+        exampleBox.classList.remove('show');
+      }
       waveform.classList.add('active');
-      await speak(a.text,'en');
+      await speak(a.text, 'en');
       waveform.classList.remove('active');
-    }else if(a.type==='pause'){
-      nowCard.className='now';
-      stateTag.textContent=a.prompt||'अब बोलिए...';
-      enReveal.style.display='none';
-      pronHint.style.display='none';
+    } else if (a.type === 'phonics') {
+      nowCard.className = 'now playing';
+      stateTag.textContent = a.state || 'Phonics';
+      enReveal.style.display = 'none';
+      pronHint.style.display = 'none';
+      exampleBox.classList.remove('show');
+      tipBox.classList.remove('show');
+      phonicsBox.classList.add('show');
+      phWord.textContent = a.word;
+      phSay.textContent = '🔊 ' + a.say;
+      phHi.textContent = a.hi;
+      waveform.classList.add('active');
+      await speak(a.say, 'en');
+      waveform.classList.remove('active');
+    } else if (a.type === 'pause') {
+      nowCard.className = 'now';
+      stateTag.textContent = a.prompt || 'अब बोलिए...';
       waveform.classList.remove('active');
       await doPause(a.seconds);
-    }else if(a.type==='gap'){
+    } else if (a.type === 'gap') {
       waveform.classList.remove('active');
       await sleep(a.ms);
     }
     tlIdx++;
   }
-  if(!abortPlayer&&tlIdx>=timeline.length)finishSession();
+  if (!abortPlayer && tlIdx >= timeline.length) finishSession();
 }
-function sleep(ms){return new Promise(r=>setTimeout(r,ms));}
 
-function doPause(sec){
-  return new Promise(res=>{
+function doPause(sec) {
+  return new Promise(function(res) {
     thinkTimer.classList.add('show');
-    thinkNum.textContent=Math.ceil(sec);
-    thinkBarFill.style.width='100%';
-    var start=Date.now();
-    function tick(){
-      if(abortPlayer){thinkTimer.classList.remove('show');return res();}
-      if(!isPlaying||isPaused){requestAnimationFrame(tick);return;}
-      var el=(Date.now()-start)/1000;
-      var left=Math.max(0,sec-el);
-      thinkNum.textContent=Math.ceil(left);
-      thinkBarFill.style.width=(left/sec*100)+'%';
-      if(left<=0.05){thinkTimer.classList.remove('show');return res();}
+    thinkNum.textContent = Math.ceil(sec);
+    thinkBarFill.style.width = '100%';
+    var start = Date.now();
+    function tick() {
+      if (abortPlayer) { thinkTimer.classList.remove('show'); return res(); }
+      if (!isPlaying || isPaused) { requestAnimationFrame(tick); return; }
+      var el = (Date.now() - start) / 1000;
+      var left = Math.max(0, sec - el);
+      thinkNum.textContent = Math.ceil(left);
+      thinkBarFill.style.width = (left / sec * 100) + '%';
+      if (left <= 0.05) { thinkTimer.classList.remove('show'); return res(); }
       requestAnimationFrame(tick);
     }
     requestAnimationFrame(tick);
   });
 }
 
-/* ============================================================
-   TIMER
-   ============================================================ */
-function startTimer(){
-  if(timerInterval)return;
-  startTime=Date.now()-elapsedSec*1000;
-  timerInterval=setInterval(()=>{
-    if(!isPlaying||isPaused)return;
-    elapsedSec=Math.floor((Date.now()-startTime)/1000);
-    var m=Math.floor(elapsedSec/60),s=elapsedSec%60;
-    timer.textContent=String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');
-  },500);
+/* ---- Timer ---- */
+function startTimer() {
+  if (timerInterval) return;
+  startTime = Date.now() - elapsedSec * 1000;
+  timerInterval = setInterval(function() {
+    if (!isPlaying || isPaused) return;
+    elapsedSec = Math.floor((Date.now() - startTime) / 1000);
+    var m = Math.floor(elapsedSec / 60), s = elapsedSec % 60;
+    timer.textContent = String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0');
+  }, 500);
 }
-function stopTimer(){if(timerInterval){clearInterval(timerInterval);timerInterval=null;}}
+function stopTimer() {
+  if (timerInterval) { clearInterval(timerInterval); timerInterval = null; }
+}
 
-/* ============================================================
-   SELECT SESSION
-   ============================================================ */
-function selectSession(id){
+/* ---- Select session ---- */
+function selectSession(id) {
   stopSession();
-  currentSession=SESSIONS.find(s=>s.id===id);
-  if(!currentSession)return;
-  playerLbl.textContent='SESSION '+String(id).padStart(2,'0');
-  playerTitle.textContent=currentSession.t;
+  currentSession = SESSIONS.find(function(s){ return s.i === id; });
+  if (!currentSession) return;
+  playerLbl.textContent = 'SESSION ' + String(id).padStart(2, '0');
+  playerTitle.textContent = currentSession.t;
   player.classList.add('active');
-  player.scrollIntoView({behavior:'smooth',block:'start'});
-  isPlaying=false;isPaused=false;abortPlayer=false;tlIdx=0;elapsedSec=0;
-  timer.textContent='00:00';progFill.style.width='0%';
-  nowCard.className='now';stateTag.textContent='Ready';
-  hiPrompt.textContent='Press "Start Session" to begin';
-  enReveal.style.display='none';pronHint.style.display='none';
-  exampleBox.classList.remove('show');tipBox.classList.remove('show');
-  waveform.classList.remove('active');completedBox.classList.remove('show');
+  player.scrollIntoView({ behavior: 'smooth', block: 'start' });
+
+  isPlaying = false;
+  isPaused = false;
+  abortPlayer = false;
+  tlIdx = 0;
+  elapsedSec = 0;
+  timer.textContent = '00:00';
+  progFill.style.width = '0%';
+  nowCard.className = 'now';
+  stateTag.textContent = 'Ready';
+  hiPrompt.textContent = 'Press "Start Session" to begin';
+  enReveal.style.display = 'none';
+  pronHint.style.display = 'none';
+  exampleBox.classList.remove('show');
+  tipBox.classList.remove('show');
+  phonicsBox.classList.remove('show');
+  waveform.classList.remove('active');
+  completedBox.classList.remove('show');
   thinkTimer.classList.remove('show');
-  playBtn.textContent='▶ Start Session';playBtn.disabled=false;
-  timeline=buildTimeline(currentSession);
-  sessionLabel.textContent=`Session ${id} of 30`;
-  prevSessBtn.disabled=(id===1);
-  nextSessBtn.disabled=(id===30);
+  playBtn.textContent = '▶ Start Session';
+  playBtn.disabled = false;
+
+  timeline = buildTimeline(currentSession);
+  sessionLabel.textContent = 'Session ' + id + ' of 30';
+  prevSessBtn.disabled = (id === 1);
+  nextSessBtn.disabled = (id === 30);
   renderSessions();
 }
 
-/* ============================================================
-   CONTROLS
-   ============================================================ */
-function togglePlay(){
-  if(!currentSession)return;
-  if(!isPlaying){
-    isPlaying=true;isPaused=false;abortPlayer=false;
-    playBtn.textContent='⏸ Pause';
-    startTimer();startKeepAlive();runPlayer();
-  }else if(isPaused){
-    isPaused=false;playBtn.textContent='⏸ Pause';
-    if(speechSynthesis.paused)speechSynthesis.resume();
-  }else{
-    isPaused=true;playBtn.textContent='▶ Resume';
-    speechSynthesis.pause();
+/* ---- Controls ---- */
+function togglePlay() {
+  if (!currentSession) return;
+  if (!isPlaying) {
+    isPlaying = true;
+    isPaused = false;
+    abortPlayer = false;
+    playBtn.textContent = '⏸ Pause';
+    startTimer();
+    startKeepAlive();
+    runPlayer();
+  } else if (isPaused) {
+    isPaused = false;
+    playBtn.textContent = '⏸ Pause';
+    if (speechSynthesis.paused) speechSynthesis.resume();
+  } else {
+    isPaused = true;
+    playBtn.textContent = '▶ Resume';
+    audioEl.pause();
+    if (speechSynthesis.paused === false) speechSynthesis.pause();
   }
 }
-function skipPhrase(){
-  if(!isPlaying)return;
+
+function skipPhrase() {
+  if (!isPlaying) return;
+  audioEl.pause();
   speechSynthesis.cancel();
   thinkTimer.classList.remove('show');
   tlIdx++;
-  if(tlIdx>=timeline.length)finishSession();
+  if (tlIdx >= timeline.length) finishSession();
 }
-function replayPhrase(){
-  if(!currentSession)return;
-  var a=timeline[tlIdx];if(!a)return;
-  if(a.type==='hi'||a.type==='en'){speechSynthesis.cancel();speak(a.text,a.type==='hi'?'hi':'en');}
-}
-function stopSession(){
-  isPlaying=false;isPaused=false;abortPlayer=true;
+
+function replayPhrase() {
+  if (!currentSession) return;
+  var a = timeline[tlIdx];
+  if (!a) return;
+  audioEl.pause();
   speechSynthesis.cancel();
-  stopTimer();stopKeepAlive();
+  if (a.type === 'hi' || a.type === 'en') {
+    speak(a.text, a.type === 'hi' ? 'hi' : 'en');
+  }
+}
+
+function stopSession() {
+  isPlaying = false;
+  isPaused = false;
+  abortPlayer = true;
+  audioEl.pause();
+  audioEl.src = '';
+  speechSynthesis.cancel();
+  stopTimer();
+  stopKeepAlive();
   thinkTimer.classList.remove('show');
   waveform.classList.remove('active');
-  if(currentSession){elapsedSec=0;timer.textContent='00:00';progFill.style.width='0%';}
-  playBtn.textContent='▶ Start Session';
+  if (currentSession) {
+    elapsedSec = 0;
+    timer.textContent = '00:00';
+    progFill.style.width = '0%';
+  }
+  playBtn.textContent = '▶ Start Session';
 }
-function finishSession(){
-  isPlaying=false;stopTimer();stopKeepAlive();
-  completedSessions[currentSession.id]=true;saveCompleted();
-  renderSessions();doneNum.textContent=currentSession.id;
+
+function finishSession() {
+  isPlaying = false;
+  stopTimer();
+  stopKeepAlive();
+  completedSessions[currentSession.i] = true;
+  saveCompleted();
+  renderSessions();
+  doneNum.textContent = currentSession.i;
   completedBox.classList.add('show');
-  playBtn.textContent='▶ Replay';
-  progFill.style.width='100%';
-  stateTag.textContent='Complete ✓';
-  hiPrompt.textContent='Session '+currentSession.id+' complete!';
-  enReveal.style.display='none';pronHint.style.display='none';
-  exampleBox.classList.remove('show');tipBox.classList.remove('show');
-  waveform.classList.remove('active');speechSynthesis.cancel();
-}
-function prevSession(){
-  if(!currentSession)return;
-  if(currentSession.id<=1)return;
-  selectSession(currentSession.id-1);
-}
-function nextSession(){
-  if(!currentSession)return;
-  if(currentSession.id>=30){alert('🎉 Aapne saare 30 sessions complete kar liye!');return;}
-  selectSession(currentSession.id+1);
-}
-
-/* ============================================================
-   BACKGROUND HANDLING
-   ============================================================ */
-document.addEventListener('visibilitychange',()=>{
-  if(!document.hidden&&isPlaying&&!isPaused){
-    if(speechSynthesis.paused)speechSynthesis.resume();
-    if('mediaSession' in navigator)navigator.mediaSession.playbackState='playing';
-  }
-});
-setInterval(()=>{
-  if(isPlaying&&!isPaused){
-    if('mediaSession' in navigator)navigator.mediaSession.playbackState='playing';
-    // Chrome auto-pauses speechSynthesis after 15s — resume it
-    if(speechSynthesis.paused&&!isPaused){try{speechSynthesis.resume();}catch(e){}}
-  }
-},3000);
-
-/* ============================================================
-   INIT
-   ============================================================ */
-loadVoices().then(voices=>{
-  populateVoiceSelect(voices);
-  voiceCache.en=pickVoice('en',voices);
-  voiceCache.hi=pickVoice('hi',voices);
-  if(voiceCache.en){
-    voiceStatus.className='voice-status';
-    voiceStatus.innerHTML=`✅ <b>${voiceCache.en.name}</b>${voiceCache.hi?' + '+voiceCache.hi.name:' (no Hindi voice)'}`;
-    // Select first English voice
-    var opts=voiceSelect.querySelectorAll('option');
-    for(var i=0;i<opts.length;i++){if(opts[i].value.startsWith('en::')&&opts[i].value.includes(voiceCache.en.name)){voiceSelect.selectedIndex=i;break;}}
-  }else{
-    voiceStatus.className='voice-status warn';
-    voiceStatus.innerHTML='⚠️ No voices found — please try Chrome/Edge';
-  }
-});
-testBtn.addEventListener('click',()=>{
+  playBtn.textContent = '▶ Replay';
+  progFill.style.width = '100%';
+  stateTag.textContent = 'Complete ✓';
+  hiPrompt.textContent = 'Session ' + currentSession.i + ' complete!';
+  enReveal.style.display = 'none';
+  pronHint.style.display = 'none';
+  exampleBox.classList.remove('show');
+  tipBox.classList.remove('show');
+  phonicsBox.classList.remove('show');
+  waveform.classList.remove('active');
+  audioEl.pause();
   speechSynthesis.cancel();
-  if(voiceCache.en){
-    var u=new SpeechSynthesisUtterance('Hello, this is a test. Welcome to KalamCulture English course.');
-    u.voice=voiceCache.en;u.lang=voiceCache.en.lang;u.rate=0.92;
-    speechSynthesis.speak(u);
+}
+
+function prevSession() {
+  if (!currentSession) return;
+  if (currentSession.i <= 1) return;
+  selectSession(currentSession.i - 1);
+}
+
+function nextSession() {
+  if (!currentSession) return;
+  if (currentSession.i >= 30) {
+    alert('🎉 Aapne saare 30 sessions complete kar liye!');
+    return;
   }
-  setTimeout(()=>{
-    if(voiceCache.hi){
-      var u2=new SpeechSynthesisUtterance('नमस्ते, यह एक टेस्ट है।');
-      u2.voice=voiceCache.hi;u2.lang=voiceCache.hi.lang;u2.rate=0.88;
-      speechSynthesis.speak(u2);
+  selectSession(currentSession.i + 1);
+}
+
+/* ---- Background handling ---- */
+document.addEventListener('visibilitychange', function() {
+  if (!document.hidden && isPlaying && !isPaused) {
+    if (speechSynthesis.paused) speechSynthesis.resume();
+    if ('mediaSession' in navigator) navigator.mediaSession.playbackState = 'playing';
+  }
+});
+
+setInterval(function() {
+  if (isPlaying && !isPaused) {
+    if ('mediaSession' in navigator) navigator.mediaSession.playbackState = 'playing';
+    if (speechSynthesis.paused && !isPaused) {
+      try { speechSynthesis.resume(); } catch(e) {}
     }
-  },3500);
+  }
+}, 3000);
+
+/* ---- Init ---- */
+loadVoices().then(function(voices) {
+  populateVoiceSelect(voices);
+  voiceCache.en = pickVoice('en', voices);
+  voiceCache.hi = pickVoice('hi', voices);
+  if (voiceCache.en) {
+    voiceStatus.className = 'voice-status';
+    var msg = '✅ <b>' + voiceCache.en.name + '</b>';
+    if (voiceCache.hi) msg += ' + ' + voiceCache.hi.name;
+    voiceStatus.innerHTML = msg;
+    var opts = voiceSelect.querySelectorAll('option');
+    for (var i = 0; i < opts.length; i++) {
+      if (opts[i].value.indexOf('en::') === 0 && opts[i].value.indexOf(voiceCache.en.name) !== -1) {
+        voiceSelect.selectedIndex = i;
+        break;
+      }
+    }
+  } else {
+    voiceStatus.className = 'voice-status warn';
+    voiceStatus.innerHTML = '⚠️ No voices — please try Chrome/Edge';
+  }
+});
+
+testBtn.addEventListener('click', function() {
+  audioEl.pause();
+  speechSynthesis.cancel();
+  speak('Hello, this is a test. Welcome to KalamCulture English course.', 'en').then(function() {
+    return speak('नमस्ते, यह एक टेस्ट है।', 'hi');
+  });
 });
 
 renderSessions();
