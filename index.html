@@ -1,609 +1,581 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>1000x Video Wall — KalamCulture</title>
+<title>Hindi to English Audio Class — KalamCulture</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --bg:#17191c; --bg2:#1e2125; --line:#363a40;
-    --text:#f3f3f1; --mute:#a9aeb6; --dim:#7d838c; --ink:#15171a;
-    --accent:#d4af37;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  body{
-    background:var(--bg); color:var(--text);
-    font-family:Inter,system-ui,-apple-system,sans-serif;
-    line-height:1.5; min-height:100vh; overflow-x:hidden;
-  }
-  .wrap{width:min(1240px,100% - 32px);margin:0 auto;padding:28px 0 60px}
+:root{
+  --bg:#17191c; --bg2:#1e2125; --line:#363a40;
+  --text:#f3f3f1; --mute:#a9aeb6; --dim:#7d838c; --ink:#15171a;
+  --gold:#d4af37; --green:#22c55e; --red:#ef4444;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  background:var(--bg); color:var(--text);
+  font-family:Inter,'Noto Sans Devanagari',system-ui,sans-serif;
+  font-size:16px; line-height:1.65; min-height:100vh;
+}
+a{color:inherit}
+.wrap{width:min(960px,100% - 32px);margin:0 auto;padding:26px 0 90px}
 
-  header{
-    display:flex; justify-content:space-between; align-items:center;
-    gap:16px; flex-wrap:wrap; border-bottom:1px solid var(--line);
-    padding-bottom:18px; margin-bottom:24px;
-  }
-  .logo{
-    font-family:"DM Serif Display",Georgia,serif;
-    font-size:1.5rem; text-transform:uppercase; letter-spacing:.04em;
-    text-decoration:none; color:#fff;
-  }
-  .logo span{color:var(--mute)}
-  .badge{
-    font-family:"JetBrains Mono",monospace; font-size:.7rem;
-    letter-spacing:.14em; text-transform:uppercase;
-    border:1px solid var(--accent); color:var(--accent);
-    padding:6px 12px; border-radius:2px;
-  }
+header{
+  display:flex; justify-content:space-between; align-items:center;
+  gap:14px; flex-wrap:wrap; border-bottom:1px solid var(--line);
+  padding-bottom:16px; margin-bottom:24px;
+}
+.logo{
+  font-family:"DM Serif Display",Georgia,serif; font-size:1.4rem;
+  text-transform:uppercase; text-decoration:none; letter-spacing:.04em;
+}
+.logo span{color:var(--mute)}
+.back-btn{
+  border:1px solid var(--line); padding:8px 16px; font-size:.78rem;
+  letter-spacing:.1em; text-transform:uppercase; text-decoration:none;
+  color:var(--mute);
+}
+.back-btn:hover{border-color:#fff;color:#fff}
 
-  /* Control Panel */
-  .panel{
-    background:var(--bg2); border:1px solid var(--line);
-    padding:20px; margin-bottom:20px;
-  }
-  .input-row{
-    display:flex; gap:10px; flex-wrap:wrap; margin-bottom:14px;
-  }
-  .url-input{
-    flex:1; min-width:260px;
-    background:var(--bg); border:1px solid var(--line);
-    color:#fff; padding:14px 16px; font:inherit; font-size:.95rem;
-    outline:none;
-  }
-  .url-input:focus{border-color:#fff}
-  .btn{
-    background:#fff; color:var(--ink); border:2px solid #fff;
-    padding:13px 22px; font-weight:700; font-size:.82rem;
-    letter-spacing:.1em; text-transform:uppercase; cursor:pointer;
-    font-family:inherit; transition:.2s;
-  }
-  .btn:hover{background:transparent; color:#fff}
-  .btn-outline{background:transparent; color:#fff}
-  .btn-outline:hover{background:#fff; color:var(--ink)}
-  .btn-outline.active{background:var(--accent); border-color:var(--accent); color:#000}
+/* Hero */
+.top-box{
+  background:var(--bg2); border:1px solid var(--line);
+  padding:24px; margin-bottom:20px;
+}
+.top-box h1{
+  font-family:"DM Serif Display",Georgia,serif; font-weight:400;
+  font-size:clamp(1.6rem,4vw,2.3rem); text-transform:uppercase;
+  line-height:1.15;
+}
+.top-box h1 span{color:var(--gold)}
+.top-box p{color:var(--mute); margin-top:10px; font-size:.95rem}
 
-  .controls-row{
-    display:flex; gap:8px; flex-wrap:wrap; align-items:center;
-  }
-  .ctrl-label{
-    font-size:.75rem; letter-spacing:.12em; text-transform:uppercase;
-    color:var(--mute); margin-right:4px;
-  }
+/* Level tabs */
+.levels{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.lv-btn{
+  background:transparent; border:1px solid var(--line); color:var(--mute);
+  padding:10px 16px; font-family:inherit; font-size:.8rem; font-weight:600;
+  letter-spacing:.08em; cursor:pointer; transition:.2s;
+}
+.lv-btn:hover{border-color:#fff;color:#fff}
+.lv-btn.active{background:#fff;color:var(--ink);border-color:#fff}
 
-  /* Status bar */
-  .status-bar{
-    display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
-    gap:10px; margin-bottom:20px;
-  }
-  .stat-card{
-    background:var(--bg2); border:1px solid var(--line);
-    padding:12px 14px;
-  }
-  .stat-card span{
-    display:block; font-size:.66rem; letter-spacing:.14em;
-    text-transform:uppercase; color:var(--mute);
-  }
-  .stat-card b{
-    display:block; font-family:"DM Serif Display",serif;
-    font-size:1.35rem; font-weight:400; margin-top:2px;
-    font-variant-numeric:tabular-nums; word-break:break-all;
-  }
+/* Controls */
+.bar{
+  display:flex; gap:10px; flex-wrap:wrap; align-items:center;
+  margin-bottom:18px; background:var(--bg2); border:1px solid var(--line);
+  padding:14px;
+}
+.ctrl{
+  background:transparent; border:1px solid var(--line); color:#fff;
+  padding:9px 14px; font-family:inherit; font-size:.78rem; font-weight:600;
+  letter-spacing:.08em; text-transform:uppercase; cursor:pointer;
+}
+.ctrl:hover{border-color:#fff}
+.ctrl.on{background:var(--gold);color:#000;border-color:var(--gold)}
+.speed-wrap{display:flex;gap:6px;align-items:center;margin-left:auto;flex-wrap:wrap}
+.speed-wrap span{font-size:.72rem;color:var(--mute);letter-spacing:.08em}
+.speed-btn{
+  background:transparent; border:1px solid var(--line); color:var(--mute);
+  padding:6px 12px; font-size:.75rem; cursor:pointer; font-family:inherit;
+}
+.speed-btn.active{background:#fff;color:var(--ink);border-color:#fff;font-weight:600}
 
-  /* Main Stage */
-  .stage-wrap{
-    position:relative; background:#0d0f11;
-    border:1px solid var(--line); overflow:hidden;
-  }
+/* Progress */
+.prog-wrap{height:6px; background:var(--bg2); border:1px solid var(--line); margin-bottom:20px}
+.prog{height:100%; width:0%; background:var(--gold); transition:width .3s}
 
-  /* Single / Multi real player grid */
-  .player-grid{
-    display:grid; gap:4px; padding:4px; background:#0d0f11;
-  }
-  .player-grid.g1{grid-template-columns:1fr}
-  .player-grid.g4{grid-template-columns:repeat(2,1fr)}
-  .player-grid.g9{grid-template-columns:repeat(3,1fr)}
-  .player-grid.g16{grid-template-columns:repeat(4,1fr)}
-  .player-grid.g25{grid-template-columns:repeat(5,1fr)}
+/* Sentence Card */
+.card{
+  background:var(--bg2); border:1px solid var(--line);
+  padding:28px 24px; position:relative;
+}
+.card .count{
+  font-size:.72rem; letter-spacing:.14em; color:var(--dim);
+  text-transform:uppercase; margin-bottom:14px; display:block;
+}
+.hi-line{
+  font-family:'Noto Sans Devanagari',serif; font-size:1.65rem;
+  font-weight:600; line-height:1.4; color:#fff;
+}
+.en-line{
+  font-family:'DM Serif Display',Georgia,serif; font-size:1.5rem;
+  color:var(--gold); margin-top:14px; line-height:1.3;
+}
+.pron-line{
+  margin-top:8px; font-size:.95rem; color:var(--mute);
+}
+.pron-line b{color:#fff}
+.tip-line{
+  margin-top:14px; font-size:.86rem; color:var(--dim);
+  border-left:2px solid var(--line); padding-left:12px;
+}
 
-  .video-cell{
-    position:relative; width:100%; aspect-ratio:16/9;
-    background:#000; overflow:hidden; border:1px solid #222;
-  }
-  .video-cell iframe{
-    position:absolute; inset:0; width:100%; height:100%;
-    border:0;
-  }
-  .cell-tag{
-    position:absolute; top:6px; left:6px; z-index:2;
-    background:rgba(0,0,0,.72); color:#fff;
-    font-family:"JetBrains Mono",monospace; font-size:.6rem;
-    padding:2px 6px; border:1px solid rgba(255,255,255,.25);
-    pointer-events:none;
-  }
+/* Action buttons */
+.actions{
+  display:flex; gap:10px; flex-wrap:wrap; margin-top:22px;
+}
+.act{
+  flex:1; min-width:130px; padding:16px 14px; border:2px solid #fff;
+  background:transparent; color:#fff; font-family:inherit; font-weight:700;
+  font-size:.82rem; letter-spacing:.08em; text-transform:uppercase;
+  cursor:pointer; transition:.2s; text-align:center;
+}
+.act:hover{background:#fff;color:var(--ink)}
+.act.primary{background:#fff;color:var(--ink)}
+.act.primary:hover{background:transparent;color:#fff}
+.act.mic{border-color:var(--gold); color:var(--gold)}
+.act.mic.listening{background:var(--red);color:#fff;border-color:var(--red);animation:pulseMic 1s infinite}
+@keyframes pulseMic{50%{opacity:.65}}
 
-  /* 1000-Screen Wall */
-  .wall-1000{
-    position:relative;
-    display:grid;
-    grid-template-columns:repeat(40, 1fr);
-    gap:1px;
-    background:#000;
-    padding:2px;
-    width:100%;
-    aspect-ratio:16/9;
-    overflow:hidden;
-  }
-  .tile{
-    position:relative; background:#111;
-    aspect-ratio:16/9; overflow:hidden;
-    border:1px solid rgba(255,255,255,.06);
-  }
-  .tile.live{
-    background:#000;
-  }
-  .tile.live iframe{
-    position:absolute; inset:0;
-    width:100%; height:100%;
-    border:0;
-    transform:scale(2.2); /* mini preview zoom */
-    pointer-events:none;
-  }
-  /* Synced animation for 999 visual tiles */
-  .tile .mini-pulse{
-    position:absolute; inset:0;
-    background:linear-gradient(
-      135deg,
-      rgba(212,175,55,.25),
-      rgba(30,33,37,.9) 45%,
-      rgba(255,255,255,.12)
-    );
-    animation:pulseTile 2.4s ease-in-out infinite;
-    animation-delay:var(--d, 0s);
-  }
-  .tile .mini-bar{
-    position:absolute; left:0; right:0; bottom:0;
-    height:22%;
-    background:rgba(0,0,0,.55);
-    display:flex; align-items:center; justify-content:space-between;
-    padding:0 4px;
-    font-size:8px; color:var(--accent);
-    font-family:"JetBrains Mono",monospace;
-  }
-  .tile .mini-bar::before{
-    content:"▶";
-    font-size:8px;
-  }
-  .tile .mini-bar::after{
-    content:"LIVE";
-    font-size:7px; letter-spacing:.05em; color:#fff;
-    opacity:.85;
-  }
-  @keyframes pulseTile{
-    0%,100%{filter:brightness(.75)}
-    50%{filter:brightness(1.25)}
-  }
-  .wall-overlay{
-    position:absolute; top:10px; left:10px; z-index:5;
-    background:rgba(0,0,0,.8); border:1px solid var(--accent);
-    color:var(--accent); padding:6px 12px;
-    font-family:"JetBrains Mono",monospace; font-size:.7rem;
-    letter-spacing:.1em; text-transform:uppercase;
-    display:flex; align-items:center; gap:8px;
-  }
-  .wall-overlay .dot{
-    width:8px; height:8px; border-radius:50%; background:#ff3b30;
-    animation:blink 1s infinite;
-  }
-  @keyframes blink{50%{opacity:.2}}
+/* Feedback */
+.feedback{
+  margin-top:16px; padding:14px 16px; border:1px solid var(--line);
+  background:var(--bg); font-size:.92rem; display:none;
+}
+.feedback.show{display:block}
+.feedback.ok{border-color:var(--green); color:var(--green)}
+.feedback.bad{border-color:var(--red); color:#fca5a5}
 
-  /* Floating Main Video for 1000 wall */
-  .float-main{
-    position:absolute; right:16px; bottom:16px; z-index:10;
-    width:min(300px, 42vw);
-    aspect-ratio:16/9;
-    border:2px solid #fff; background:#000;
-    box-shadow:0 16px 40px rgba(0,0,0,.8);
-  }
-  .float-main iframe{
-    width:100%; height:100%; border:0; display:block;
-  }
+/* Voice warning */
+.voice-warn{
+  margin-top:14px; font-size:.82rem; color:#fbbf24;
+  background:rgba(251,191,36,.08); border:1px solid rgba(251,191,36,.3);
+  padding:10px 12px; display:none;
+}
+.voice-warn.show{display:block}
 
-  /* Empty state */
-  .empty{
-    display:flex; align-items:center; justify-content:center;
-    aspect-ratio:16/9; background:#111; color:var(--mute);
-    text-align:center; padding:30px; font-size:.95rem;
-  }
-
-  /* Progress bar for 1000 play counter */
-  .counter-bar{
-    height:8px; background:var(--bg2); border:1px solid var(--line);
-    margin-top:14px; overflow:hidden;
-  }
-  .counter-fill{
-    height:100%; width:0%;
-    background:linear-gradient(90deg,var(--accent),#fff);
-    transition:width .25s linear;
-  }
-
-  .note-box{
-    margin-top:18px; padding:14px 16px;
-    border-left:2px solid var(--accent);
-    background:var(--bg2); color:var(--mute);
-    font-size:.86rem; line-height:1.65;
-  }
-  .note-box b{color:#fff}
-
-  /* Mobile adjustments */
-  @media(max-width:700px){
-    .wrap{padding-top:16px}
-    .player-grid.g16,.player-grid.g25{grid-template-columns:repeat(2,1fr)}
-    .float-main{
-      position:static; width:100%; margin-top:8px;
-      border-width:1px;
-    }
-  }
+@media(max-width:600px){
+  .wrap{padding-top:16px}
+  .hi-line{font-size:1.3rem}
+  .en-line{font-size:1.2rem}
+  .act{padding:14px 10px; font-size:.76rem}
+}
 </style>
 </head>
 <body>
-
 <div class="wrap">
+
   <header>
-    <a class="logo" href="#">Kalam<span>Culture</span></a>
-    <span class="badge">1000x Video Wall Engine</span>
+    <a class="logo" href="index.html">Kalam<span>Culture</span></a>
+    <a class="back-btn" href="index.html">← Home</a>
   </header>
 
-  <!-- URL Input & Controls -->
-  <section class="panel">
-    <div class="input-row">
-      <input id="urlInput" class="url-input" type="url"
-             placeholder="YouTube ya Instagram link paste karo (e.g. https://youtu.be/...  ya  https://www.instagram.com/reel/...)" />
-      <button class="btn" type="button" onclick="loadVideo()">Load Video</button>
+  <div class="top-box">
+    <h1>Hindi से English <span>Audio Class</span></h1>
+    <p>बिल्कुल Zero से शुरू — हर वाक्य Hindi में है, English में बोलकर सुनाया जाएगा, और आप माइक पर बोलकर प्रैक्टिस भी कर सकते हैं।</p>
+    <div class="voice-warn" id="voiceWarn">
+      ⚠️ इस डिवाइस पर English voice नहीं मिली। कृपया <b>Google Chrome / Edge</b> या Android Chrome में खोलें।
     </div>
-
-    <div class="controls-row">
-      <span class="ctrl-label">Modes:</span>
-      <button class="btn btn-outline" type="button" onclick="setMode(1, this)">1x Play</button>
-      <button class="btn btn-outline" type="button" onclick="setMode(4, this)">4x Grid</button>
-      <button class="btn btn-outline" type="button" onclick="setMode(9, this)">9x Grid</button>
-      <button class="btn btn-outline" type="button" onclick="setMode(16, this)">16x Grid</button>
-      <button class="btn btn-outline" type="button" onclick="setMode(25, this)">25x Grid</button>
-      <button class="btn btn-outline" type="button" onclick="setMode(1000, this)">1000x Wall</button>
-      <button class="btn btn-outline" id="loopBtn" type="button" onclick="start1000PlayCounter()">Play 1000x Counter</button>
-      <button class="btn btn-outline" type="button" onclick="stopAll()">Stop</button>
-    </div>
-  </section>
-
-  <!-- Status -->
-  <section class="status-bar">
-    <div class="stat-card">
-      <span>Platform</span>
-      <b id="stPlatform">—</b>
-    </div>
-    <div class="stat-card">
-      <span>Video ID / Code</span>
-      <b id="stId">—</b>
-    </div>
-    <div class="stat-card">
-      <span>Active Mode</span>
-      <b id="stMode">Waiting</b>
-    </div>
-    <div class="stat-card">
-      <span>Play Count</span>
-      <b id="stCount">0 / 1000</b>
-    </div>
-  </section>
-
-  <!-- Stage -->
-  <div class="stage-wrap" id="stage">
-    <div class="empty" id="emptyState">
-      Pehle upar YouTube ya Instagram ka link paste karke <b>Load Video</b> dabao.
-    </div>
-    <div id="stageContent"></div>
   </div>
 
-  <!-- 1000x Counter Progress -->
-  <div class="counter-bar">
-    <div class="counter-fill" id="counterFill"></div>
+  <!-- Level tabs -->
+  <div class="levels" id="levelTabs"></div>
+
+  <!-- Controls -->
+  <div class="bar">
+    <button class="ctrl" id="autoBtn" type="button">▶ Auto Play</button>
+    <button class="ctrl" id="repeatBtn" type="button">🔁 Repeat Sentence</button>
+    <div class="speed-wrap">
+      <span>Speed:</span>
+      <button class="speed-btn" data-rate="0.6" type="button">Slow</button>
+      <button class="speed-btn active" data-rate="0.85" type="button">Normal</button>
+      <button class="speed-btn" data-rate="1" type="button">Fast</button>
+    </div>
   </div>
 
-  <div class="note-box">
-    <b>Note:</b> 1000 asli video streams ek browser mein crash kar sakte hain, isliye:
-    <b>1000x Wall</b> mode mein 1 real playing video + 999 synchronized live-screen tiles dikhte hain,
-    aur <b>1x–25x Grid</b> mein actual multiple embeds chalte hain.
-    YouTube autoplay ke liye video <b>muted</b> start hota hai (browser policy).
+  <!-- Progress -->
+  <div class="prog-wrap"><div class="prog" id="progBar"></div></div>
+
+  <!-- Sentence Card -->
+  <div class="card">
+    <span class="count" id="countLabel">Sentence 1 / 10</span>
+    <div class="hi-line" id="hiText">—</div>
+    <div class="en-line" id="enText">—</div>
+    <div class="pron-line">उच्चारण: <b id="pronText">—</b></div>
+    <div class="tip-line" id="tipText"></div>
+
+    <div class="actions">
+      <button class="act primary" id="playBtn" type="button">🔊 सुनो (Play)</button>
+      <button class="act mic" id="micBtn" type="button">🎤 बोलकर देखो</button>
+      <button class="act" id="prevBtn" type="button">← पीछे</button>
+      <button class="act" id="nextBtn" type="button">आगे →</button>
+    </div>
+
+    <div class="feedback" id="feedback"></div>
   </div>
+
 </div>
 
 <script>
 /* =========================================================
-   STATE
+   1. LESSON DATA — Hindi → English (Zero से शुरुआत)
    ========================================================= */
-var currentVideo = null; // { platform: 'youtube' | 'instagram', id: string, embedUrl: string, isReel: bool }
-var currentMode = 0;     // 1, 4, 9, 16, 25, 1000
-var counterTimer = null;
-var playCount = 0;
-var counterTarget = 1000;
-
-var stageContent = document.getElementById("stageContent");
-var emptyState   = document.getElementById("emptyState");
-var stPlatform   = document.getElementById("stPlatform");
-var stId         = document.getElementById("stId");
-var stMode       = document.getElementById("stMode");
-var stCount      = document.getElementById("stCount");
-var counterFill  = document.getElementById("counterFill");
+var LESSONS = [
+  {
+    title: "Level 1: शुरुआती शब्द",
+    items: [
+      { hi:"मैं", en:"I", pron:"आई", tip:"अपने लिए हमेशा I (capital) लिखा जाता है।" },
+      { hi:"तुम / आप", en:"You", pron:"यू", tip:"एक व्यक्ति या कई लोगों के लिए same." },
+      { hi:"हाँ", en:"Yes", pron:"यस", tip:"साफ़ और पूरे दिल से बोलें — Yes." },
+      { hi:"नहीं", en:"No", pron:"नो", tip:"अस्वीकार करने के लिए." },
+      { hi:"कृपया", en:"Please", pron:"प्लीज़", tip:"मदद माँगते वक्त." },
+      { hi:"धन्यवाद", en:"Thank you", pron:"थैंक यू", tip:"दो शब्द, जोड़कर बोलें." },
+      { hi:"माफ़ कीजिए", en:"Sorry", pron:"सॉरी", tip:"गलती हो जाने पर." },
+      { hi:"मेरा नाम ... है", en:"My name is ...", pron:"माय नेम इज़ ...", tip:"... की जगह अपना नाम बोलें." },
+      { hi:"मैं भारत से हूँ", en:"I am from India", pron:"आई एम फ्रॉम इंडिया", tip:"From = से" },
+      { hi:"मुझे मदद चाहिए", en:"I need help", pron:"आई नीड हेल्प", tip:"Need = चाहिए" }
+    ]
+  },
+  {
+    title: "Level 2: रोज़मर्रा के वाक्य",
+    items: [
+      { hi:"आप कैसे हैं?", en:"How are you?", pron:"हाउ आर यू?", tip:"Greeting — अभिवादन." },
+      { hi:"मैं ठीक हूँ", en:"I am fine", pron:"आई एम फाइन", tip:"कोई problem नहीं." },
+      { hi:"मेरा नाम राहुल है", en:"My name is Rahul", pron:"माय नेम इज़ राहुल", tip:"My = मेरा, Name = नाम." },
+      { hi:"मैं 12वीं पास हूँ", en:"I have passed 12th", pron:"आई हैव पास्ड ट्वेल्थ", tip:"Passed = पास किया." },
+      { hi:"मैं ग्रेजुएट हूँ", en:"I am a graduate", pron:"आई एम अ ग्रेजुएट", tip:"Graduate के आगे a लगता है." },
+      { hi:"मैं फ्रेशर हूँ", en:"I am a fresher", pron:"आई एम अ फ्रेशर", tip:"Fresher = बिना अनुभव." },
+      { hi:"मुझे नौकरी चाहिए", en:"I need a job", pron:"आई नीड अ जॉब", tip:"Job = नौकरी." },
+      { hi:"मैं मेहनत कर सकता हूँ", en:"I can work hard", pron:"आई कैन वर्क हार्ड", tip:"Can = सकता हूँ." },
+      { hi:"मैं हिंदी और थोड़ी English बोलता हूँ", en:"I speak Hindi and a little English", pron:"आई स्पीक हिंदी एंड अ लिटिल इंग्लिश", tip:"A little = थोड़ा." },
+      { hi:"क्या आप मेरी मदद कर सकते हैं?", en:"Can you help me?", pron:"कैन यू हेल्प मी?", tip:"Can you = क्या आप ... सकते हैं?" }
+    ]
+  },
+  {
+    title: "Level 3: नौकरी / इंटरव्यू English",
+    items: [
+      { hi:"गुड मॉर्निंग सर", en:"Good morning sir", pron:"गुड मॉर्निंग सर", tip:"इंटरव्यू की पहली लाइन." },
+      { hi:"मैं इंटरव्यू के लिए आया हूँ", en:"I have come for the interview", pron:"आई हैव कम फ़ॉर द इंटरव्यू", tip:"Come for = ... के लिए आना." },
+      { hi:"क्या मैं अंदर आ सकता हूँ?", en:"May I come in?", pron:"मे आई कम इन?", tip:"Door खटखटाने पर बोलें." },
+      { hi:"कृपया बैठिए", en:"Please sit down", pron:"प्लीज़ सिट डाउन", tip:"Sit = बैठना." },
+      { hi:"मैं अपने बारे में बताता हूँ", en:"Let me tell you about myself", pron:"लेट मी टेल यू अबाउट माईसेल्फ़", tip:"Self-intro शुरू करने के लिए." },
+      { hi:"मुझे इस काम में दिलचस्पी है", en:"I am interested in this work", pron:"आई एम इंटरेस्टेड इन दिस वर्क", tip:"Interested in = में दिलचस्पी." },
+      { hi:"मैं जल्दी सीख सकता हूँ", en:"I can learn quickly", pron:"आई कैन लर्न क्विकली", tip:"Learn = सीखना, Quickly = जल्दी." },
+      { hi:"मैं कंपनी के लिए ईमानदारी से काम करूँगा", en:"I will work honestly for the company", pron:"आई विल वर्क ऑनेस्टली फ़ॉर द कंपनी", tip:"Will = भविष्य में करूँगा." },
+      { hi:"मुझे इस नौकरी का मौका दीजिए", en:"Please give me a chance for this job", pron:"प्लीज़ गिव मी अ चांस फ़ॉर दिस जॉब", tip:"Chance = मौका." },
+      { hi:"धन्यवाद सर, आपका दिन शुभ हो", en:"Thank you sir, have a nice day", pron:"थैंक यू सर, हैव अ नाइस डे", tip:"इंटरव्यू के बाद बोलें." }
+    ]
+  },
+  {
+    title: "Level 4: HR / फ़ोन कॉल English",
+    items: [
+      { hi:"हैलो, मैं राहुल बोल रहा हूँ", en:"Hello, I am Rahul speaking", pron:"हैलो, आई एम राहुल स्पीकिंग", tip:"Phone पर अपना परिचय." },
+      { hi:"क्या मैं HR से बात कर सकता हूँ?", en:"Can I speak to HR?", pron:"कैन आई स्पीक टू HR?", tip:"Speak to = से बात करना." },
+      { hi:"मैंने नौकरी के लिए अप्लाई किया था", en:"I applied for the job", pron:"आई अप्लाइड फ़ॉर द जॉब", tip:"Applied for = के लिए आवेदन किया." },
+      { hi:"क्या मेरा इंटरव्यू तय हो गया है?", en:"Is my interview scheduled?", pron:"इज़ माय इंटरव्यू शेड्यूल्ड?", tip:"Scheduled = तय होना." },
+      { hi:"क्या आप मुझे समय बता सकते हैं?", en:"Can you tell me the time?", pron:"कैन यू टेल मी द टाइम?", tip:"Tell me = मुझे बताइए." },
+      { hi:"मुझे सैलरी कितनी मिलेगी?", en:"What will be my salary?", pron:"व्हाट विल बी माय सैलरी?", tip:"Salary = तनख़्वाह." },
+      { hi:"मैं कल से जॉइन कर सकता हूँ", en:"I can join from tomorrow", pron:"आई कैन जॉइन फ्रॉम टुमॉरो", tip:"Join = नौकरी शुरू करना." },
+      { hi:"क्या आप मुझे ईमेल भेज सकते हैं?", en:"Can you send me an email?", pron:"कैन यू सेंड मी एन ईमेल?", tip:"Send = भेजना." },
+      { hi:"मैं आपका इंतज़ार करूँगा", en:"I will wait for your reply", pron:"आई विल वेट फ़ॉर योर रिप्लाई", tip:"Reply = जवाब." },
+      { hi:"आपकी मदद के लिए धन्यवाद", en:"Thank you for your help", pron:"थैंक यू फ़ॉर योर हेल्प", tip:"For = के लिए." }
+    ]
+  }
+];
 
 /* =========================================================
-   URL PARSER (YouTube + Instagram)
+   2. STATE + ELEMENTS
    ========================================================= */
-function parseVideoUrl(raw){
-  if(!raw) return null;
-  var url = raw.trim();
+var currentLevel = 0;
+var currentIdx = 0;
+var currentRate = 0.85;
+var autoPlay = false;
+var autoTimer = null;
+var repeatTimer = null;
+var recognition = null;
+var isListening = false;
 
-  /* ---------- YOUTUBE ---------- */
-  var ytPatterns = [
-    /(?:youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/shorts\/|youtube\.com\/embed\/|youtube\.com\/live\/)([a-zA-Z0-9_-]{11})/i,
-    /[?&]v=([a-zA-Z0-9_-]{11})/i
-  ];
-  for(var i=0;i<ytPatterns.length;i++){
-    var m = url.match(ytPatterns[i]);
-    if(m && m[1]){
-      var id = m[1];
-      return {
-        platform: "YouTube",
-        id: id,
-        isReel: false,
-        embedUrl: "https://www.youtube.com/embed/" + id +
-          "?autoplay=1&mute=1&loop=1&playlist=" + id +
-          "&controls=1&modestbranding=1&rel=0&playsinline=1"
-      };
-    }
+var elTabs = document.getElementById('levelTabs');
+var elHi = document.getElementById('hiText');
+var elEn = document.getElementById('enText');
+var elPron = document.getElementById('pronText');
+var elTip = document.getElementById('tipText');
+var elCount = document.getElementById('countLabel');
+var elProg = document.getElementById('progBar');
+var elFeedback = document.getElementById('feedback');
+var elWarn = document.getElementById('voiceWarn');
+var playBtn = document.getElementById('playBtn');
+var micBtn = document.getElementById('micBtn');
+var prevBtn = document.getElementById('prevBtn');
+var nextBtn = document.getElementById('nextBtn');
+var autoBtn = document.getElementById('autoBtn');
+var repeatBtn = document.getElementById('repeatBtn');
+
+/* =========================================================
+   3. TTS VOICE SETUP (Indian English preferred)
+   ========================================================= */
+var selectedVoice = null;
+
+function pickVoice(){
+  if(!('speechSynthesis' in window)){
+    elWarn.classList.add('show');
+    elWarn.textContent = '⚠️ इस ब्राउज़र में Audio (Text-to-Speech) support नहीं है। Chrome/Edge use करें।';
+    return null;
   }
-
-  /* ---------- INSTAGRAM ---------- */
-  /* Matches /reel/CODE, /p/CODE, /tv/CODE */
-  var igMatch = url.match(/instagram\.com\/(reel|p|tv)\/([a-zA-Z0-9_-]+)/i);
-  if(igMatch && igMatch[2]){
-    var kind = igMatch[1].toLowerCase(); // reel | p | tv
-    var code = igMatch[2];
-    return {
-      platform: "Instagram",
-      id: code,
-      isReel: true,
-      embedUrl: "https://www.instagram.com/" + kind + "/" + code + "/embed/"
-    };
-  }
-
+  var voices = speechSynthesis.getVoices();
+  if(!voices.length) return null;
+  // Prefer en-IN then en-GB / en-US
+  var v = voices.find(function(x){ return /en-IN/i.test(x.lang); })
+       || voices.find(function(x){ return /en-GB/i.test(x.lang); })
+       || voices.find(function(x){ return /en-US/i.test(x.lang); })
+       || voices.find(function(x){ return /^en/i.test(x.lang); });
+  if(v){ selectedVoice = v; elWarn.classList.remove('show'); return v; }
+  elWarn.classList.add('show');
   return null;
 }
 
-/* =========================================================
-   LOAD VIDEO FROM INPUT
-   ========================================================= */
-function loadVideo(){
-  var raw = document.getElementById("urlInput").value;
-  var parsed = parseVideoUrl(raw);
-  if(!parsed){
-    alert("Sahi YouTube ya Instagram link daalo!\n\nExamples:\n• https://youtu.be/dQw4w9WgXcQ\n• https://www.youtube.com/shorts/XXXX\n• https://www.instagram.com/reel/XXXX/");
-    return;
-  }
-  currentVideo = parsed;
-  stPlatform.textContent = parsed.platform;
-  stId.textContent = parsed.id;
-  emptyState.style.display = "none";
+if('speechSynthesis' in window){
+  pickVoice();
+  speechSynthesis.onvoiceschanged = pickVoice;
+  setTimeout(function(){
+    if(!selectedVoice) pickVoice();
+  }, 800);
+}else{
+  elWarn.classList.add('show');
+  elWarn.textContent = '⚠️ इस ब्राउज़र में Audio support नहीं है। Chrome/Edge use करें।';
+}
 
-  /* Default mode: 1x */
-  currentMode = 1;
-  stMode.textContent = "1x Play";
-  playCount = 0;
-  updateCounterUI();
-  renderStage();
-  resetModeButtons();
+/* Speak English text */
+function speak(text, rate, onEnd){
+  if(!('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  var u = new SpeechSynthesisUtterance(text);
+  u.lang = selectedVoice ? selectedVoice.lang : 'en-IN';
+  if(selectedVoice) u.voice = selectedVoice;
+  u.rate = rate || currentRate;
+  u.pitch = 1;
+  if(onEnd) u.onend = onEnd;
+  speechSynthesis.speak(u);
 }
 
 /* =========================================================
-   RENDER STAGE BASED ON MODE
+   4. RENDER LEVELS + CARD
    ========================================================= */
-function renderStage(){
-  if(!currentVideo){
-    stageContent.innerHTML = "";
-    emptyState.style.display = "flex";
-    return;
-  }
-  emptyState.style.display = "none";
-
-  if(currentMode === 1 || currentMode === 4 || currentMode === 9 || currentMode === 16 || currentMode === 25){
-    renderRealGrid(currentMode);
-  } else if(currentMode === 1000){
-    render1000Wall();
-  }
+function renderTabs(){
+  elTabs.innerHTML = LESSONS.map(function(lv, i){
+    return '<button type="button" class="lv-btn' + (i===currentLevel?' active':'') +
+      '" onclick="switchLevel(' + i + ')">' + lv.title + '</button>';
+  }).join('');
 }
 
-/* Real multi-player grid (1,4,9,16,25) */
-function renderRealGrid(n){
-  stageContent.innerHTML = "";
-  var grid = document.createElement("div");
-  grid.className = "player-grid g" + n;
-
-  for(var i=0;i<n;i++){
-    var cell = document.createElement("div");
-    cell.className = "video-cell";
-
-    var tag = document.createElement("span");
-    tag.className = "cell-tag";
-    tag.textContent = "PLAY " + (i+1);
-    cell.appendChild(tag);
-
-    var iframe = document.createElement("iframe");
-    iframe.src = currentVideo.embedUrl;
-    iframe.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
-    iframe.setAttribute("allowfullscreen", "true");
-    iframe.setAttribute("loading", "lazy");
-    /* YouTube autoplay with mute works; if user unmutes one, others stay muted */
-    if(i > 0){
-      iframe.setAttribute("tabindex", "-1");
-    }
-    cell.appendChild(iframe);
-    grid.appendChild(cell);
-  }
-
-  stageContent.appendChild(grid);
-  startAutoCounter(n);
+function switchLevel(i){
+  currentLevel = i;
+  currentIdx = 0;
+  stopAuto();
+  stopRepeat();
+  renderTabs();
+  renderCard();
 }
 
-/* 1000-Screen Wall: 1 real iframe + 999 synchronized tiles */
-function render1000Wall(){
-  stageContent.innerHTML = "";
+function currentList(){
+  return LESSONS[currentLevel].items;
+}
 
-  /* Wall container 40 x 25 = 1000 tiles */
-  var wall = document.createElement("div");
-  wall.className = "wall-1000";
+function renderCard(){
+  var list = currentList();
+  if(currentIdx < 0) currentIdx = 0;
+  if(currentIdx >= list.length) currentIdx = list.length - 1;
+  var it = list[currentIdx];
 
-  /* Overlay badge */
-  var overlay = document.createElement("div");
-  overlay.className = "wall-overlay";
-  overlay.innerHTML = '<span class="dot"></span> 1000 SCREENS LIVE';
+  elHi.textContent = it.hi;
+  elEn.textContent = it.en;
+  elPron.textContent = it.pron;
+  elTip.textContent = it.tip || '';
+  elCount.textContent = 'Sentence ' + (currentIdx+1) + ' / ' + list.length;
 
-  /* Build 1000 tiles via fragment */
-  var frag = document.createDocumentFragment();
-  for(var i=0;i<1000;i++){
-    var t = document.createElement("div");
-    t.className = "tile";
+  var pct = ((currentIdx+1) / list.length) * 100;
+  elProg.style.width = pct + '%';
 
-    var pulse = document.createElement("div");
-    pulse.className = "mini-pulse";
-    /* deterministic delay to create wave effect */
-    pulse.style.setProperty("--d", ((i % 40) * 0.04 + Math.floor(i/40)*0.02).toFixed(2) + "s");
-    t.appendChild(pulse);
+  prevBtn.disabled = (currentIdx === 0);
+  nextBtn.disabled = (currentIdx === list.length - 1);
 
-    if(i === 0){
-      /* First tile: actual iframe (muted, autoplay) */
-      t.classList.add("live");
-      var ifr = document.createElement("iframe");
-      ifr.src = currentVideo.embedUrl;
-      ifr.allow = "autoplay; encrypted-media; picture-in-picture";
-      ifr.setAttribute("tabindex", "-1");
-      t.appendChild(ifr);
+  hideFeedback();
+}
+
+/* =========================================================
+   5. PLAY / NAVIGATION / AUTO / REPEAT
+   ========================================================= */
+function playCurrent(){
+  var list = currentList();
+  var it = list[currentIdx];
+  if(!it) return;
+  speak(it.en, currentRate);
+}
+
+playBtn.addEventListener('click', playCurrent);
+
+prevBtn.addEventListener('click', function(){
+  if(currentIdx > 0){ currentIdx--; renderCard(); playCurrent(); }
+});
+nextBtn.addEventListener('click', function(){
+  var list = currentList();
+  if(currentIdx < list.length - 1){ currentIdx++; renderCard(); playCurrent(); }
+});
+
+/* Speed buttons */
+document.querySelectorAll('.speed-btn').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    document.querySelectorAll('.speed-btn').forEach(function(b){ b.classList.remove('active'); });
+    btn.classList.add('active');
+    currentRate = parseFloat(btn.dataset.rate);
+  });
+});
+
+/* Auto Play */
+function stopAuto(){
+  autoPlay = false;
+  if(autoTimer){ clearTimeout(autoTimer); autoTimer = null; }
+  autoBtn.classList.remove('on');
+  autoBtn.textContent = '▶ Auto Play';
+}
+function startAuto(){
+  autoPlay = true;
+  autoBtn.classList.add('on');
+  autoBtn.textContent = '⏸ Stop Auto';
+  runAutoStep();
+}
+function runAutoStep(){
+  if(!autoPlay) return;
+  var list = currentList();
+  var it = list[currentIdx];
+  if(!it){ stopAuto(); return; }
+  speak(it.en, currentRate, function(){
+    if(!autoPlay) return;
+    if(currentIdx < list.length - 1){
+      currentIdx++;
+      renderCard();
+      autoTimer = setTimeout(runAutoStep, 500);
     } else {
-      var bar = document.createElement("div");
-      bar.className = "mini-bar";
-      t.appendChild(bar);
+      stopAuto();
     }
-    frag.appendChild(t);
-  }
-  wall.appendChild(frag);
-
-  /* Stage wrapper needs relative positioning */
-  var relativeWrap = document.createElement("div");
-  relativeWrap.style.position = "relative";
-  relativeWrap.appendChild(overlay);
-  relativeWrap.appendChild(wall);
-
-  /* Floating main video (interactive with controls) */
-  var mainFloat = document.createElement("div");
-  mainFloat.className = "float-main";
-  var mainIfr = document.createElement("iframe");
-  mainIfr.src = currentVideo.embedUrl;
-  mainIfr.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
-  mainIfr.setAttribute("allowfullscreen","true");
-  mainFloat.appendChild(mainIfr);
-  relativeWrap.appendChild(mainFloat);
-
-  stageContent.appendChild(relativeWrap);
-  startAutoCounter(1000);
+  });
 }
+autoBtn.addEventListener('click', function(){
+  if(autoPlay) stopAuto(); else startAuto();
+});
 
-/* =========================================================
-   MODE SWITCH
-   ========================================================= */
-function setMode(mode, btn){
-  if(!currentVideo){
-    alert("Pehle video link load karo!");
+/* Repeat Sentence */
+function stopRepeat(){
+  if(repeatTimer){ clearTimeout(repeatTimer); repeatTimer = null; }
+  repeatBtn.classList.remove('on');
+  repeatBtn.textContent = '🔁 Repeat Sentence';
+}
+repeatBtn.addEventListener('click', function(){
+  if(repeatTimer){
+    stopRepeat();
     return;
   }
-  currentMode = mode;
-  resetModeButtons();
-  if(btn) btn.classList.add("active");
-
-  if(mode === 1000){
-    stMode.textContent = "1000x Wall";
-  } else {
-    stMode.textContent = mode + "x Play";
+  repeatBtn.classList.add('on');
+  repeatBtn.textContent = '⏹ Stop Repeat';
+  var list = currentList();
+  var it = list[currentIdx];
+  if(!it) return;
+  function loop(){
+    speak(it.en, currentRate, function(){
+      if(repeatTimer){
+        repeatTimer = setTimeout(loop, 900);
+      }
+    });
   }
-
-  stopCounter();
-  renderStage();
-}
-
-function resetModeButtons(){
-  var btns = document.querySelectorAll(".controls-row .btn-outline");
-  btns.forEach(function(b){ b.classList.remove("active"); });
-}
+  repeatTimer = setTimeout(loop, 100);
+});
 
 /* =========================================================
-   1000 PLAY COUNTER / LOOP
+   6. MIC PRACTICE (Speech Recognition)
    ========================================================= */
-function startAutoCounter(tiles){
-  /* Just resets counter when stage renders */
-  stopCounter();
-  playCount = 0;
-  updateCounterUI();
+function showFeedback(msg, ok){
+  elFeedback.textContent = msg;
+  elFeedback.className = 'feedback show ' + (ok ? 'ok' : 'bad');
+}
+function hideFeedback(){
+  elFeedback.className = 'feedback';
+  elFeedback.textContent = '';
 }
 
-function start1000PlayCounter(){
-  if(!currentVideo){
-    alert("Pehle video link load karo!");
+function initRecognition(){
+  var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if(!SR) return null;
+  var rec = new SR();
+  rec.lang = 'en-IN';
+  rec.interimResults = false;
+  rec.maxAlternatives = 1;
+  return rec;
+}
+
+function normalize(s){
+  return (s||'').toLowerCase()
+    .replace(/[^a-z0-9\s]/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function similarity(a, b){
+  a = normalize(a); b = normalize(b);
+  if(!a || !b) return 0;
+  if(a === b) return 1;
+  var aw = a.split(' '), bw = b.split(' ');
+  var match = 0;
+  aw.forEach(function(w){
+    if(bw.indexOf(w) !== -1) match++;
+  });
+  return match / Math.max(aw.length, bw.length);
+}
+
+micBtn.addEventListener('click', function(){
+  if(!('SpeechRecognition' in window || 'webkitSpeechRecognition' in window)){
+    showFeedback('⚠️ इस ब्राउज़र में Mic practice support नहीं है। Chrome/Edge इस्तेमाल करें।', false);
     return;
   }
-  stopCounter();
-  currentMode = 1000;
-  stMode.textContent = "Loop Counter";
-  render1000Wall();
-  playCount = 0;
-  counterTarget = 1000;
-  updateCounterUI();
-
-  /* Simulate 1000 plays counting up fast (e.g. 25 plays/sec -> 40 sec) */
-  counterTimer = setInterval(function(){
-    playCount += 1;
-    if(playCount >= counterTarget){
-      playCount = counterTarget;
-      clearInterval(counterTimer);
-      counterTimer = null;
-    }
-    updateCounterUI();
-  }, 40);
-}
-
-function stopCounter(){
-  if(counterTimer){
-    clearInterval(counterTimer);
-    counterTimer = null;
+  if(isListening){
+    if(recognition) recognition.stop();
+    return;
   }
-}
+  recognition = initRecognition();
+  if(!recognition) return;
 
-function stopAll(){
-  stopCounter();
-  currentVideo = null;
-  currentMode = 0;
-  stageContent.innerHTML = "";
-  emptyState.style.display = "flex";
-  stPlatform.textContent = "—";
-  stId.textContent = "—";
-  stMode.textContent = "Stopped";
-  playCount = 0;
-  updateCounterUI();
-  resetModeButtons();
-}
+  isListening = true;
+  micBtn.classList.add('listening');
+  micBtn.textContent = '🔴 सुन रहे हैं...';
+  hideFeedback();
 
-function updateCounterUI(){
-  stCount.textContent = playCount + " / " + counterTarget;
-  var pct = Math.min(100, (playCount / counterTarget) * 100);
-  counterFill.style.width = pct + "%";
-}
+  recognition.onresult = function(ev){
+    var said = ev.results[0][0].transcript;
+    var target = currentList()[currentIdx].en;
+    var score = similarity(said, target);
+    if(score >= 0.75){
+      showFeedback('✅ शाबाश! आपने बोला: "' + said + '" — बिल्कुल सही!', true);
+    } else if(score >= 0.4){
+      showFeedback('👍 ठीक है, थोड़ा और साफ़ बोलिए। आपने बोला: "' + said + '"\nसही है: "' + target + '"', true);
+    } else {
+      showFeedback('🔁 फिर से कोशिश करें। आपने बोला: "' + said + '"\nसही है: "' + target + '"', false);
+    }
+  };
+  recognition.onerror = function(ev){
+    showFeedback('Mic error: ' + ev.error + ' — कृपया mic permission check करें।', false);
+  };
+  recognition.onend = function(){
+    isListening = false;
+    micBtn.classList.remove('listening');
+    micBtn.textContent = '🎤 बोलकर देखो';
+  };
+
+  try{
+    recognition.start();
+  }catch(e){
+    isListening = false;
+    micBtn.classList.remove('listening');
+    micBtn.textContent = '🎤 बोलकर देखो';
+  }
+});
+
+/* =========================================================
+   7. INIT
+   ========================================================= */
+renderTabs();
+renderCard();
 </script>
 </body>
 </html>
